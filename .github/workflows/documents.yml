@@ -1,0 +1,13 @@
+name: documents
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  draft-documents:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check document structure (draft)
+        run: python3 tools/check_documents.py --draft --json artifacts/document-check.json

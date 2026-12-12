@@ -1,0 +1,14 @@
+# Local secrets and private account records
+.env
+.env.*
+!.env.example
+billing/
+*.key
+*.pem
+# Runtime
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+# Reproducible checks
+artifacts/
