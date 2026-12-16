@@ -1,6 +1,6 @@
 {
   "checked_on": "2026-12-12",
-  "purpose": "Candidate source links; not a completed Evidence Map",
+  "purpose": "Pinned inventory; selected claims independently verified in verified-evidence.json. Initial inventory date preserved.",
   "sources": [
     {
       "name": "paypilot-stand",
@@ -31,13 +31,17 @@
       "files": [
         {
           "path": "quality-bar-proposal.md",
-          "sha256": "7e5835d061a8e1eb515cf29c8aa023ac0b14a49988980af99bf5a4d5fa2c4896",
-          "permalink": "https://github.com/roman-olshevskiy/paypilot-l02-eval/blob/3401e4222ddd760cff1cbc55565b85a91e41b83a/quality-bar-proposal.md"
+          "sha256": "54276ad62f1d9141280f6bf8486a4b364475ccf8647e7367d7ba6aa65475667d",
+          "permalink": "https://github.com/roman-olshevskiy/paypilot-l02-eval/blob/3401e4222ddd760cff1cbc55565b85a91e41b83a/quality-bar-proposal.md",
+          "initial_worktree_sha256": "7e5835d061a8e1eb515cf29c8aa023ac0b14a49988980af99bf5a4d5fa2c4896",
+          "checksum_note": "Initial inventory hashed Windows CRLF checkout; sha256 now identifies exact Git blob bytes. Original hash preserved."
         },
         {
           "path": "quality-bar-appendices.md",
-          "sha256": "342b7baf51bfdcec7e24a82e105117d1a36b0ee15cfec0fa8dfe3c88b5727b98",
-          "permalink": "https://github.com/roman-olshevskiy/paypilot-l02-eval/blob/3401e4222ddd760cff1cbc55565b85a91e41b83a/quality-bar-appendices.md"
+          "sha256": "4fee7052538923a8f9ecc07fb02541e10677b2a1d390a655a5dbb5ba9d814b04",
+          "permalink": "https://github.com/roman-olshevskiy/paypilot-l02-eval/blob/3401e4222ddd760cff1cbc55565b85a91e41b83a/quality-bar-appendices.md",
+          "initial_worktree_sha256": "342b7baf51bfdcec7e24a82e105117d1a36b0ee15cfec0fa8dfe3c88b5727b98",
+          "checksum_note": "Initial inventory hashed Windows CRLF checkout; sha256 now identifies exact Git blob bytes. Original hash preserved."
         }
       ],
       "role": "candidate source; exact claims require raw-field verification"
@@ -76,8 +80,10 @@
       "files": [
         {
           "path": "ragas-diagnostic-report.md",
-          "sha256": "431c21e3563306cfe08c8e685aa4f05344402c94492415fc7f25d07bfb95ff5c",
-          "permalink": "https://github.com/roman-olshevskiy/paypilot-hw3/blob/6e22fbcb1ee464024db4936f52e2e391690a5f8f/ragas-diagnostic-report.md"
+          "sha256": "865e8cb016f5405132bf10407d24ff8379875425671fc8156e1279684c9c3d55",
+          "permalink": "https://github.com/roman-olshevskiy/paypilot-hw3/blob/6e22fbcb1ee464024db4936f52e2e391690a5f8f/ragas-diagnostic-report.md",
+          "initial_worktree_sha256": "431c21e3563306cfe08c8e685aa4f05344402c94492415fc7f25d07bfb95ff5c",
+          "checksum_note": "Initial inventory hashed Windows CRLF checkout; sha256 now identifies exact Git blob bytes. Original hash preserved."
         },
         {
           "path": "docs/report-evidence.md",
@@ -161,13 +167,17 @@
         },
         {
           "path": "l08/incident-summary.md",
-          "sha256": "32897ab6ff910313d133c1a4980e851b01dca92abfe1ede79c52358d7efbcaf0",
-          "permalink": "https://github.com/roman-olshevskiy/paypilot-hw7/blob/d65a587bec49112824035e7cd607621b991a9e7c/l08/incident-summary.md"
+          "sha256": "fccf3d7b004215101247a7b91ab267f5b26ff671f2567d89ea7d4ed718038198",
+          "permalink": "https://github.com/roman-olshevskiy/paypilot-hw7/blob/d65a587bec49112824035e7cd607621b991a9e7c/l08/incident-summary.md",
+          "initial_worktree_sha256": "32897ab6ff910313d133c1a4980e851b01dca92abfe1ede79c52358d7efbcaf0",
+          "checksum_note": "Initial inventory hashed Windows CRLF checkout; sha256 now identifies exact Git blob bytes. Original hash preserved."
         },
         {
           "path": "evidence/incident.json",
-          "sha256": "d3a7ce4456e059659f513b8d9589181a8f3bcda91dd5291906f16601d028aa79",
-          "permalink": "https://github.com/roman-olshevskiy/paypilot-hw7/blob/d65a587bec49112824035e7cd607621b991a9e7c/evidence/incident.json"
+          "sha256": "1895bc77ac70d788ba5b5b38562bc67d3a763510513197f56592f840a64b35cf",
+          "permalink": "https://github.com/roman-olshevskiy/paypilot-hw7/blob/d65a587bec49112824035e7cd607621b991a9e7c/evidence/incident.json",
+          "initial_worktree_sha256": "d3a7ce4456e059659f513b8d9589181a8f3bcda91dd5291906f16601d028aa79",
+          "checksum_note": "Initial inventory hashed Windows CRLF checkout; sha256 now identifies exact Git blob bytes. Original hash preserved."
         }
       ],
       "role": "candidate source; exact claims require raw-field verification"
@@ -279,32 +289,35 @@
     },
     {
       "name": "paypilot-hw13",
-      "head": "392c9c306448f068d1686bd348c00b0da90ba364",
+      "head": "e4f236017c2f4d1b8ba8bd461154d2f372782e4c",
       "remote_main_matches": true,
       "public": true,
       "clean": true,
       "files": [
         {
           "path": "evals/healer/heal_report.md",
-          "sha256": "756b97ac796203d6b0b402d7399b2d31c458dde957bfd459b801cb7a36c11291",
-          "permalink": "https://github.com/roman-olshevskiy/paypilot-hw13/blob/392c9c306448f068d1686bd348c00b0da90ba364/evals/healer/heal_report.md"
+          "sha256": "73472e8101fc006b17ae0ff146621fbab401cb3efe9b4dd0ecf27be6a41b3287",
+          "permalink": "https://github.com/roman-olshevskiy/paypilot-hw13/blob/e4f236017c2f4d1b8ba8bd461154d2f372782e4c/evals/healer/heal_report.md"
         },
         {
           "path": "docs/self-healing-policy.md",
-          "sha256": "639da516156c07ea96f38f4999bdf43836686099676ca7fd23a1f3694ba79dc4",
-          "permalink": "https://github.com/roman-olshevskiy/paypilot-hw13/blob/392c9c306448f068d1686bd348c00b0da90ba364/docs/self-healing-policy.md"
+          "sha256": "97090bd54547d8731ff1cc39cf83d1a3198bd538acd2fa9207ba9c188ac83be3",
+          "permalink": "https://github.com/roman-olshevskiy/paypilot-hw13/blob/e4f236017c2f4d1b8ba8bd461154d2f372782e4c/docs/self-healing-policy.md"
         },
         {
           "path": "docs/launch-readiness-row-7.md",
-          "sha256": "67d84c3479c0a034e8d39cd1935c1a403d88213da4bfd9cc933f6cf3b329ac91",
-          "permalink": "https://github.com/roman-olshevskiy/paypilot-hw13/blob/392c9c306448f068d1686bd348c00b0da90ba364/docs/launch-readiness-row-7.md"
+          "sha256": "c67025c458a8011f6c83383af7bcde86e2e8c3d0a42f7fb3891392ebc52af276",
+          "permalink": "https://github.com/roman-olshevskiy/paypilot-hw13/blob/e4f236017c2f4d1b8ba8bd461154d2f372782e4c/docs/launch-readiness-row-7.md"
         }
       ],
-      "role": "candidate source; exact claims require raw-field verification"
+      "role": "candidate source; exact claims require raw-field verification",
+      "previous_inventory_head": "392c9c306448f068d1686bd348c00b0da90ba364"
     }
   ],
   "runtime_dependencies": {
     "paypilot-stand-shared": "b3b80ed3b9dc1d00d3558094a642e022ae89ae7a",
     "paypilot-l08-eval": "666e496c5d5d43f572cdba5ad1b589138dfdcb02"
-  }
+  },
+  "evidence_checked_on": "2026-12-14",
+  "checksum_scope": "Exact committed Git blob bytes; original CRLF snapshot hashes preserved when different."
 }

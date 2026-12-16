@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-16",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "tests": 44,
+  "passed": 44,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "groups": {
+    "provider_budget_fake_http": 8,
+    "capture_native_fake_io_and_oracle": 26,
+    "actual_free_readiness": 10
+  },
+  "new_model_calls": 0,
+  "provider_ledger_exists": false,
+  "paid_authorization_file_exists": false,
+  "source_code_sha256": {
+    "protocols/FIN-C07-01.json": "cc15e16785a94083b66eba4672ee2ff0be907bab52c6ace06e9ed755c2bfcf84",
+    "protocols/c07-pricing.json": "34a9161995cfbfa9feae196ec4154967f4f3a50865d050825ef87cf6b8f0d3df",
+    "tools/c07_capture.py": "cb4d4f12fbfd8530ba3af60951ad4da16091ba27113fc732422178acc2647054",
+    "tools/c07_budget.py": "9d3d660f1af6729cfd6fbbd83f78b4ffc4a059c5a5a68ba9527146bd105da3f6",
+    "tools/c07_provider_audit.py": "fff70aeb25975f5b20548df137638d916a32d5eecd7e25745b93e9938682f6ab",
+    "tests/test_c07_live.py": "54a0bfb674371fc7960e0e9cbb1f094467d665eaccba9fee45ac55e6c5fa79b1",
+    "infra/compose.c07.yaml": "c7b6b2e337f56d53b9256f81fe6c356c6ff1a3dbb9ea00622b3dbb7ae2b0755a"
+  }
+}

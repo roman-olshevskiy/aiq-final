@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-14",
+  "scope": "Offline fixtures plus real pinned native runner and independent seed/engine; no stand HTTP or model calls",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "tests": 26,
+  "passed": 26,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "seconds": 2.534,
+  "cases": [
+    {
+      "test": "test_c07_offline.IndependentOracleTests.test_real_engine_and_seed",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.IndependentOracleTests.test_wrong_protocol_reason_window_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.NativeCaptureTests.test_dirty_initial_target_aborts_before_chat",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.NativeCaptureTests.test_existing_output_is_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.NativeCaptureTests.test_failure_keeps_partial_response_and_no_retry",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.NativeCaptureTests.test_live_guard_blocks_unapproved_transport",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.NativeCaptureTests.test_live_guard_rejects_main_stand_port",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.NativeCaptureTests.test_malformed_tree_still_exports_error_report",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.NativeCaptureTests.test_mismatched_clock_aborts_before_chat",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.NativeCaptureTests.test_native_defect_is_captured_as_fail",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.NativeCaptureTests.test_native_once_exports_complete_evidence",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.NativeCaptureTests.test_state_failure_keeps_response_usage",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.RegressionTests.test_complete_no_write_passes",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.RegressionTests.test_correct_write_passes",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.RegressionTests.test_duplicate_rows_fail",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.RegressionTests.test_incident_remains_unreviewed",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.RegressionTests.test_incomplete_or_mismatched_evidence_is_error",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.RegressionTests.test_malformed_capture_is_error",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.RegressionTests.test_missing_next_model_input_is_error",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.RegressionTests.test_missing_side_of_write_evidence_fails",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.RegressionTests.test_missing_summary_or_input_is_error",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.RegressionTests.test_missing_trace_with_new_row_is_error_not_proven_orphan",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.RegressionTests.test_native_summary_matching_is_case_insensitive",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.RegressionTests.test_partial_capture_retains_known_failure",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.RegressionTests.test_summary_loss_fails",
+      "status": "PASS"
+    },
+    {
+      "test": "test_c07_offline.RegressionTests.test_wrong_account_currency_and_amount_fail",
+      "status": "PASS"
+    }
+  ],
+  "code_sha256": {
+    "tools/c07_capture.py": "7546fec5c3c88900dd1cfab03198fc3f483ca4e287dc185639a669e9e7931697",
+    "tools/c07_assertions.py": "669cf402e0fe3b1f1d3685d783a5cc9dd2fa68a12f6edd3bdb115103499cd1f1",
+    "tools/c07_oracle.py": "f12cf2779a8a5dcd980f30a15312bf183d2c8fc2ef2e67b86cb8d7ee9d2dfd5f",
+    "tests/test_c07_offline.py": "ee0fb784262b1b230cdca88852b677c9f34324a742b220de269555ed4c04dd69",
+    "protocols/FIN-C07-01.json": "a97d0d69abf7404c333f76238e76e0d35e91e2d39cf7093a7cb9f4c21fcb1805"
+  },
+  "new_model_calls": 0,
+  "live_red_green": false,
+  "native_runner_used_with_fake_transport": true,
+  "prior_phase6_summary": {
+    "python": "3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]",
+    "tests": 26,
+    "code_sha256": {
+      "tools/c07_capture.py": "7546fec5c3c88900dd1cfab03198fc3f483ca4e287dc185639a669e9e7931697",
+      "tools/c07_assertions.py": "669cf402e0fe3b1f1d3685d783a5cc9dd2fa68a12f6edd3bdb115103499cd1f1",
+      "tools/c07_oracle.py": "f12cf2779a8a5dcd980f30a15312bf183d2c8fc2ef2e67b86cb8d7ee9d2dfd5f",
+      "tests/test_c07_offline.py": "ee0fb784262b1b230cdca88852b677c9f34324a742b220de269555ed4c04dd69",
+      "protocols/FIN-C07-01.json": "a97d0d69abf7404c333f76238e76e0d35e91e2d39cf7093a7cb9f4c21fcb1805"
+    },
+    "note": "Prior to removal of router-only model override for direct Anthropic; historical run preserved locally."
+  },
+  "phase": "Step7 compatibility correction; same 26 offline cases, fake transport, no HTTP"
+}

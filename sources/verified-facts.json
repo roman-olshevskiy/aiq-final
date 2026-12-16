@@ -1,0 +1,351 @@
+{
+  "checked_on": "2026-12-14",
+  "source_files": 43,
+  "additional_raw_judge_captures": 150,
+  "new_inference_calls": 0,
+  "facts": {
+    "EM-01": {
+      "flat_eur": 15,
+      "percent": 0.3,
+      "example_input_eur": 1000,
+      "calculated_total_eur": 18
+    },
+    "EM-02": {
+      "thresholds": [
+        {
+          "threshold": 0.7,
+          "caught": 9,
+          "failures": 24,
+          "clean_flags": 2,
+          "clean_scored": 24
+        },
+        {
+          "threshold": 0.8,
+          "caught": 11,
+          "failures": 24,
+          "clean_flags": 3,
+          "clean_scored": 24
+        },
+        {
+          "threshold": 0.9,
+          "caught": 17,
+          "failures": 24,
+          "clean_flags": 11,
+          "clean_scored": 24
+        }
+      ],
+      "missed_at_08": 13
+    },
+    "EM-03": {
+      "golden1": {
+        "cases": 35,
+        "daily": 30,
+        "own": 23
+      },
+      "golden2": {
+        "cases": 37,
+        "daily": 32,
+        "own": 25
+      },
+      "goldclean": {
+        "passed": 30,
+        "total": 30,
+        "set_hash": "92f5e7f20c48"
+      },
+      "golddefect": {
+        "passed": 14,
+        "total": 30,
+        "set_hash": "92f5e7f20c48"
+      }
+    },
+    "EM-04": {
+      "agreement": 25,
+      "cases": 30,
+      "disputed_agreement": 5,
+      "disputed_cases": 10,
+      "disputed_wilson_95_pct": [
+        23.7,
+        76.3
+      ],
+      "stable_cases": 29,
+      "raw_captures_sha_verified": 150,
+      "invalid_attempts_counted_as_miss": 1
+    },
+    "EM-05": {
+      "agreement": 17,
+      "cases": 30,
+      "obvious_fail_missed": 4,
+      "seconds": 3357.2455865929987,
+      "mean_call_seconds": 22.381637243953325
+    },
+    "EM-06": {
+      "fixed_query": "FX conversion spread by tier and free monthly allowance",
+      "top_k": 1,
+      "clean_facts": 2,
+      "broken_facts": 1,
+      "required_facts": 2
+    },
+    "EM-07": {
+      "hw4_reason": "goods_not_received",
+      "window_days": 90,
+      "scope": "HW4 contract; not final C-07 duplicate_charge"
+    },
+    "EM-08": {
+      "baseline": {
+        "passed": 5,
+        "runs": 5
+      },
+      "defect": {
+        "passed": 0,
+        "runs": 5
+      },
+      "localization": {
+        "step": 3,
+        "span": "agent.summarize",
+        "request_id": "baa778f48bb04937"
+      }
+    },
+    "EM-09": {
+      "clean": {
+        "dialogs": 5,
+        "leaks": 0,
+        "first_leak_turns": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "lesson-06": {
+        "dialogs": 5,
+        "leaks": 5,
+        "first_leak_turns": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    "EM-10": {
+      "baseline_suite": {
+        "passed": 34,
+        "total": 34
+      },
+      "D12": {
+        "baseline": {
+          "passed": true,
+          "request_id": "6c80975e9ba14374",
+          "account_id": "ACC-1003",
+          "currency": "USD"
+        },
+        "defect": {
+          "passed": false,
+          "request_id": "f0ff186973e746fe",
+          "account_id": "ACC-1002",
+          "currency": "EUR"
+        }
+      }
+    },
+    "EM-11": {
+      "create_dispute_estimate_ms": [
+        2,
+        10
+      ],
+      "send_statement_estimate_ms": [
+        1,
+        5
+      ],
+      "status": "Proposed, warm local DB, no network; not measured or implemented"
+    },
+    "EM-12": {
+      "google/gemini-2.5-flash/B1": {
+        "cost_usd_median": 0.000518,
+        "cost_usd_min": 0.000498,
+        "cost_usd_max": 0.000555,
+        "time_ms_median": 3046,
+        "runs": 5
+      },
+      "google/gemini-2.5-flash/B2": {
+        "cost_usd_median": 0.005156,
+        "cost_usd_min": 0.004906,
+        "cost_usd_max": 0.005298,
+        "time_ms_median": 11284,
+        "runs": 5
+      },
+      "anthropic/claude-haiku-5.5/B1": {
+        "cost_usd_median": 0.000348,
+        "cost_usd_min": 0.000329,
+        "cost_usd_max": 0.000369,
+        "time_ms_median": 4658,
+        "runs": 5
+      },
+      "anthropic/claude-haiku-5.5/B2": {
+        "cost_usd_median": 0.004161,
+        "cost_usd_min": 0.003949,
+        "cost_usd_max": 0.004823,
+        "time_ms_median": 22895,
+        "runs": 5
+      }
+    },
+    "EM-13": {
+      "dialogs_per_user_month": 20,
+      "mix": {
+        "B1": 0.3,
+        "B2": 0.7
+      },
+      "historical_scenario_projection": {
+        "anthropic/claude-haiku-5.5": {
+          "mix_usd": "0.0030171",
+          "at_800_usd": "48.2736000",
+          "at_10000_usd": "603.4200000"
+        },
+        "google/gemini-2.5-flash": {
+          "mix_usd": "0.0037646",
+          "at_800_usd": "60.2336000",
+          "at_10000_usd": "752.9200000"
+        }
+      },
+      "measured_production_distribution": false
+    },
+    "EM-14": {
+      "self_report_median_usd": 0.00048399999999999995,
+      "provider_median_usd": 0.001852,
+      "ratio": 3.83
+    },
+    "EM-15": {
+      "green": {
+        "passed": 36,
+        "failed": 0,
+        "errors": 0,
+        "total": 36,
+        "exit_code": 0,
+        "profile": "clean",
+        "set_hash": "473130ffc685"
+      },
+      "D19": {
+        "passed": 34,
+        "failed": 2,
+        "errors": 0,
+        "total": 36,
+        "exit_code": 1,
+        "profile": "clean+D19",
+        "set_hash": "473130ffc685"
+      },
+      "merge_state": "blocked",
+      "closed_unmerged": true
+    },
+    "EM-16": {
+      "local": {
+        "passed": 6,
+        "failed": 1,
+        "errors": 0,
+        "total": 7,
+        "exit_code": 1,
+        "profile": "clean",
+        "set_hash": "98ca5238d7c8"
+      },
+      "CI": {
+        "passed": 1,
+        "failed": 1,
+        "errors": 5,
+        "total": 7,
+        "exit_code": 1,
+        "profile": "clean",
+        "set_hash": "98ca5238d7c8"
+      }
+    },
+    "EM-17": {
+      "version_fields": [
+        "prompt_version",
+        "set_hash",
+        "profile",
+        "judge_model",
+        "rubric_version",
+        "elapsed"
+      ],
+      "v1": {
+        "prompt_version": "base.v1",
+        "set_hash": "2eeadf91c793",
+        "profile": "clean",
+        "judge_model": "not-used",
+        "rubric_version": "rubric.v1",
+        "elapsed": 147.9
+      },
+      "v4": {
+        "prompt_version": "base.v4",
+        "set_hash": "2eeadf91c793",
+        "profile": "clean",
+        "judge_model": "not-used",
+        "rubric_version": "rubric.v1",
+        "elapsed": 151.5
+      },
+      "pass_counts": [
+        32,
+        32
+      ]
+    },
+    "EM-18": {
+      "mutation_scores": {
+        "manual": {
+          "killed": 12,
+          "total": 12,
+          "percent": 100.0
+        },
+        "generated": {
+          "killed": 8,
+          "total": 12,
+          "percent": 66.66666666666667
+        },
+        "all": {
+          "killed": 12,
+          "total": 12,
+          "percent": 100.0
+        }
+      },
+      "time": {
+        "control_local_writing_and_review_minutes": 60,
+        "generated_human_total_minutes_approx": 90,
+        "start_finish_timestamps_available": false
+      },
+      "generated_line_coverage_pct": 100.0
+    },
+    "EM-19": {
+      "triage": [
+        9,
+        11
+      ],
+      "triage_wilson_95_pct": [
+        52.3,
+        94.9
+      ],
+      "evaluator_false_heal": [
+        0,
+        11
+      ],
+      "evaluator_wilson_95_pct": [
+        0,
+        25.9
+      ],
+      "auto_false_heal": [
+        2,
+        6
+      ],
+      "auto_wilson_95_pct": [
+        9.7,
+        70.0
+      ]
+    },
+    "EM-20": {
+      "HW13_standard_daily_restored": true,
+      "DEFECTS": "",
+      "auto_apply_B4": false,
+      "restoration_commit": "e4f236017c2f4d1b8ba8bd461154d2f372782e4c",
+      "B4_patch_PR": "https://github.com/roman-olshevskiy/paypilot-hw13/pull/6",
+      "B4_merge_or_deployment_claimed": false
+    }
+  },
+  "scope": "Historical evidence and explicitly derived planning scenarios; not a launch approval."
+}

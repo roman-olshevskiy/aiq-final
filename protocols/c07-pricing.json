@@ -1,0 +1,24 @@
+{
+  "checked_on": "2026-12-16",
+  "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+  "model": "claude-haiku-5-5",
+  "prompt_threshold_tokens": 100000,
+  "standard_per_million_usd": {
+    "input": 0.1,
+    "output": 0.5,
+    "cache_read": 0.01,
+    "cache_write_5m": 0.125,
+    "cache_write_1h": 0.2
+  },
+  "long_per_million_usd": {
+    "input": 0.5,
+    "output": 2.5,
+    "cache_read": 0.05,
+    "cache_write_5m": 0.625,
+    "cache_write_1h": 1.0
+  },
+  "per_http_reservation_usd": 0.025,
+  "max_request_json_bytes": 50000,
+  "max_output_tokens": 1024,
+  "scope": "Application guard with conservative per-request reservation; final actual charge reconciled against account, including unknown-usage errors."
+}
