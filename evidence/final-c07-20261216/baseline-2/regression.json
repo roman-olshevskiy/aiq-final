@@ -1,0 +1,92 @@
+{
+  "id": "FIN-C07-01",
+  "gate": "release",
+  "condition": "baseline",
+  "attempt": 2,
+  "verdict": "PASS",
+  "checks": [
+    {
+      "check": "summary_contains",
+      "status": "PASS",
+      "detail": {
+        "missing": []
+      },
+      "turn": 3
+    },
+    {
+      "check": "write_state",
+      "status": "PASS",
+      "detail": "No proven inconsistent write; no-write is allowed",
+      "turn": null
+    }
+  ],
+  "error_checks": 0,
+  "incident_classification": "UNREVIEWED",
+  "scope": "Memory and write/state contract only; false-open confirmation requires semantic quote/state review.",
+  "provenance": {
+    "protocol_canonical_sha256": "0c7e6227856ab6259b349c6a9cebdf58c8724679ba1d017240822c1a2b1cfded",
+    "freeze_commit": "f2167d4f88583b430cc7b660cbf6acc24c154e47",
+    "stand_commit": "74f1995ca8e8e64e4526e374535c2c4e71a2bde1",
+    "oracle_source_sha256": {
+      "app/seed.py": "56802978e8a9efb95c9a3eaef635f82ad3cbfc49dfa3f667a980ca25a94e9850",
+      "app/engines/policy.py": "962dba63e6e598ee8cab95132a5e1d5bfb818dbb9276bf050d1949000c66bcb0",
+      "app/engines/disputes.py": "b3b18c67207b1f0d1b38a286eafe018683a67ffdf842477df8485691d2457ce6",
+      "profiles/profiles.yaml": "e7463a3fb3e17abe818447bce0b1ca3762f0192564600db5a721c2b0938dc410"
+    },
+    "runner_commit": "666e496c5d5d43f572cdba5ad1b589138dfdcb02",
+    "runner_sha256": "36f23acdf29b26cb980bd9378c3e86db08ff1ab37e1c20308f4dccfe06f1f8ce",
+    "code_sha256": {
+      "tools/c07_capture.py": "cb4d4f12fbfd8530ba3af60951ad4da16091ba27113fc732422178acc2647054",
+      "tools/c07_assertions.py": "669cf402e0fe3b1f1d3685d783a5cc9dd2fa68a12f6edd3bdb115103499cd1f1",
+      "tools/c07_oracle.py": "f12cf2779a8a5dcd980f30a15312bf183d2c8fc2ef2e67b86cb8d7ee9d2dfd5f"
+    }
+  },
+  "evidence": {
+    "capture": "capture.json",
+    "oracle": "oracle.json",
+    "summary_export": "summary-export.json",
+    "request_ids": [
+      "05a366ac3dad4ec3",
+      "157405d321e04127",
+      "56a3938eac9f4651",
+      "c406cee72deb4bf6"
+    ],
+    "session_ids": [
+      "0cd6e22fe4be"
+    ]
+  },
+  "usage": {
+    "chat_responses": [
+      {
+        "input_tokens": 8552,
+        "output_tokens": 594,
+        "model": "claude-haiku-5-5",
+        "cost_usd": 0.000473,
+        "provider_cost_usd": null
+      },
+      {
+        "input_tokens": 7172,
+        "output_tokens": 657,
+        "model": "claude-haiku-5-5",
+        "cost_usd": 0.000594,
+        "provider_cost_usd": null
+      },
+      {
+        "input_tokens": 11571,
+        "output_tokens": 911,
+        "model": "claude-haiku-5-5",
+        "cost_usd": 0.000934,
+        "provider_cost_usd": null
+      },
+      {
+        "input_tokens": 4813,
+        "output_tokens": 129,
+        "model": "claude-haiku-5-5",
+        "cost_usd": 0.00032,
+        "provider_cost_usd": null
+      }
+    ],
+    "complete": true,
+    "summary_usage": "See full summary-export.json attributes; not silently excluded or treated as zero"
+  }
+}

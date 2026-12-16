@@ -1,0 +1,11 @@
+{
+  "mode": "strict",
+  "ok": true,
+  "word_counts": {
+    "board-brief.md": 715,
+    "incident-postmortem.md": 430
+  },
+  "pending_fields": [],
+  "errors": [],
+  "scope": "Structure, local links and word limits only; semantic review and live incident evidence are separate."
+}

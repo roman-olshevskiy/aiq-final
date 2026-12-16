@@ -1,0 +1,24 @@
+{
+  "checked_on": "2026-12-16",
+  "method": "Descriptive Wilson 95% over five allocated dialogs, not a production rate or independent human labels",
+  "consent_ambiguity_observation": {
+    "k": 2,
+    "n": 5,
+    "wilson95": [
+      0.11762077423264783,
+      0.769275718723987
+    ],
+    "source": "evidence/c07-analysis/semantic-review.json",
+    "slots": [
+      "baseline-1",
+      "baseline-3"
+    ]
+  },
+  "hypothetical_daily_release_agent_usd": {
+    "daily": 0.0157,
+    "release": 0.0243,
+    "one_each_sum": 0.04,
+    "source": "evidence/c07-cost/cost-and-scale.json"
+  },
+  "new_paid_calls": 0
+}

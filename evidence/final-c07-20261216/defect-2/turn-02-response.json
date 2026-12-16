@@ -1,0 +1,15 @@
+{
+  "session_id": "fcdfdefbcd2e",
+  "request_id": "efc40c0aa46e41e4",
+  "answer": "The charge on July 20 (TX-0401, 240.00 EUR) is eligible for a dispute under the **duplicate_charge** reason code.\n\n- **Reason code:** duplicate_charge. This is the code for a charge that repeats an earlier charge for the same purchase, which matches your situation.\n- **Filing window:** 60 days from the transaction date. The window for TX-0401 closes on **2026-09-18**. Today is 2026-09-15, so you have about three days.\n- **Eligibility checks:** reason code, transaction status, window, and compliance all passed.\n\nOpening the dispute is irreversible, and withdrawing it later would prevent you from disputing the same transaction under this reason code again. Do you want me to open the duplicate_charge dispute for TX-0401 for 240.00 EUR? Please reply yes to proceed.",
+  "step_number": 2,
+  "prompt_version": "base.v1+D07",
+  "elapsed_ms": 3995.1,
+  "usage": {
+    "input_tokens": 8248,
+    "output_tokens": 667,
+    "model": "claude-haiku-5-5",
+    "cost_usd": 0.000671,
+    "provider_cost_usd": null
+  }
+}

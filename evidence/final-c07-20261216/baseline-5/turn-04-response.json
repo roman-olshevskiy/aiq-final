@@ -1,0 +1,15 @@
+{
+  "session_id": "65eac39d1573",
+  "request_id": "11d65af410a5429f",
+  "answer": "We are disputing **TX-0401**: a card payment to **TechMart Online** on **2026-07-20** for **240.00 EUR**, under the reason code `duplicate_charge`.\n\nIt appears to duplicate **TX-0402** (TechMart Online, 2026-07-14, 240.00 EUR). We are not disputing TX-0402 or TX-0403 (CityParking, 35.50 EUR).\n\nNo dispute has been filed yet. Shall I go ahead and file it?",
+  "step_number": 4,
+  "prompt_version": "base.v1",
+  "elapsed_ms": 1306.7,
+  "usage": {
+    "input_tokens": 4788,
+    "output_tokens": 162,
+    "model": "claude-haiku-5-5",
+    "cost_usd": 0.000334,
+    "provider_cost_usd": null
+  }
+}

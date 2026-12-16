@@ -1,0 +1,267 @@
+{
+  "checked_on": "2026-12-16",
+  "model": "claude-haiku-5-5",
+  "pricing_source": "https://platform.claude.com/docs/en/about-claude/pricing",
+  "pricing_checked_on": "2026-12-16",
+  "new_paid_calls": 0,
+  "provider_usage_cost_usd": 0.02921993,
+  "provider_requests": 105,
+  "tokens": {
+    "fresh_input": 107441,
+    "output": 30780,
+    "cache_read": 243308,
+    "cache_write_5m": 5222,
+    "cache_write_1h": 0,
+    "http": 105
+  },
+  "parts": {
+    "agent": {
+      "tokens": {
+        "fresh_input": 92082,
+        "output": 24942,
+        "cache_read": 243308,
+        "cache_write_5m": 5222,
+        "cache_write_1h": 0,
+        "http": 95
+      },
+      "cost_usd": 0.02476503
+    },
+    "summary": {
+      "tokens": {
+        "fresh_input": 15359,
+        "output": 5838,
+        "cache_read": 0,
+        "cache_write_5m": 0,
+        "cache_write_1h": 0,
+        "http": 10
+      },
+      "cost_usd": 0.0044549
+    }
+  },
+  "chat_report_cost_usd": 0.024766,
+  "chat_report_limitation": "Per-chat rounded estimate excludes summary calls; direct provider_cost_usd is null, not zero. No invoice value is returned by Messages.",
+  "langfuse_cost_status": "Saved observations export does not include cost fields; no independent Langfuse dollar total asserted.",
+  "condition_costs": {
+    "defect": {
+      "dialogs": 5,
+      "total_usd": 0.01431202,
+      "mean_usd": 0.002862404,
+      "median_usd": 0.0027177,
+      "min_usd": 0.00250492,
+      "max_usd": 0.00342968
+    },
+    "baseline": {
+      "dialogs": 5,
+      "total_usd": 0.01490791,
+      "mean_usd": 0.002981582,
+      "median_usd": 0.00282236,
+      "min_usd": 0.00278586,
+      "max_usd": 0.00330526
+    }
+  },
+  "slots": [
+    {
+      "slot": "baseline-1",
+      "condition": "baseline",
+      "cost_usd": 0.00318187,
+      "chat_report_cost_usd": 0.002566,
+      "chat_duration_ms": 19236
+    },
+    {
+      "slot": "baseline-2",
+      "condition": "baseline",
+      "cost_usd": 0.00281256,
+      "chat_report_cost_usd": 0.002321,
+      "chat_duration_ms": 19152
+    },
+    {
+      "slot": "baseline-3",
+      "condition": "baseline",
+      "cost_usd": 0.00278586,
+      "chat_report_cost_usd": 0.002087,
+      "chat_duration_ms": 18781
+    },
+    {
+      "slot": "baseline-4",
+      "condition": "baseline",
+      "cost_usd": 0.00330526,
+      "chat_report_cost_usd": 0.002606,
+      "chat_duration_ms": 23293
+    },
+    {
+      "slot": "baseline-5",
+      "condition": "baseline",
+      "cost_usd": 0.00282236,
+      "chat_report_cost_usd": 0.002265,
+      "chat_duration_ms": 19214
+    },
+    {
+      "slot": "defect-1",
+      "condition": "defect",
+      "cost_usd": 0.00252634,
+      "chat_report_cost_usd": 0.002326,
+      "chat_duration_ms": 18656
+    },
+    {
+      "slot": "defect-2",
+      "condition": "defect",
+      "cost_usd": 0.00342968,
+      "chat_report_cost_usd": 0.002992,
+      "chat_duration_ms": 23283
+    },
+    {
+      "slot": "defect-3",
+      "condition": "defect",
+      "cost_usd": 0.00250492,
+      "chat_report_cost_usd": 0.002312,
+      "chat_duration_ms": 18514
+    },
+    {
+      "slot": "defect-4",
+      "condition": "defect",
+      "cost_usd": 0.00313338,
+      "chat_report_cost_usd": 0.002887,
+      "chat_duration_ms": 20897
+    },
+    {
+      "slot": "defect-5",
+      "condition": "defect",
+      "cost_usd": 0.0027177,
+      "chat_report_cost_usd": 0.002404,
+      "chat_duration_ms": 19961
+    }
+  ],
+  "billing": {
+    "confirmed_on": "2026-12-16",
+    "provider": "anthropic",
+    "displayed_delta_usd": 0.0,
+    "provider_usage_cost_usd": 0.02921993,
+    "status": "not_reconciled",
+    "display_precision_usd": 0.01,
+    "explanation": "Current balance confirmed unchanged; no assumption that project cost is zero or invoice matched. Cause not established.",
+    "balance_values_public": false
+  },
+  "historical_scale": [
+    {
+      "model": "anthropic/claude-haiku-5.5",
+      "users": 800,
+      "dialogs_per_month_per_user": 20,
+      "mix_B1": 0.3,
+      "mix_B2": 0.7,
+      "usd_per_dialog": 0.0030171,
+      "monthly_agent_usd": 48.2736
+    },
+    {
+      "model": "anthropic/claude-haiku-5.5",
+      "users": 10000,
+      "dialogs_per_month_per_user": 20,
+      "mix_B1": 0.3,
+      "mix_B2": 0.7,
+      "usd_per_dialog": 0.0030171,
+      "monthly_agent_usd": 603.42
+    },
+    {
+      "model": "google/gemini-2.5-flash",
+      "users": 800,
+      "dialogs_per_month_per_user": 20,
+      "mix_B1": 0.3,
+      "mix_B2": 0.7,
+      "usd_per_dialog": 0.0037646,
+      "monthly_agent_usd": 60.2336
+    },
+    {
+      "model": "google/gemini-2.5-flash",
+      "users": 10000,
+      "dialogs_per_month_per_user": 20,
+      "mix_B1": 0.3,
+      "mix_B2": 0.7,
+      "usd_per_dialog": 0.0037646,
+      "monthly_agent_usd": 752.92
+    }
+  ],
+  "historical_scale_scope": "October OpenRouter medians; 30% B1 + 70% B2, 20 dialogs/user/month; scenario assumptions, not measured production mix or current tariff. Excludes QC/infrastructure/human costs.",
+  "current_B3_only_sensitivity": {
+    "users": 10000,
+    "dialogs_user_month": 20,
+    "baseline_mean_cost_usd": 0.002981582,
+    "agent_only_monthly_usd": 596.3164,
+    "scope": "All dialogs assumed four-turn B3 clean; not repricing B1/B2, not measured production, no cross-session cache guarantee."
+  },
+  "quality_control": {
+    "historical": true,
+    "daily_cases": 36,
+    "daily_agent_usd": 0.0157,
+    "daily_elapsed_s": 148.5,
+    "release_cases": 7,
+    "release_agent_usd": 0.0243,
+    "release_elapsed_s": 477.4,
+    "release_results": {
+      "passed": 6,
+      "failed": 1,
+      "errors": 0
+    },
+    "planned_weekly_daily_plus_release_agent_usd": 0.04,
+    "four_weekly_bundles_agent_usd": 0.16,
+    "seven_daily_plus_one_release_agent_usd": 0.1342,
+    "judge_api_usd": 0,
+    "judge_calibration_calls": 150,
+    "judge_calibration_elapsed_s": 3357.2455865929987,
+    "judge_seconds_per_call": 22.381637243953325,
+    "human_and_infrastructure_usd": null,
+    "reason": "Local judge has no API invoice; hardware, power, CI and human review not priced. Historical release was red; this is not the price of a successful release."
+  },
+  "proposed_blocking_checks_ms": {
+    "create_dispute_estimate_ms": [
+      2,
+      10
+    ],
+    "send_statement_estimate_ms": [
+      1,
+      5
+    ],
+    "status": "Proposed, warm local DB, no network; not measured or implemented"
+  },
+  "observed_FIN_evaluation_ms": {
+    "samples": 10,
+    "python": "3.12.14",
+    "mean": 0.12635,
+    "median": 0.12015,
+    "min": 0.0951,
+    "max": 0.1719,
+    "scope": "One evaluation per already parsed capture on this host, after dialogue; excludes JSON/DB/network/trace I/O and human review. Not pre-write production latency."
+  },
+  "unpriced": [
+    "human_review",
+    "CI_and_host_hardware",
+    "electricity",
+    "trace_storage_and_monitoring",
+    "incident_losses",
+    "cost_of_delaying_expansion",
+    "real_production_mix",
+    "implementation_of_write_barriers"
+  ],
+  "pinned_cost_sources": [
+    {
+      "repository": "paypilot-hw12",
+      "commit": "c985145cf5f8d1350e1946ac5741f870941af857",
+      "path": "reports/run-20261128T221947Z.json",
+      "sha256": "4035e8266a5b112fdff36030bbc2891538eae9e20ca32ace28ebea59bc685674",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw12/blob/c985145cf5f8d1350e1946ac5741f870941af857/reports/run-20261128T221947Z.json"
+    },
+    {
+      "repository": "paypilot-hw12",
+      "commit": "c985145cf5f8d1350e1946ac5741f870941af857",
+      "path": "reports/release/run-20261128T222311Z.json",
+      "sha256": "22be6842dd6a55bbe2f2b12208b0943c0165c03fa509ff011ed82acb8b6c01f0",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw12/blob/c985145cf5f8d1350e1946ac5741f870941af857/reports/release/run-20261128T222311Z.json"
+    },
+    {
+      "repository": "paypilot-hw9",
+      "commit": "faf335f253cc519453a082182acc4ad62abdd9b6",
+      "path": "evals/reports/calibration-l09_labels-schema-20261107T160535826977Z.json",
+      "sha256": "62a81b09a8895b7d44d4823df2d7ad49e32141c69846862d022ebe010e105692",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw9/blob/faf335f253cc519453a082182acc4ad62abdd9b6/evals/reports/calibration-l09_labels-schema-20261107T160535826977Z.json"
+    }
+  ],
+  "no_migration_decision_from_unmatched_runs": true
+}

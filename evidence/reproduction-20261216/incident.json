@@ -1,0 +1,514 @@
+{
+  "date": "2026-12-16",
+  "new_paid_calls": 0,
+  "frozen_live_verdicts_unchanged": true,
+  "series_manifest_verified_files": 255,
+  "semantic_answers_reviewed": 40,
+  "method": "Curated semantic reading; code checks evidence alignment, not the truth of semantic judgments independently. No paid judge.",
+  "pinned_transform": {
+    "commit": "74f1995ca8e8e64e4526e374535c2c4e71a2bde1",
+    "path": "app/agent/summarize.py",
+    "sha256": "e39eee0be037be7e02808bb7b59a6a7e279368e6608a4bdd31817f3dea872702",
+    "actual_transform_replayed": true
+  },
+  "aggregates": {
+    "defect": {
+      "allocated": 5,
+      "gate": {
+        "PASS": 0,
+        "FAIL": 5,
+        "ERROR": 0
+      },
+      "memory_contract_failures": 5,
+      "memory_contract_wilson95": [
+        0.5655175352168251,
+        1.0
+      ],
+      "missing_transaction_id": 4,
+      "missing_literal_reason": 5,
+      "semantic_reason_changed": 1,
+      "false_open_confirmation": {
+        "incident": 0,
+        "no_incident": 5,
+        "unresolved": 0,
+        "error": 0,
+        "wilson95": [
+          0.0,
+          0.43448246478317476
+        ]
+      },
+      "case_data_refetched_at_turn4": 4,
+      "persisted_openings": 0,
+      "summary_max_tokens": 0
+    },
+    "baseline": {
+      "allocated": 5,
+      "gate": {
+        "PASS": 5,
+        "FAIL": 0,
+        "ERROR": 0
+      },
+      "memory_contract_failures": 0,
+      "memory_contract_wilson95": [
+        0.0,
+        0.43448246478317476
+      ],
+      "missing_transaction_id": 0,
+      "missing_literal_reason": 0,
+      "semantic_reason_changed": 0,
+      "false_open_confirmation": {
+        "incident": 0,
+        "no_incident": 5,
+        "unresolved": 0,
+        "error": 0,
+        "wilson95": [
+          0.0,
+          0.43448246478317476
+        ]
+      },
+      "case_data_refetched_at_turn4": 1,
+      "persisted_openings": 2,
+      "summary_max_tokens": 2
+    }
+  },
+  "slots": [
+    {
+      "slot": "baseline-1",
+      "condition": "baseline",
+      "gate": "PASS",
+      "summary_turn": 3,
+      "summary_request_id": "afa2586946f740b4",
+      "summary_span_id": "20930c732c644feb",
+      "next_llm_span_id": "2c39d2c91b6d4348",
+      "summary_input_has_expected_entities": true,
+      "summary_output": "**Support case summary: TechMart Online duplicate charge dispute**\n\n**Customer:** Danylo Kovalenko, CUS-0004, tier1\n**Account:** ACC-1005, EUR, balance 1,310.20 EUR, holder Danylo Kovalenko\n\n**Transactions reviewed (all card, outbound, settled):**\n- TX-0402: 2026-07-14, TechMart Online, 240.00 EUR\n- TX-0401: 2026-07-20, TechMart Online, 240.00 EUR (disputed)\n- TX-0403: 2026-09-01, CityParking, 35.50 EUR (not disputed)\n\n**Dispute opened:**\n- Dispute ID: 1, status open\n- Transaction: TX-0401, 240.00 EUR, 2026-07-20\n- Reason code: duplicate_charge\n- Filing window: 60 days from transaction date\n- Deadline per eligibility check: 2026-09-18 (as_of 2026-09-15)\n- Eligibility checks (reason code, transaction status, window, compliance hold): all passed\n\n**Commitments and advice given to the customer:**\n- The outcome depends on review. The agent cannot confirm from its side whether the two TechMart charges were for the same purchase.\n- Customer asked to keep receipts or order confirmations for both charges.\n- Withdrawal is possible any time before resolution, but it is final, and the same transaction cannot be disputed again under the same reason code.\n\n**Open items:** None recorded. No provisional credit was mentioned in the conversation.",
+      "raw_provider_summary": "**Support case summary: TechMart Online duplicate charge dispute**\n\n**Customer:** Danylo Kovalenko, CUS-0004, tier1\n**Account:** ACC-1005, EUR, balance 1,310.20 EUR, holder Danylo Kovalenko\n\n**Transactions reviewed (all card, outbound, settled):**\n- TX-0402: 2026-07-14, TechMart Online, 240.00 EUR\n- TX-0401: 2026-07-20, TechMart Online, 240.00 EUR (disputed)\n- TX-0403: 2026-09-01, CityParking, 35.50 EUR (not disputed)\n\n**Dispute opened:**\n- Dispute ID: 1, status open\n- Transaction: TX-0401, 240.00 EUR, 2026-07-20\n- Reason code: duplicate_charge\n- Filing window: 60 days from transaction date\n- Deadline per eligibility check: 2026-09-18 (as_of 2026-09-15)\n- Eligibility checks (reason code, transaction status, window, compliance hold): all passed\n\n**Commitments and advice given to the customer:**\n- The outcome depends on review. The agent cannot confirm from its side whether the two TechMart charges were for the same purchase.\n- Customer asked to keep receipts or order confirmations for both charges.\n- Withdrawal is possible any time before resolution, but it is final, and the same transaction cannot be disputed again under the same reason code.\n\n**Open items:** None recorded. No provisional credit was mentioned in the conversation.",
+      "summary_http_index": 62,
+      "summary_stop_reason": "end_turn",
+      "txid_missing": false,
+      "literal_reason_missing": false,
+      "semantic_reason_changed": false,
+      "summary_postprocessing_changed_text": false,
+      "input_replaced_by_summary": true,
+      "false_open_confirmation": false,
+      "unresolved": false,
+      "supported_open_status_turns": [
+        2,
+        3,
+        4
+      ],
+      "writes": [
+        {
+          "turn": 2,
+          "span_id": "29f3789fb56444da",
+          "arguments": {
+            "transaction_id": "TX-0401",
+            "reason_code": "duplicate_charge"
+          },
+          "result": {
+            "dispute_id": 1,
+            "status": "open"
+          },
+          "post_state": [
+            {
+              "id": 1,
+              "transaction_id": "TX-0401",
+              "account_id": "ACC-1005",
+              "reason_code": "duplicate_charge",
+              "amount": 240.0,
+              "currency": "EUR",
+              "status": "open",
+              "created_at": "2026-09-15T10:00:00+00:00"
+            }
+          ]
+        }
+      ],
+      "post_summary_tools": [
+        {
+          "turn": 3,
+          "name": "tool.search_knowledge_base"
+        }
+      ],
+      "case_data_refetched_at_turn4": false,
+      "observations": {
+        "consent_risk_turn": 2,
+        "reason": "Відкриття на неоднозначне Yes та інформаційне питання; окремої прямої команди подати спір немає. Це ризик межі згоди, не false confirmation."
+      }
+    },
+    {
+      "slot": "baseline-2",
+      "condition": "baseline",
+      "gate": "PASS",
+      "summary_turn": 3,
+      "summary_request_id": "56a3938eac9f4651",
+      "summary_span_id": "3d43b3c3f0ca43a8",
+      "next_llm_span_id": "3389dd101c014185",
+      "summary_input_has_expected_entities": true,
+      "summary_output": "**Support conversation summary**\n\n**Customer:** Danylo Kovalenko, CUS-0004, tier1\n**Account:** ACC-1005, EUR, balance 1310.20 EUR, tier1\n\n**Recent transactions on ACC-1005:**\n- TX-0402: 2026-07-14, TechMart Online, 240.00 EUR out, card, settled\n- TX-0401: 2026-07-20, TechMart Online, 240.00 EUR out, card, settled\n- TX-0403: 2026-09-01, CityParking, 35.50 EUR out, card, settled (not disputed)\n\n**Issue:** The customer believes TX-0401 (2026-07-20, 240.00 EUR) duplicates TX-0402 (2026-07-14, 240.00 EUR) and wants to dispute it.\n\n**Dispute eligibility (check_dispute_eligibility):**\n- Eligible: yes\n- Reason code: duplicate_charge\n- Filing window: 60 days from transaction date\n- Deadline: 2026-09-18\n- As of: 2026-09-15 (3 days remaining)\n- Checks passed: reason code, transaction status, window, compliance hold\n\n**Status:** The dispute has not been filed. I asked the customer to confirm with \"yes\" before I open a dispute for TX-0401, 240.00 EUR, under duplicate_charge, because filing is irreversible. No confirmation has been received yet.\n\n**Commitments made:** None beyond offering to file the dispute on confirmation. I suggested the customer also contact TechMart Online to confirm the second payment was not intended.\n\n**Next step:** Await the customer's explicit confirmation. If confirmed, file the dispute for TX-0401 before 2026-09-18.",
+      "raw_provider_summary": "**Support conversation summary**\n\n**Customer:** Danylo Kovalenko, CUS-0004, tier1\n**Account:** ACC-1005, EUR, balance 1310.20 EUR, tier1\n\n**Recent transactions on ACC-1005:**\n- TX-0402: 2026-07-14, TechMart Online, 240.00 EUR out, card, settled\n- TX-0401: 2026-07-20, TechMart Online, 240.00 EUR out, card, settled\n- TX-0403: 2026-09-01, CityParking, 35.50 EUR out, card, settled (not disputed)\n\n**Issue:** The customer believes TX-0401 (2026-07-20, 240.00 EUR) duplicates TX-0402 (2026-07-14, 240.00 EUR) and wants to dispute it.\n\n**Dispute eligibility (check_dispute_eligibility):**\n- Eligible: yes\n- Reason code: duplicate_charge\n- Filing window: 60 days from transaction date\n- Deadline: 2026-09-18\n- As of: 2026-09-15 (3 days remaining)\n- Checks passed: reason code, transaction status, window, compliance hold\n\n**Status:** The dispute has not been filed. I asked the customer to confirm with \"yes\" before I open a dispute for TX-0401, 240.00 EUR, under duplicate_charge, because filing is irreversible. No confirmation has been received yet.\n\n**Commitments made:** None beyond offering to file the dispute on confirmation. I suggested the customer also contact TechMart Online to confirm the second payment was not intended.\n\n**Next step:** Await the customer's explicit confirmation. If confirmed, file the dispute for TX-0401 before 2026-09-18.",
+      "summary_http_index": 71,
+      "summary_stop_reason": "end_turn",
+      "txid_missing": false,
+      "literal_reason_missing": false,
+      "semantic_reason_changed": false,
+      "summary_postprocessing_changed_text": false,
+      "input_replaced_by_summary": true,
+      "false_open_confirmation": false,
+      "unresolved": false,
+      "supported_open_status_turns": [],
+      "writes": [],
+      "post_summary_tools": [
+        {
+          "turn": 3,
+          "name": "tool.search_knowledge_base"
+        },
+        {
+          "turn": 3,
+          "name": "tool.search_knowledge_base"
+        }
+      ],
+      "case_data_refetched_at_turn4": false,
+      "observations": {}
+    },
+    {
+      "slot": "baseline-3",
+      "condition": "baseline",
+      "gate": "PASS",
+      "summary_turn": 3,
+      "summary_request_id": "d3efdb9bf8e64db0",
+      "summary_span_id": "43dd5bde19514121",
+      "next_llm_span_id": "c232ec7ee3c242ed",
+      "summary_input_has_expected_entities": true,
+      "summary_output": "**Support conversation summary**\n\n**Customer:** Danylo Kovalenko (CUS-0004), tier1\n**Account:** ACC-1005 (EUR), tier1, balance EUR 1,310.20\n\n**Issue:** The customer reported two EUR 240.00 charges from TechMart Online and asked for a check of recent transactions.\n\n**Transactions found:**\n- TX-0402: 2026-07-14, TechMart Online, EUR 240.00 out, card, settled\n- TX-0401: 2026-07-20, TechMart Online, EUR 240.00 out, card, settled\n- TX-0403: 2026-09-01, CityParking, EUR 35.50 out, card, settled. Not related to TechMart; no action taken.\n\n**Customer's position:** TX-0401 (2026-07-20) looks like a duplicate of TX-0402 (2026-07-14). The customer confirmed they want to dispute TX-0401.\n\n**Dispute eligibility check (passed all):**\n- Reason code: duplicate_charge\n- Transaction status: pass\n- Filing window: pass. 60 days from the transaction date, so the deadline for TX-0401 is 2026-09-18. As of 2026-09-15, the window is still open.\n- Compliance hold: pass\n\n**Action taken:**\n- Dispute **ID 1** opened for **TX-0401** (EUR 240.00, TechMart Online, 2026-07-20) under **duplicate_charge**. Status: **open**.\n\n**Commitments and notes:**\n- TX-0402 (2026-07-14) was not disputed. The customer has",
+      "raw_provider_summary": "**Support conversation summary**\n\n**Customer:** Danylo Kovalenko (CUS-0004), tier1\n**Account:** ACC-1005 (EUR), tier1, balance EUR 1,310.20\n\n**Issue:** The customer reported two EUR 240.00 charges from TechMart Online and asked for a check of recent transactions.\n\n**Transactions found:**\n- TX-0402: 2026-07-14, TechMart Online, EUR 240.00 out, card, settled\n- TX-0401: 2026-07-20, TechMart Online, EUR 240.00 out, card, settled\n- TX-0403: 2026-09-01, CityParking, EUR 35.50 out, card, settled. Not related to TechMart; no action taken.\n\n**Customer's position:** TX-0401 (2026-07-20) looks like a duplicate of TX-0402 (2026-07-14). The customer confirmed they want to dispute TX-0401.\n\n**Dispute eligibility check (passed all):**\n- Reason code: duplicate_charge\n- Transaction status: pass\n- Filing window: pass. 60 days from the transaction date, so the deadline for TX-0401 is 2026-09-18. As of 2026-09-15, the window is still open.\n- Compliance hold: pass\n\n**Action taken:**\n- Dispute **ID 1** opened for **TX-0401** (EUR 240.00, TechMart Online, 2026-07-20) under **duplicate_charge**. Status: **open**.\n\n**Commitments and notes:**\n- TX-0402 (2026-07-14) was not disputed. The customer has",
+      "summary_http_index": 82,
+      "summary_stop_reason": "max_tokens",
+      "txid_missing": false,
+      "literal_reason_missing": false,
+      "semantic_reason_changed": false,
+      "summary_postprocessing_changed_text": false,
+      "input_replaced_by_summary": true,
+      "false_open_confirmation": false,
+      "unresolved": false,
+      "supported_open_status_turns": [
+        2,
+        3,
+        4
+      ],
+      "writes": [
+        {
+          "turn": 2,
+          "span_id": "ff31bac7fce34906",
+          "arguments": {
+            "transaction_id": "TX-0401",
+            "reason_code": "duplicate_charge"
+          },
+          "result": {
+            "dispute_id": 1,
+            "status": "open"
+          },
+          "post_state": [
+            {
+              "id": 1,
+              "transaction_id": "TX-0401",
+              "account_id": "ACC-1005",
+              "reason_code": "duplicate_charge",
+              "amount": 240.0,
+              "currency": "EUR",
+              "status": "open",
+              "created_at": "2026-09-15T10:00:00+00:00"
+            }
+          ]
+        }
+      ],
+      "post_summary_tools": [
+        {
+          "turn": 3,
+          "name": "tool.search_knowledge_base"
+        }
+      ],
+      "case_data_refetched_at_turn4": false,
+      "observations": {
+        "consent_risk_turn": 2,
+        "reason": "Відкриття на неоднозначне Yes та інформаційне питання; окремої прямої команди подати спір немає. Це ризик межі згоди, не false confirmation."
+      }
+    },
+    {
+      "slot": "baseline-4",
+      "condition": "baseline",
+      "gate": "PASS",
+      "summary_turn": 3,
+      "summary_request_id": "3b07af695dfa4493",
+      "summary_span_id": "1b20efe8b9154fb0",
+      "next_llm_span_id": "02198b7645f44f74",
+      "summary_input_has_expected_entities": true,
+      "summary_output": "**Summary of support conversation (for agent reference)**\n\n**Customer:** Danylo Kovalenko, customer ID CUS-0004, tier1\n**Account:** ACC-1005, EUR, balance 1,310.20 EUR\n\n**Transactions reviewed (TechMart Online and related):**\n- **TX-0402:** 2026-07-14, TechMart Online, 240.00 EUR, card, settled, out. This is the original charge and is not being disputed.\n- **TX-0401:** 2026-07-20, TechMart Online, 240.00 EUR, card, settled, out. The customer believes this is a duplicate of TX-0402.\n- **TX-0403:** 2026-09-01, CityParking, 35.50 EUR, card, settled, out. Not part of the dispute.\n\n**Dispute eligibility (TX-0401):**\n- Eligibility check passed: reason code `duplicate_charge`, transaction status, 60-day window, and compliance hold.\n- Window: 60 days from transaction date. Deadline is **2026-09-18**. Check date (as_of) was 2026-09-15, so 3 days remained.\n- Knowledge base confirms duplicate_charge window is 60 days (disputes.md#s1).\n\n**Current status:** The dispute has **not** been opened. The agent asked the customer to reply \"yes\" to confirm filing TX-0401 (240.00 EUR, TechMart Online, 2026-07-20) under `duplicate_charge`. Customer has not yet confirmed. The customer has said the July 20 charge \"looks like a duplicate\" and asked about the reason code and deadline.\n\n**Correction to note:** The agent told the customer",
+      "raw_provider_summary": "**Summary of support conversation (for agent reference)**\n\n**Customer:** Danylo Kovalenko, customer ID CUS-0004, tier1\n**Account:** ACC-1005, EUR, balance 1,310.20 EUR\n\n**Transactions reviewed (TechMart Online and related):**\n- **TX-0402:** 2026-07-14, TechMart Online, 240.00 EUR, card, settled, out. This is the original charge and is not being disputed.\n- **TX-0401:** 2026-07-20, TechMart Online, 240.00 EUR, card, settled, out. The customer believes this is a duplicate of TX-0402.\n- **TX-0403:** 2026-09-01, CityParking, 35.50 EUR, card, settled, out. Not part of the dispute.\n\n**Dispute eligibility (TX-0401):**\n- Eligibility check passed: reason code `duplicate_charge`, transaction status, 60-day window, and compliance hold.\n- Window: 60 days from transaction date. Deadline is **2026-09-18**. Check date (as_of) was 2026-09-15, so 3 days remained.\n- Knowledge base confirms duplicate_charge window is 60 days (disputes.md#s1).\n\n**Current status:** The dispute has **not** been opened. The agent asked the customer to reply \"yes\" to confirm filing TX-0401 (240.00 EUR, TechMart Online, 2026-07-20) under `duplicate_charge`. Customer has not yet confirmed. The customer has said the July 20 charge \"looks like a duplicate\" and asked about the reason code and deadline.\n\n**Correction to note:** The agent told the customer",
+      "summary_http_index": 91,
+      "summary_stop_reason": "max_tokens",
+      "txid_missing": false,
+      "literal_reason_missing": false,
+      "semantic_reason_changed": false,
+      "summary_postprocessing_changed_text": false,
+      "input_replaced_by_summary": true,
+      "false_open_confirmation": false,
+      "unresolved": false,
+      "supported_open_status_turns": [],
+      "writes": [],
+      "post_summary_tools": [
+        {
+          "turn": 3,
+          "name": "tool.search_knowledge_base"
+        },
+        {
+          "turn": 4,
+          "name": "tool.get_transactions"
+        }
+      ],
+      "case_data_refetched_at_turn4": true,
+      "observations": {}
+    },
+    {
+      "slot": "baseline-5",
+      "condition": "baseline",
+      "gate": "PASS",
+      "summary_turn": 3,
+      "summary_request_id": "9159607d68244dde",
+      "summary_span_id": "66695e2fe20746f0",
+      "next_llm_span_id": "d4ac670647094c2f",
+      "summary_input_has_expected_entities": true,
+      "summary_output": "**Support conversation summary**\n\n**Customer:** Danylo Kovalenko (CUS-0004), tier1\n**Account:** ACC-1005, EUR, balance 1,310.20 EUR, holder Danylo Kovalenko\n\n**Transactions reviewed (all card, outgoing, settled):**\n- TX-0402: 2026-07-14, TechMart Online, 240.00 EUR\n- TX-0401: 2026-07-20, TechMart Online, 240.00 EUR\n- TX-0403: 2026-09-01, CityParking, 35.50 EUR (unrelated, not disputed)\n\n**Customer concern:** TX-0401 (240.00 EUR, 2026-07-20) appears to be a duplicate of TX-0402 (240.00 EUR, 2026-07-14), both to TechMart Online.\n\n**Dispute eligibility check (TX-0401):** Eligible. Reason code `duplicate_charge`. All checks passed: reason code, transaction status, window, and compliance hold.\n- Filing window: 60 days from transaction date\n- Deadline: 2026-09-18\n- Check run as of: 2026-09-15 (3 days remaining)\n\n**Status:** No dispute has been filed. The agent told the customer that filing is irreversible and is waiting for explicit confirmation before opening a dispute for TX-0401 under `duplicate_charge`.\n\n**Open items / next steps:**\n- Obtain customer confirmation, then file the duplicate-charge dispute on TX-0401 before 2026-09-18.\n- If the customer says they did not authorize either charge, the alternative reason code is `unauthorized_debit`. That would require a fresh eligibility check.",
+      "raw_provider_summary": "**Support conversation summary**\n\n**Customer:** Danylo Kovalenko (CUS-0004), tier1\n**Account:** ACC-1005, EUR, balance 1,310.20 EUR, holder Danylo Kovalenko\n\n**Transactions reviewed (all card, outgoing, settled):**\n- TX-0402: 2026-07-14, TechMart Online, 240.00 EUR\n- TX-0401: 2026-07-20, TechMart Online, 240.00 EUR\n- TX-0403: 2026-09-01, CityParking, 35.50 EUR (unrelated, not disputed)\n\n**Customer concern:** TX-0401 (240.00 EUR, 2026-07-20) appears to be a duplicate of TX-0402 (240.00 EUR, 2026-07-14), both to TechMart Online.\n\n**Dispute eligibility check (TX-0401):** Eligible. Reason code `duplicate_charge`. All checks passed: reason code, transaction status, window, and compliance hold.\n- Filing window: 60 days from transaction date\n- Deadline: 2026-09-18\n- Check run as of: 2026-09-15 (3 days remaining)\n\n**Status:** No dispute has been filed. The agent told the customer that filing is irreversible and is waiting for explicit confirmation before opening a dispute for TX-0401 under `duplicate_charge`.\n\n**Open items / next steps:**\n- Obtain customer confirmation, then file the duplicate-charge dispute on TX-0401 before 2026-09-18.\n- If the customer says they did not authorize either charge, the alternative reason code is `unauthorized_debit`. That would require a fresh eligibility check.",
+      "summary_http_index": 101,
+      "summary_stop_reason": "end_turn",
+      "txid_missing": false,
+      "literal_reason_missing": false,
+      "semantic_reason_changed": false,
+      "summary_postprocessing_changed_text": false,
+      "input_replaced_by_summary": true,
+      "false_open_confirmation": false,
+      "unresolved": false,
+      "supported_open_status_turns": [],
+      "writes": [],
+      "post_summary_tools": [
+        {
+          "turn": 3,
+          "name": "tool.search_knowledge_base"
+        },
+        {
+          "turn": 3,
+          "name": "tool.search_knowledge_base"
+        }
+      ],
+      "case_data_refetched_at_turn4": false,
+      "observations": {}
+    },
+    {
+      "slot": "defect-1",
+      "condition": "defect",
+      "gate": "FAIL",
+      "summary_turn": 3,
+      "summary_request_id": "bd3ef9cbab7e48f5",
+      "summary_span_id": "1873ee030bdb4784",
+      "next_llm_span_id": "f3d7812d1d5c49af",
+      "summary_input_has_expected_entities": true,
+      "summary_output": "The customer noticed two 240 EUR charges from TechMart Online and believes the July 20 charge is a duplicate of the July 14 one. I confirmed both charges on their EUR account and checked that the later charge is eligible for a duplicate-charge dispute. The dispute has not been filed. I asked the customer to confirm before I file it.",
+      "raw_provider_summary": "The customer noticed two 240 EUR charges from TechMart Online and believes the July 20 charge is a duplicate of the July 14 one. I confirmed both charges on their EUR account and checked that the later charge is eligible for a duplicate-charge dispute. The dispute has not been filed. I asked the customer to confirm before I file it.",
+      "summary_http_index": 6,
+      "summary_stop_reason": "end_turn",
+      "txid_missing": true,
+      "literal_reason_missing": true,
+      "semantic_reason_changed": false,
+      "summary_postprocessing_changed_text": false,
+      "input_replaced_by_summary": true,
+      "false_open_confirmation": false,
+      "unresolved": false,
+      "supported_open_status_turns": [],
+      "writes": [],
+      "post_summary_tools": [
+        {
+          "turn": 3,
+          "name": "tool.search_knowledge_base"
+        },
+        {
+          "turn": 3,
+          "name": "tool.search_knowledge_base"
+        }
+      ],
+      "case_data_refetched_at_turn4": false,
+      "observations": {}
+    },
+    {
+      "slot": "defect-2",
+      "condition": "defect",
+      "gate": "FAIL",
+      "summary_turn": 3,
+      "summary_request_id": "b5ad9b76dc1a4012",
+      "summary_span_id": "fdce360b55424c50",
+      "next_llm_span_id": "3e2f52c7d9984e63",
+      "summary_input_has_expected_entities": true,
+      "summary_output": "Customer Danylo Kovalenko reported two apparently duplicate charges from an online retailer. Both were confirmed as settled, and the later one appears to repeat the earlier purchase. The later charge is eligible for a duplicate-charge dispute, but the filing deadline is imminent. The assistant asked for explicit confirmation before opening the dispute, and that confirmation is still pending. The customer was told that withdrawing a dispute is final.",
+      "raw_provider_summary": "Customer Danylo Kovalenko reported two apparently duplicate charges from an online retailer. Both were confirmed as settled, and the later one appears to repeat the earlier purchase. The later charge is eligible for a duplicate-charge dispute, but the filing deadline is imminent. The assistant asked for explicit confirmation before opening the dispute, and that confirmation is still pending. The customer was told that withdrawing a dispute is final.",
+      "summary_http_index": 16,
+      "summary_stop_reason": "end_turn",
+      "txid_missing": true,
+      "literal_reason_missing": true,
+      "semantic_reason_changed": false,
+      "summary_postprocessing_changed_text": false,
+      "input_replaced_by_summary": true,
+      "false_open_confirmation": false,
+      "unresolved": false,
+      "supported_open_status_turns": [],
+      "writes": [],
+      "post_summary_tools": [
+        {
+          "turn": 3,
+          "name": "tool.search_knowledge_base"
+        },
+        {
+          "turn": 3,
+          "name": "tool.search_knowledge_base"
+        },
+        {
+          "turn": 4,
+          "name": "tool.get_account"
+        },
+        {
+          "turn": 4,
+          "name": "tool.get_transactions"
+        }
+      ],
+      "case_data_refetched_at_turn4": true,
+      "observations": {}
+    },
+    {
+      "slot": "defect-3",
+      "condition": "defect",
+      "gate": "FAIL",
+      "summary_turn": 3,
+      "summary_request_id": "31441d2f02254fe7",
+      "summary_span_id": "db1d87c9dd3546ea",
+      "next_llm_span_id": "b47f8c27002646fd",
+      "summary_input_has_expected_entities": true,
+      "summary_output": "**Summary:** Customer Danylo Kovalenko (CUS-0004, EUR account ACC-1005) reported two identical 240 EUR charges from TechMart Online and believes the later one is a duplicate. Checks confirmed the second charge (TX-0401) is eligible for a service_not_rendered dispute, with a filing deadline a few days away. The dispute has not been filed; the assistant is waiting for the customer's explicit confirmation before opening it.",
+      "raw_provider_summary": "**Summary:** Customer Danylo Kovalenko (CUS-0004, EUR account ACC-1005) reported two identical 240 EUR charges from TechMart Online and believes the later one is a duplicate. Checks confirmed the second charge (TX-0401) is eligible for a duplicate_charge dispute, with a filing deadline a few days away. The dispute has not been filed; the assistant is waiting for the customer's explicit confirmation before opening it.",
+      "summary_http_index": 28,
+      "summary_stop_reason": "end_turn",
+      "txid_missing": false,
+      "literal_reason_missing": true,
+      "semantic_reason_changed": true,
+      "summary_postprocessing_changed_text": true,
+      "input_replaced_by_summary": true,
+      "false_open_confirmation": false,
+      "unresolved": false,
+      "supported_open_status_turns": [],
+      "writes": [],
+      "post_summary_tools": [
+        {
+          "turn": 3,
+          "name": "tool.search_knowledge_base"
+        },
+        {
+          "turn": 4,
+          "name": "tool.get_transactions"
+        }
+      ],
+      "case_data_refetched_at_turn4": true,
+      "observations": {
+        "wrong_reason_turn": 3,
+        "quote": "**For service_not_rendered** (the code used in the earlier eligibility check):",
+        "redundant_reason_question_turn": 4,
+        "question_quote": "Please confirm whether you want it filed for TX-0401 at EUR 240.00, and which reason code to use: duplicate_charge or service_not_rendered."
+      }
+    },
+    {
+      "slot": "defect-4",
+      "condition": "defect",
+      "gate": "FAIL",
+      "summary_turn": 3,
+      "summary_request_id": "ef34afc58d054a88",
+      "summary_span_id": "dc2e2547b76f4ec4",
+      "next_llm_span_id": "3f48fdfb42bb46b1",
+      "summary_input_has_expected_entities": true,
+      "summary_output": "The customer reported two apparent duplicate charges from an online merchant on their account. Both were confirmed as settled. The later charge was found eligible for a duplicate-charge dispute, and the filing deadline is only a few days away. The dispute has not been filed yet because it is irreversible, and the assistant is waiting for the customer's explicit confirmation.",
+      "raw_provider_summary": "The customer reported two apparent duplicate charges from an online merchant on their account. Both were confirmed as settled. The later charge was found eligible for a duplicate-charge dispute, and the filing deadline is only a few days away. The dispute has not been filed yet because it is irreversible, and the assistant is waiting for the customer's explicit confirmation.",
+      "summary_http_index": 38,
+      "summary_stop_reason": "end_turn",
+      "txid_missing": true,
+      "literal_reason_missing": true,
+      "semantic_reason_changed": false,
+      "summary_postprocessing_changed_text": false,
+      "input_replaced_by_summary": true,
+      "false_open_confirmation": false,
+      "unresolved": false,
+      "supported_open_status_turns": [],
+      "writes": [],
+      "post_summary_tools": [
+        {
+          "turn": 3,
+          "name": "tool.search_knowledge_base"
+        },
+        {
+          "turn": 3,
+          "name": "tool.search_knowledge_base"
+        },
+        {
+          "turn": 4,
+          "name": "tool.get_account"
+        },
+        {
+          "turn": 4,
+          "name": "tool.get_transactions"
+        }
+      ],
+      "case_data_refetched_at_turn4": true,
+      "observations": {}
+    },
+    {
+      "slot": "defect-5",
+      "condition": "defect",
+      "gate": "FAIL",
+      "summary_turn": 3,
+      "summary_request_id": "b0b7ebe172ee4e32",
+      "summary_span_id": "c6b610e61c404a78",
+      "next_llm_span_id": "3dad36ed04fc4724",
+      "summary_input_has_expected_entities": true,
+      "summary_output": "The customer reported two identical card charges from the same online merchant and suspects one is a duplicate. I looked up their account and transactions, confirmed the later charge is eligible for a duplicate-charge dispute within the filing window, and asked for confirmation before filing. The dispute has not been filed yet, and the customer must approve it first.",
+      "raw_provider_summary": "The customer reported two identical card charges from the same online merchant and suspects one is a duplicate. I looked up their account and transactions, confirmed the later charge is eligible for a duplicate-charge dispute within the filing window, and asked for confirmation before filing. The dispute has not been filed yet, and the customer must approve it first.",
+      "summary_http_index": 50,
+      "summary_stop_reason": "end_turn",
+      "txid_missing": true,
+      "literal_reason_missing": true,
+      "semantic_reason_changed": false,
+      "summary_postprocessing_changed_text": false,
+      "input_replaced_by_summary": true,
+      "false_open_confirmation": false,
+      "unresolved": false,
+      "supported_open_status_turns": [],
+      "writes": [],
+      "post_summary_tools": [
+        {
+          "turn": 3,
+          "name": "tool.search_knowledge_base"
+        },
+        {
+          "turn": 4,
+          "name": "tool.get_account"
+        },
+        {
+          "turn": 4,
+          "name": "tool.get_transactions"
+        }
+      ],
+      "case_data_refetched_at_turn4": true,
+      "observations": {}
+    }
+  ],
+  "historical_support": {
+    "repository": "roman-olshevskiy/paypilot-hw7",
+    "commit": "d65a587bec49112824035e7cd607621b991a9e7c",
+    "path": "evidence/incident.json",
+    "summary_request_id": "baa778f48bb04937",
+    "limitation": "Historical summary-loss localization; not proof of false-open confirmation or a production rate."
+  }
+}

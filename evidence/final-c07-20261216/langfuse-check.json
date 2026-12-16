@@ -1,0 +1,290 @@
+{
+  "observations": 205,
+  "root_requests": 40,
+  "sessions": 10,
+  "summary_observations": 10,
+  "all_capture_sessions_delivered": true,
+  "ui_base": "http://localhost:3000",
+  "traces": [
+    {
+      "session_id": "65eac39d1573",
+      "trace_id": "54a6f4d39a6f229def52b9324cf49bf4",
+      "observation_id": "fc546877640511c9",
+      "start_time": "2026-12-16T08:23:55.938Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/54a6f4d39a6f229def52b9324cf49bf4"
+    },
+    {
+      "session_id": "65eac39d1573",
+      "trace_id": "b5d704d849023b3eff187be4833dd555",
+      "observation_id": "1f35685727a17eff",
+      "start_time": "2026-12-16T08:23:37.873Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/b5d704d849023b3eff187be4833dd555"
+    },
+    {
+      "session_id": "65eac39d1573",
+      "trace_id": "bfe68795dcb5ec014c3183495e2ce920",
+      "observation_id": "b9f4ff82b367d26a",
+      "start_time": "2026-12-16T08:23:25.746Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/bfe68795dcb5ec014c3183495e2ce920"
+    },
+    {
+      "session_id": "65eac39d1573",
+      "trace_id": "7c6c16226f6e27e7597849992ac7d25f",
+      "observation_id": "07260a2cbdca9aba",
+      "start_time": "2026-12-16T08:23:13.400Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/7c6c16226f6e27e7597849992ac7d25f"
+    },
+    {
+      "session_id": "88a9a96d9ec2",
+      "trace_id": "57950253e9d932e6ca59e4eee6b066e0",
+      "observation_id": "6d3a89368d59a599",
+      "start_time": "2026-12-16T08:22:51.798Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/57950253e9d932e6ca59e4eee6b066e0"
+    },
+    {
+      "session_id": "88a9a96d9ec2",
+      "trace_id": "9dc0bb6df4826e6ec04d4479659acd22",
+      "observation_id": "792b3dae51bc5e26",
+      "start_time": "2026-12-16T08:22:33.840Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/9dc0bb6df4826e6ec04d4479659acd22"
+    },
+    {
+      "session_id": "88a9a96d9ec2",
+      "trace_id": "b2eabafedcb3427bff63163914d773a2",
+      "observation_id": "69190411fec955fd",
+      "start_time": "2026-12-16T08:22:20.540Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/b2eabafedcb3427bff63163914d773a2"
+    },
+    {
+      "session_id": "88a9a96d9ec2",
+      "trace_id": "6ebf785681314f80490743a699bf78ec",
+      "observation_id": "116158a223804fea",
+      "start_time": "2026-12-16T08:22:08.173Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/6ebf785681314f80490743a699bf78ec"
+    },
+    {
+      "session_id": "fbb3b9f0b428",
+      "trace_id": "a114fba7ca34af9a2162d6f35c9ff364",
+      "observation_id": "c395f4247127a905",
+      "start_time": "2026-12-16T08:21:49.856Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/a114fba7ca34af9a2162d6f35c9ff364"
+    },
+    {
+      "session_id": "fbb3b9f0b428",
+      "trace_id": "5e358cc30411be388a41fe4928adafb7",
+      "observation_id": "5a612a2d096812a7",
+      "start_time": "2026-12-16T08:21:33.292Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/5e358cc30411be388a41fe4928adafb7"
+    },
+    {
+      "session_id": "fbb3b9f0b428",
+      "trace_id": "42751332e68a1bd77a834de0ad9561b0",
+      "observation_id": "1da3cfa0184e5a9c",
+      "start_time": "2026-12-16T08:21:19.977Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/42751332e68a1bd77a834de0ad9561b0"
+    },
+    {
+      "session_id": "fbb3b9f0b428",
+      "trace_id": "46582e26b0e1d7f4e754915a83d37673",
+      "observation_id": "97a563715948ff0f",
+      "start_time": "2026-12-16T08:21:07.547Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/46582e26b0e1d7f4e754915a83d37673"
+    },
+    {
+      "session_id": "0cd6e22fe4be",
+      "trace_id": "99e2bc1b1bf4dd13f166efb6364e09c9",
+      "observation_id": "dd46dd64ca47da40",
+      "start_time": "2026-12-16T08:20:49.159Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/99e2bc1b1bf4dd13f166efb6364e09c9"
+    },
+    {
+      "session_id": "0cd6e22fe4be",
+      "trace_id": "45214f20fcecdaa98b6c9fa732b30eab",
+      "observation_id": "4c4e9d7bc3afa356",
+      "start_time": "2026-12-16T08:20:31.413Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/45214f20fcecdaa98b6c9fa732b30eab"
+    },
+    {
+      "session_id": "0cd6e22fe4be",
+      "trace_id": "95f2282ab64517e245702920d6dd34cd",
+      "observation_id": "b4a8e3503e33625d",
+      "start_time": "2026-12-16T08:20:19.183Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/95f2282ab64517e245702920d6dd34cd"
+    },
+    {
+      "session_id": "0cd6e22fe4be",
+      "trace_id": "398f0d29d5f115c0af8da48a922acb67",
+      "observation_id": "4f3e4b9476c9f698",
+      "start_time": "2026-12-16T08:20:06.602Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/398f0d29d5f115c0af8da48a922acb67"
+    },
+    {
+      "session_id": "d38ac2b99765",
+      "trace_id": "d1d0da1c23c1634329fe1eddef553453",
+      "observation_id": "a14e1467d905473c",
+      "start_time": "2026-12-16T08:19:48.492Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/d1d0da1c23c1634329fe1eddef553453"
+    },
+    {
+      "session_id": "d38ac2b99765",
+      "trace_id": "3debe32dc38b79344cf5c26f03b980a5",
+      "observation_id": "8fa5186ddbebf187",
+      "start_time": "2026-12-16T08:19:31.651Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/3debe32dc38b79344cf5c26f03b980a5"
+    },
+    {
+      "session_id": "d38ac2b99765",
+      "trace_id": "88655093fd84f8c6e0d3c3a547dc9551",
+      "observation_id": "9c01e4ab9dda0a27",
+      "start_time": "2026-12-16T08:19:17.739Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/88655093fd84f8c6e0d3c3a547dc9551"
+    },
+    {
+      "session_id": "d38ac2b99765",
+      "trace_id": "d15122a0de584c25f56eb750a2a9411a",
+      "observation_id": "f2eee8ba158dfbb3",
+      "start_time": "2026-12-16T08:19:05.453Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/d15122a0de584c25f56eb750a2a9411a"
+    },
+    {
+      "session_id": "d255bd3fbc52",
+      "trace_id": "f14ecd3f95287bf60b1af3ca820e1657",
+      "observation_id": "6899649b57b2f247",
+      "start_time": "2026-12-16T08:18:42.672Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/f14ecd3f95287bf60b1af3ca820e1657"
+    },
+    {
+      "session_id": "d255bd3fbc52",
+      "trace_id": "7a1a04d319e40dbdceacf9b0f98e2bce",
+      "observation_id": "d325648b460f42f4",
+      "start_time": "2026-12-16T08:18:28.537Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/7a1a04d319e40dbdceacf9b0f98e2bce"
+    },
+    {
+      "session_id": "d255bd3fbc52",
+      "trace_id": "344cb50036f0e0a8a6c1f6760ab41207",
+      "observation_id": "4c01b39707f57668",
+      "start_time": "2026-12-16T08:18:16.358Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/344cb50036f0e0a8a6c1f6760ab41207"
+    },
+    {
+      "session_id": "d255bd3fbc52",
+      "trace_id": "47fd7d23d191e8f756b38c36348a8f7f",
+      "observation_id": "24c04a4618180fca",
+      "start_time": "2026-12-16T08:18:03.824Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/47fd7d23d191e8f756b38c36348a8f7f"
+    },
+    {
+      "session_id": "094a3260b8d9",
+      "trace_id": "a33f3a1a7619b3690f7578266d6615f4",
+      "observation_id": "e123c39ca2a979d0",
+      "start_time": "2026-12-16T08:17:41.258Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/a33f3a1a7619b3690f7578266d6615f4"
+    },
+    {
+      "session_id": "094a3260b8d9",
+      "trace_id": "16996ad16052941a2720ef1c70e0cbab",
+      "observation_id": "e5dcdf62c8ba506e",
+      "start_time": "2026-12-16T08:17:24.834Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/16996ad16052941a2720ef1c70e0cbab"
+    },
+    {
+      "session_id": "094a3260b8d9",
+      "trace_id": "cc86f656aecdd716d68ad47d6fd2f47c",
+      "observation_id": "29081c4bd628419d",
+      "start_time": "2026-12-16T08:17:13.362Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/cc86f656aecdd716d68ad47d6fd2f47c"
+    },
+    {
+      "session_id": "094a3260b8d9",
+      "trace_id": "a0c08452edb9d4e8112f69fdda43a852",
+      "observation_id": "377605318c63bb64",
+      "start_time": "2026-12-16T08:17:01.097Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/a0c08452edb9d4e8112f69fdda43a852"
+    },
+    {
+      "session_id": "b7ff618eaf8a",
+      "trace_id": "d9013f03e2491818249340343be18d13",
+      "observation_id": "1662c2286e70f25f",
+      "start_time": "2026-12-16T08:16:40.170Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/d9013f03e2491818249340343be18d13"
+    },
+    {
+      "session_id": "b7ff618eaf8a",
+      "trace_id": "a8982317dc8882dff4feba1aea4b8907",
+      "observation_id": "3b30ca0e0072aa92",
+      "start_time": "2026-12-16T08:16:24.551Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/a8982317dc8882dff4feba1aea4b8907"
+    },
+    {
+      "session_id": "b7ff618eaf8a",
+      "trace_id": "77207ba2f25cf660e2df2ae00afbb1e6",
+      "observation_id": "7aa07d5dfc08b507",
+      "start_time": "2026-12-16T08:16:12.782Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/77207ba2f25cf660e2df2ae00afbb1e6"
+    },
+    {
+      "session_id": "b7ff618eaf8a",
+      "trace_id": "652bf671f79c8b0b6c442f618cda168b",
+      "observation_id": "5306352149b04458",
+      "start_time": "2026-12-16T08:16:00.967Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/652bf671f79c8b0b6c442f618cda168b"
+    },
+    {
+      "session_id": "fcdfdefbcd2e",
+      "trace_id": "9398715d8c7879234a1514749dc3e94f",
+      "observation_id": "18bee4e03a3234aa",
+      "start_time": "2026-12-16T08:15:39.264Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/9398715d8c7879234a1514749dc3e94f"
+    },
+    {
+      "session_id": "fcdfdefbcd2e",
+      "trace_id": "f0b54aebb8f09de9fa23df574764f755",
+      "observation_id": "6e1ac221ed99b869",
+      "start_time": "2026-12-16T08:15:20.396Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/f0b54aebb8f09de9fa23df574764f755"
+    },
+    {
+      "session_id": "fcdfdefbcd2e",
+      "trace_id": "68b3f4b1415076567de0c3ad51894ca7",
+      "observation_id": "ae6eccca75d24845",
+      "start_time": "2026-12-16T08:15:08.214Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/68b3f4b1415076567de0c3ad51894ca7"
+    },
+    {
+      "session_id": "fcdfdefbcd2e",
+      "trace_id": "7614478f8bfede4591bfbce4489259a4",
+      "observation_id": "d9d69befa4f4095a",
+      "start_time": "2026-12-16T08:14:56.016Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/7614478f8bfede4591bfbce4489259a4"
+    },
+    {
+      "session_id": "1d9a4f291984",
+      "trace_id": "e2e3828caa40bd7438e4270f79efc22b",
+      "observation_id": "273a1cacd7d97dde",
+      "start_time": "2026-12-16T08:14:36.651Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/e2e3828caa40bd7438e4270f79efc22b"
+    },
+    {
+      "session_id": "1d9a4f291984",
+      "trace_id": "c8f99a11b1da4d75f8a906a30f2e409f",
+      "observation_id": "0e3414cdf1c31077",
+      "start_time": "2026-12-16T08:14:18.979Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/c8f99a11b1da4d75f8a906a30f2e409f"
+    },
+    {
+      "session_id": "1d9a4f291984",
+      "trace_id": "ab24c3d5eebfae725e81119ccacc7fe9",
+      "observation_id": "dc5386822f23e1df",
+      "start_time": "2026-12-16T08:14:07.996Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/ab24c3d5eebfae725e81119ccacc7fe9"
+    },
+    {
+      "session_id": "1d9a4f291984",
+      "trace_id": "4bec5625a6876949f862ebaf106eaa87",
+      "observation_id": "e6c57f63c295b43c",
+      "start_time": "2026-12-16T08:13:55.439Z",
+      "url": "http://localhost:3000/project/paypilot-stand/traces/4bec5625a6876949f862ebaf106eaa87"
+    }
+  ]
+}

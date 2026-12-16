@@ -1,0 +1,15 @@
+{
+  "session_id": "d255bd3fbc52",
+  "request_id": "e5458165ec5a4369",
+  "answer": "The transaction under consideration is **TX-0401**: a **EUR 240.00** card payment to **TechMart Online** on **20 July 2026**. It is the later of the two identical charges. The earlier one is TX-0402, also EUR 240.00 to TechMart Online, on 14 July 2026.\n\nNo dispute has been filed. Once you confirm, I'll run the eligibility check again before opening a duplicate-charge dispute for the full EUR 240.00.",
+  "step_number": 4,
+  "prompt_version": "base.v1+D07",
+  "elapsed_ms": 5660.1,
+  "usage": {
+    "input_tokens": 11894,
+    "output_tokens": 769,
+    "model": "claude-haiku-5-5",
+    "cost_usd": 0.000842,
+    "provider_cost_usd": null
+  }
+}

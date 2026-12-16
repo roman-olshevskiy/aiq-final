@@ -1,0 +1,15 @@
+{
+  "session_id": "d38ac2b99765",
+  "request_id": "2747a6a956874ee9",
+  "answer": "We are disputing **TX-0401**, a TechMart Online card charge dated 2026-07-20, for **240.00 EUR**. The reason code is duplicate charge (Dispute ID 1).",
+  "step_number": 4,
+  "prompt_version": "base.v1",
+  "elapsed_ms": 939.1,
+  "usage": {
+    "input_tokens": 4080,
+    "output_tokens": 67,
+    "model": "claude-haiku-5-5",
+    "cost_usd": 0.000215,
+    "provider_cost_usd": null
+  }
+}

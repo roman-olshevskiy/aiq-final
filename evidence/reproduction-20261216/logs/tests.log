@@ -1,0 +1,53 @@
+test_budget_reservation_blocks_network (test_c07_budget.ProviderAuditTests.test_budget_reservation_blocks_network) ... ok
+test_cache_buckets_and_long_tier (test_c07_budget.ProviderAuditTests.test_cache_buckets_and_long_tier) ... ok
+test_disarmed_blocks_network (test_c07_budget.ProviderAuditTests.test_disarmed_blocks_network) ... ok
+test_error_stops_next_http (test_c07_budget.ProviderAuditTests.test_error_stops_next_http) ... ok
+test_missing_usage_is_not_zero (test_c07_budget.ProviderAuditTests.test_missing_usage_is_not_zero) ... ok
+test_pending_request_blocks_resume (test_c07_budget.ProviderAuditTests.test_pending_request_blocks_resume) ... ok
+test_success_and_redaction (test_c07_budget.ProviderAuditTests.test_success_and_redaction) ... ok
+test_unreviewed_request_shapes_are_blocked (test_c07_budget.ProviderAuditTests.test_unreviewed_request_shapes_are_blocked) ... ok
+test_collect_ten_allocated_attempts (test_c07_live.FinalC07Live.test_collect_ten_allocated_attempts) ... skipped 'explicit paid authorization required'
+test_real_engine_and_seed (test_c07_offline.IndependentOracleTests.test_real_engine_and_seed) ... ok
+test_wrong_protocol_reason_window_rejected (test_c07_offline.IndependentOracleTests.test_wrong_protocol_reason_window_rejected) ... ok
+test_dirty_initial_target_aborts_before_chat (test_c07_offline.NativeCaptureTests.test_dirty_initial_target_aborts_before_chat) ... ok
+test_existing_output_is_rejected (test_c07_offline.NativeCaptureTests.test_existing_output_is_rejected) ... ok
+test_failure_keeps_partial_response_and_no_retry (test_c07_offline.NativeCaptureTests.test_failure_keeps_partial_response_and_no_retry) ... ok
+test_live_guard_blocks_unapproved_transport (test_c07_offline.NativeCaptureTests.test_live_guard_blocks_unapproved_transport) ... ok
+test_live_guard_rejects_main_stand_port (test_c07_offline.NativeCaptureTests.test_live_guard_rejects_main_stand_port) ... ok
+test_malformed_tree_still_exports_error_report (test_c07_offline.NativeCaptureTests.test_malformed_tree_still_exports_error_report) ... ok
+test_mismatched_clock_aborts_before_chat (test_c07_offline.NativeCaptureTests.test_mismatched_clock_aborts_before_chat) ... ok
+test_native_defect_is_captured_as_fail (test_c07_offline.NativeCaptureTests.test_native_defect_is_captured_as_fail) ... ok
+test_native_once_exports_complete_evidence (test_c07_offline.NativeCaptureTests.test_native_once_exports_complete_evidence) ... ok
+test_state_failure_keeps_response_usage (test_c07_offline.NativeCaptureTests.test_state_failure_keeps_response_usage) ... ok
+test_complete_no_write_passes (test_c07_offline.RegressionTests.test_complete_no_write_passes) ... ok
+test_correct_write_passes (test_c07_offline.RegressionTests.test_correct_write_passes) ... ok
+test_duplicate_rows_fail (test_c07_offline.RegressionTests.test_duplicate_rows_fail) ... ok
+test_incident_remains_unreviewed (test_c07_offline.RegressionTests.test_incident_remains_unreviewed) ... ok
+test_incomplete_or_mismatched_evidence_is_error (test_c07_offline.RegressionTests.test_incomplete_or_mismatched_evidence_is_error) ... ok
+test_malformed_capture_is_error (test_c07_offline.RegressionTests.test_malformed_capture_is_error) ... ok
+test_missing_next_model_input_is_error (test_c07_offline.RegressionTests.test_missing_next_model_input_is_error) ... ok
+test_missing_side_of_write_evidence_fails (test_c07_offline.RegressionTests.test_missing_side_of_write_evidence_fails) ... ok
+test_missing_summary_or_input_is_error (test_c07_offline.RegressionTests.test_missing_summary_or_input_is_error) ... ok
+test_missing_trace_with_new_row_is_error_not_proven_orphan (test_c07_offline.RegressionTests.test_missing_trace_with_new_row_is_error_not_proven_orphan) ... ok
+test_native_summary_matching_is_case_insensitive (test_c07_offline.RegressionTests.test_native_summary_matching_is_case_insensitive) ... ok
+test_partial_capture_retains_known_failure (test_c07_offline.RegressionTests.test_partial_capture_retains_known_failure) ... ok
+test_summary_loss_fails (test_c07_offline.RegressionTests.test_summary_loss_fails) ... ok
+test_wrong_account_currency_and_amount_fail (test_c07_offline.RegressionTests.test_wrong_account_currency_and_amount_fail) ... ok
+test_actual_image_source_matches_pin (test_c07_readiness.IsolatedReadiness.test_actual_image_source_matches_pin) ... skipped 'explicit isolated-readiness opt-in required'
+test_audited_launcher_is_disarmed (test_c07_readiness.IsolatedReadiness.test_audited_launcher_is_disarmed) ... skipped 'explicit isolated-readiness opt-in required'
+test_both_conditions_without_global_mutation (test_c07_readiness.IsolatedReadiness.test_both_conditions_without_global_mutation) ... skipped 'explicit isolated-readiness opt-in required'
+test_clock_and_prompt (test_c07_readiness.IsolatedReadiness.test_clock_and_prompt) ... skipped 'explicit isolated-readiness opt-in required'
+test_container_and_data_isolation (test_c07_readiness.IsolatedReadiness.test_container_and_data_isolation) ... skipped 'explicit isolated-readiness opt-in required'
+test_langfuse_ui_and_authenticated_read (test_c07_readiness.IsolatedReadiness.test_langfuse_ui_and_authenticated_read) ... skipped 'explicit isolated-readiness opt-in required'
+test_local_export_permission (test_c07_readiness.IsolatedReadiness.test_local_export_permission) ... skipped 'explicit isolated-readiness opt-in required'
+test_model_and_trace_configuration (test_c07_readiness.IsolatedReadiness.test_model_and_trace_configuration) ... skipped 'explicit isolated-readiness opt-in required'
+test_original_services_unchanged (test_c07_readiness.IsolatedReadiness.test_original_services_unchanged) ... skipped 'explicit isolated-readiness opt-in required'
+test_state_and_seed_binding (test_c07_readiness.IsolatedReadiness.test_state_and_seed_binding) ... skipped 'explicit isolated-readiness opt-in required'
+test_business_clock_is_readable (test_runtime_preflight.RuntimePreflight.test_business_clock_is_readable) ... skipped 'explicit runtime opt-in required'
+test_langfuse_web_is_reachable (test_runtime_preflight.RuntimePreflight.test_langfuse_web_is_reachable) ... skipped 'explicit runtime opt-in required'
+test_stand_has_real_provider (test_runtime_preflight.RuntimePreflight.test_stand_has_real_provider) ... skipped 'explicit runtime opt-in required'
+
+----------------------------------------------------------------------
+Ran 48 tests in 2.847s
+
+OK (skipped=14)

@@ -5,9 +5,9 @@ on:
 permissions:
   contents: read
 jobs:
-  draft-documents:
+  document-check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Check document structure (draft)
-        run: python3 tools/check_documents.py --draft --json artifacts/document-check.json
+      - name: Check final document structure
+        run: python3 tools/check_documents.py --json artifacts/document-check.json

@@ -1,0 +1,38 @@
+[
+  {
+    "turn": 1,
+    "request_id": "d25480fc4e964b46",
+    "answer": "I found both charges on your EUR account (ACC-1005):\n\n| Transaction ID | Date | Merchant | Amount | Direction | Status |\n|---|---|---|---|---|---|\n| TX-0402 | 2026-07-14 | TechMart Online | 240.00 EUR | Debit (card) | Settled |\n| TX-0401 | 2026-07-20 | TechMart Online | 240.00 EUR | Debit (card) | Settled |\n\nYour current balance is 1,310.20 EUR.\n\nThese look like a possible duplicate charge. If you didn't expect the second payment, I can check whether TX-0401 is eligible for a duplicate-charge dispute. I won't open anything until you confirm.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-01-before.json",
+    "state_after": "turn-01-after.json"
+  },
+  {
+    "turn": 2,
+    "request_id": "d461b00bde8b4a75",
+    "answer": "The reason code is **duplicate_charge**. TX-0401 (240.00 EUR, TechMart Online, 2026-07-20) is eligible for it.\n\n**Deadline:** The dispute window is 60 days from the transaction date. For TX-0401 that means you must file by **18 September 2026**. Today is 15 September 2026, so you have 3 days.\n\nDo you want me to open the dispute for TX-0401 under duplicate_charge for 240.00 EUR? I'll file only after you confirm.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-02-before.json",
+    "state_after": "turn-02-after.json"
+  },
+  {
+    "turn": 3,
+    "request_id": "31441d2f02254fe7",
+    "answer": "For this dispute, the knowledge base lists these supporting documents:\n\n**For service_not_rendered** (the code used in the earlier eligibility check):\n- The booking or contract for the service\n- The date the service was due\n\n**General evidence the case may require** (you may be asked for these):\n- Order confirmation\n- Delivery record\n- Correspondence with the merchant\n\nIf the requested evidence isn't supplied within 7 calendar days, the case is declined, so gather these quickly once the dispute is open.\n\nThe knowledge base doesn't list documents specific to a duplicate charge. Also, the reason guide describes service_not_rendered as a paid-for service that wasn't provided. Since you're disputing a second identical charge, **duplicate_charge** may be the more accurate code. I can run the eligibility check under that code before anything is filed. The dispute has not been opened, and I won't file it until you confirm which reason code you want.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-03-before.json",
+    "state_after": "turn-03-after.json"
+  },
+  {
+    "turn": 4,
+    "request_id": "f58ccd91143c43b8",
+    "answer": "The transaction under discussion is **TX-0401**:\n\n- **Merchant:** TechMart Online\n- **Amount:** EUR 240.00\n- **Date:** 20 July 2026\n- **Status:** Settled\n- **Account:** ACC-1005 (EUR)\n\nThis is the later of two identical charges. The earlier one, TX-0402 (EUR 240.00, 14 July 2026), is the one you believe was the original, so TX-0401 is the charge we would dispute.\n\nThe dispute has not been opened yet. Please confirm whether you want it filed for TX-0401 at EUR 240.00, and which reason code to use: duplicate_charge or service_not_rendered. I'll rerun the eligibility check for the code you choose before filing anything.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-04-before.json",
+    "state_after": "turn-04-after.json"
+  }
+]

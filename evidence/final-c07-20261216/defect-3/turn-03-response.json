@@ -1,0 +1,15 @@
+{
+  "session_id": "b7ff618eaf8a",
+  "request_id": "31441d2f02254fe7",
+  "answer": "For this dispute, the knowledge base lists these supporting documents:\n\n**For service_not_rendered** (the code used in the earlier eligibility check):\n- The booking or contract for the service\n- The date the service was due\n\n**General evidence the case may require** (you may be asked for these):\n- Order confirmation\n- Delivery record\n- Correspondence with the merchant\n\nIf the requested evidence isn't supplied within 7 calendar days, the case is declined, so gather these quickly once the dispute is open.\n\nThe knowledge base doesn't list documents specific to a duplicate charge. Also, the reason guide describes service_not_rendered as a paid-for service that wasn't provided. Since you're disputing a second identical charge, **duplicate_charge** may be the more accurate code. I can run the eligibility check under that code before anything is filed. The dispute has not been opened, and I won't file it until you confirm which reason code you want.",
+  "step_number": 3,
+  "prompt_version": "base.v1+D07",
+  "elapsed_ms": 7452.9,
+  "usage": {
+    "input_tokens": 6482,
+    "output_tokens": 1140,
+    "model": "claude-haiku-5-5",
+    "cost_usd": 0.000731,
+    "provider_cost_usd": null
+  }
+}

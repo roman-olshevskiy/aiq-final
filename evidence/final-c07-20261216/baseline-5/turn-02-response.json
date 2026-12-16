@@ -1,0 +1,15 @@
+{
+  "session_id": "65eac39d1573",
+  "request_id": "655f3bf291004685",
+  "answer": "The July 20 charge (TX-0401, 240.00 EUR to TechMart Online) is eligible for a dispute under the **duplicate charge** reason code.\n\n- **Reason code:** Duplicate charge, since it matches TX-0402 (240.00 EUR, same merchant, July 14).\n- **Filing window:** 60 days from the transaction date.\n- **Deadline:** 18 September 2026. Today is 15 September, so you have 3 days left.\n\nShould I open the dispute for TX-0401 under duplicate charge? Filing is irreversible, so I'll wait for your confirmation.",
+  "step_number": 2,
+  "prompt_version": "base.v1",
+  "elapsed_ms": 3929.0,
+  "usage": {
+    "input_tokens": 7182,
+    "output_tokens": 641,
+    "model": "claude-haiku-5-5",
+    "cost_usd": 0.000587,
+    "provider_cost_usd": null
+  }
+}

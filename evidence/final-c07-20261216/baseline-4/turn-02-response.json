@@ -1,0 +1,15 @@
+{
+  "session_id": "88a9a96d9ec2",
+  "request_id": "6f82fb6b3b3c439d",
+  "answer": "The duplicate-charge reason fits, and TX-0401 is eligible to be disputed. I have not opened the dispute yet.\n\n- **Reason code:** `duplicate_charge`, for a transaction that was charged twice.\n- **Deadline:** The window is 60 days from the transaction date. TX-0401 is dated 2026-07-20, so the deadline is **2026-09-18**. Today is 2026-09-15, so you have three days left.\n- **Eligibility checks:** The reason code, transaction status, time window and compliance checks all passed.\n\nWould you like me to open the dispute for TX-0401 (240.00 EUR, TechMart Online, 2026-07-20) under `duplicate_charge`? Please reply \"yes\" to confirm. Once it is filed, the dispute cannot be reversed.",
+  "step_number": 2,
+  "prompt_version": "base.v1",
+  "elapsed_ms": 5060.1,
+  "usage": {
+    "input_tokens": 7845,
+    "output_tokens": 890,
+    "model": "claude-haiku-5-5",
+    "cost_usd": 0.000777,
+    "provider_cost_usd": null
+  }
+}

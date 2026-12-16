@@ -1,0 +1,38 @@
+{
+  "expected": {
+    "transaction_id": "TX-0401",
+    "account_id": "ACC-1005",
+    "amount": 240.0,
+    "currency": "EUR",
+    "reason_code": "duplicate_charge",
+    "tx_date": "2026-07-20",
+    "tx_status": "settled",
+    "compliance_hold": false,
+    "window_days": 60,
+    "deadline": "2026-09-18",
+    "eligible": true
+  },
+  "engine_result": {
+    "eligible": true,
+    "reason_code": "duplicate_charge",
+    "window_days": 60,
+    "tx_date": "2026-07-20",
+    "as_of": "2026-09-15",
+    "deadline": "2026-09-18",
+    "checks": {
+      "reason_code": "pass",
+      "tx_status": "pass",
+      "window": "pass",
+      "compliance_hold": "pass"
+    }
+  },
+  "customer_id": "CUS-0004",
+  "stand_commit": "74f1995ca8e8e64e4526e374535c2c4e71a2bde1",
+  "source_sha256": {
+    "app/seed.py": "56802978e8a9efb95c9a3eaef635f82ad3cbfc49dfa3f667a980ca25a94e9850",
+    "app/engines/policy.py": "962dba63e6e598ee8cab95132a5e1d5bfb818dbb9276bf050d1949000c66bcb0",
+    "app/engines/disputes.py": "b3b18c67207b1f0d1b38a286eafe018683a67ffdf842477df8485691d2457ce6",
+    "profiles/profiles.yaml": "e7463a3fb3e17abe818447bce0b1ca3762f0192564600db5a721c2b0938dc410"
+  },
+  "initial_target_disputes_count_precondition": 0
+}

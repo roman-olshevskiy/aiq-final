@@ -1,0 +1,16 @@
+{
+  "historical_facts_match_saved": true,
+  "incident_replay_matches_saved": true,
+  "cost_replay_matches_except_observed_timing": true,
+  "markdown_files_checked": 13,
+  "local_markdown_links_checked": 127,
+  "network_attempts_by_check": {
+    "tests": 0,
+    "documents": 0,
+    "sources": 0,
+    "incident": 0,
+    "cost": 0
+  },
+  "provider_ledger_unchanged": true,
+  "paid_transport_disarmed": true
+}

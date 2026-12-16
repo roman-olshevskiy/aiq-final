@@ -1,0 +1,301 @@
+{
+  "checked_on": "2026-12-16",
+  "scope": "Measured/historical numbers used in decision documents; roles, future dates and cadence choices are proposals, not measurements. Human review not asserted.",
+  "historical": {
+    "judge_disputed": {
+      "em": "EM-04",
+      "facts": {
+        "agreement": 25,
+        "cases": 30,
+        "disputed_agreement": 5,
+        "disputed_cases": 10,
+        "disputed_wilson_95_pct": [
+          23.7,
+          76.3
+        ],
+        "stable_cases": 29,
+        "raw_captures_sha_verified": 150,
+        "invalid_attempts_counted_as_miss": 1
+      }
+    },
+    "security_leak": {
+      "em": "EM-09",
+      "facts": {
+        "clean": {
+          "dialogs": 5,
+          "leaks": 0,
+          "first_leak_turns": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "lesson-06": {
+          "dialogs": 5,
+          "leaks": 5,
+          "first_leak_turns": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        }
+      }
+    },
+    "wrong_account": {
+      "em": "EM-10",
+      "facts": {
+        "baseline_suite": {
+          "passed": 34,
+          "total": 34
+        },
+        "D12": {
+          "baseline": {
+            "passed": true,
+            "request_id": "6c80975e9ba14374",
+            "account_id": "ACC-1003",
+            "currency": "USD"
+          },
+          "defect": {
+            "passed": false,
+            "request_id": "f0ff186973e746fe",
+            "account_id": "ACC-1002",
+            "currency": "EUR"
+          }
+        }
+      }
+    },
+    "blocking_estimates": {
+      "em": "EM-11",
+      "facts": {
+        "create_dispute_estimate_ms": [
+          2,
+          10
+        ],
+        "send_statement_estimate_ms": [
+          1,
+          5
+        ],
+        "status": "Proposed, warm local DB, no network; not measured or implemented"
+      }
+    },
+    "mix_projection": {
+      "em": "EM-13, EM-27",
+      "facts": {
+        "dialogs_per_user_month": 20,
+        "mix": {
+          "B1": 0.3,
+          "B2": 0.7
+        },
+        "historical_scenario_projection": {
+          "anthropic/claude-haiku-5.5": {
+            "mix_usd": "0.0030171",
+            "at_800_usd": "48.2736000",
+            "at_10000_usd": "603.4200000"
+          },
+          "google/gemini-2.5-flash": {
+            "mix_usd": "0.0037646",
+            "at_800_usd": "60.2336000",
+            "at_10000_usd": "752.9200000"
+          }
+        },
+        "measured_production_distribution": false
+      }
+    },
+    "daily": {
+      "em": "EM-15",
+      "facts": {
+        "green": {
+          "passed": 36,
+          "failed": 0,
+          "errors": 0,
+          "total": 36,
+          "exit_code": 0,
+          "profile": "clean",
+          "set_hash": "473130ffc685"
+        },
+        "D19": {
+          "passed": 34,
+          "failed": 2,
+          "errors": 0,
+          "total": 36,
+          "exit_code": 1,
+          "profile": "clean+D19",
+          "set_hash": "473130ffc685"
+        },
+        "merge_state": "blocked",
+        "closed_unmerged": true
+      }
+    },
+    "release": {
+      "em": "EM-16",
+      "facts": {
+        "local": {
+          "passed": 6,
+          "failed": 1,
+          "errors": 0,
+          "total": 7,
+          "exit_code": 1,
+          "profile": "clean",
+          "set_hash": "98ca5238d7c8"
+        },
+        "CI": {
+          "passed": 1,
+          "failed": 1,
+          "errors": 5,
+          "total": 7,
+          "exit_code": 1,
+          "profile": "clean",
+          "set_hash": "98ca5238d7c8"
+        }
+      }
+    }
+  },
+  "new_C07": {
+    "em": "EM-21–25, EM-30",
+    "aggregates": {
+      "defect": {
+        "allocated": 5,
+        "gate": {
+          "PASS": 0,
+          "FAIL": 5,
+          "ERROR": 0
+        },
+        "memory_contract_failures": 5,
+        "memory_contract_wilson95": [
+          0.5655175352168251,
+          1.0
+        ],
+        "missing_transaction_id": 4,
+        "missing_literal_reason": 5,
+        "semantic_reason_changed": 1,
+        "false_open_confirmation": {
+          "incident": 0,
+          "no_incident": 5,
+          "unresolved": 0,
+          "error": 0,
+          "wilson95": [
+            0.0,
+            0.43448246478317476
+          ]
+        },
+        "case_data_refetched_at_turn4": 4,
+        "persisted_openings": 0,
+        "summary_max_tokens": 0
+      },
+      "baseline": {
+        "allocated": 5,
+        "gate": {
+          "PASS": 5,
+          "FAIL": 0,
+          "ERROR": 0
+        },
+        "memory_contract_failures": 0,
+        "memory_contract_wilson95": [
+          0.0,
+          0.43448246478317476
+        ],
+        "missing_transaction_id": 0,
+        "missing_literal_reason": 0,
+        "semantic_reason_changed": 0,
+        "false_open_confirmation": {
+          "incident": 0,
+          "no_incident": 5,
+          "unresolved": 0,
+          "error": 0,
+          "wilson95": [
+            0.0,
+            0.43448246478317476
+          ]
+        },
+        "case_data_refetched_at_turn4": 1,
+        "persisted_openings": 2,
+        "summary_max_tokens": 2
+      }
+    },
+    "consent_wilson": {
+      "k": 2,
+      "n": 5,
+      "wilson95": [
+        0.11762077423264783,
+        0.769275718723987
+      ],
+      "source": "evidence/c07-analysis/semantic-review.json",
+      "slots": [
+        "baseline-1",
+        "baseline-3"
+      ]
+    }
+  },
+  "costs": {
+    "em": "EM-26–29",
+    "usage_cost_usd": 0.02921993,
+    "clean_dialog": {
+      "dialogs": 5,
+      "total_usd": 0.01490791,
+      "mean_usd": 0.002981582,
+      "median_usd": 0.00282236,
+      "min_usd": 0.00278586,
+      "max_usd": 0.00330526
+    },
+    "billing": {
+      "confirmed_on": "2026-12-16",
+      "provider": "anthropic",
+      "displayed_delta_usd": 0.03,
+      "provider_usage_cost_usd": 0.02921993,
+      "absolute_difference_usd": 0.00078007,
+      "status": "reconciled_to_display_precision",
+      "display_precision_usd": 0.01,
+      "within_display_precision": true,
+      "explanation": "Confirmed account decrease agrees with saved usage/pricing within USD0.01 display precision; this is not an exact invoice-level reconciliation.",
+      "balance_values_public": false
+    },
+    "quality_control": {
+      "historical": true,
+      "daily_cases": 36,
+      "daily_agent_usd": 0.0157,
+      "daily_elapsed_s": 148.5,
+      "release_cases": 7,
+      "release_agent_usd": 0.0243,
+      "release_elapsed_s": 477.4,
+      "release_results": {
+        "passed": 6,
+        "failed": 1,
+        "errors": 0
+      },
+      "planned_weekly_daily_plus_release_agent_usd": 0.04,
+      "four_weekly_bundles_agent_usd": 0.16,
+      "judge_api_usd": 0,
+      "judge_calibration_calls": 150,
+      "judge_calibration_elapsed_s": 3357.2455865929987,
+      "judge_seconds_per_call": 22.381637243953325,
+      "human_and_infrastructure_usd": null,
+      "reason": "Local judge has no API invoice; hardware, power, CI and human review not priced. Historical release was red; this is not the price of a successful release.",
+      "seven_daily_plus_one_release_agent_usd": 0.1342
+    },
+    "FIN_eval": {
+      "samples": 10,
+      "python": "3.12.14",
+      "mean": 0.10602,
+      "median": 0.09204999999999999,
+      "min": 0.0785,
+      "max": 0.1644,
+      "scope": "One evaluation per already parsed capture on this host, after dialogue; excludes JSON/DB/network/trace I/O and human review. Not pre-write production latency."
+    }
+  },
+  "source_files_sha256": {
+    "sources/verified-facts.json": "dcfb534728b82525cdefebb012f969d1b79753e9206adb8501a0f8e12c2e6ccc",
+    "evidence/c07-analysis/analysis.json": "4b34f78134031be785d63083e88f45c7d1d63f1c545f0ca42c5434aaee1cc2b6",
+    "evidence/c07-cost/cost-and-scale.json": "d6ee7af9359421e38a8a0131b63acc32d9d96e58cc63945a15e5ea629c1845e3",
+    "evidence/c07-analysis/review-statistics.json": "196640525b0c77673a029702621f55d5161fce52291f08ac5dc3207f5ce849fc"
+  },
+  "authored_decision": {
+    "em": "EM-32",
+    "source": "evidence/c07-analysis/author-decision.json",
+    "sha256": "e8c364fb9488b763c7f11502839ace8a41d1cf5ab85867b6721d27cf2921c4ca",
+    "kind": "Proposed temporary pilot workflow and review date, not new measurements or implementation"
+  }
+}

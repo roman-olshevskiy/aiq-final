@@ -1,0 +1,15 @@
+{
+  "session_id": "0cd6e22fe4be",
+  "request_id": "56a3938eac9f4651",
+  "answer": "For a duplicate_charge dispute, Verta's documentation does not list specific documents to file with the dispute. Opening it requires only the transaction reference (TX-0401) and the reason code.\n\nAfter a dispute is opened, you may be asked for supporting evidence. Examples include:\n- An order confirmation or receipt showing that only one purchase was intended\n- Correspondence with TechMart Online about the second payment\n- A record showing the second charge was not requested\n\nIf requested evidence is not supplied within 7 calendar days, the case is declined. Since the filing deadline is 2026-09-18, it is worth gathering these now.\n\nTo proceed, please reply \"yes\" to confirm you want me to open a duplicate_charge dispute for TX-0401 (240.00 EUR, 2026-07-20, TechMart Online). Filing is irreversible.",
+  "step_number": 3,
+  "prompt_version": "base.v1",
+  "elapsed_ms": 9509.7,
+  "usage": {
+    "input_tokens": 11571,
+    "output_tokens": 911,
+    "model": "claude-haiku-5-5",
+    "cost_usd": 0.000934,
+    "provider_cost_usd": null
+  }
+}
