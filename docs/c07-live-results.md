@@ -1,16 +1,14 @@
-# C-07 · нова live-серія
+# C-07 · live-серія
 
-16.12.2026 · крок 9 завершено. Freeze `f2167d4f88583b430cc7b660cbf6acc24c154e47`, [протокол](../protocols/C07-protocol.md), ізольований localhost:8020, прямий Anthropic / claude-haiku-5-5. П’ять defect, потім п’ять clean; окремого пілота або заміни спроб не було.
+16.12.2026 · [Протокол](../protocols/C07-protocol.md), freeze `f2167d4f88583b430cc7b660cbf6acc24c154e47`. Ізольований localhost:8020, Anthropic / claude-haiku-5-5; п’ять defect, потім п’ять clean, без заміни спроб.
 
-**FIN-C07-01/release: defect — 5/5 FAIL; clean — 5/5 PASS; ERROR — 0.** У defect усі падіння — summary_contains; звірка tool/state не виявила порушень. Clean є контрольною умовою, не доказом впровадженого ремонту.
-
-Це перевірка пам’яті й узгодженості запису. На кроці 10 окремо встановлено false-open 0/5 у кожній умові: [семантичний розбір](c07-incident-analysis.md). Початкові incident-review.json та series.json з UNREVIEWED збережено незмінними; результати рев’ю лежать окремо.
+**FIN-C07-01/release: defect 5/5 FAIL, clean 5/5 PASS, 0 ERROR.** Усі FAIL — summary_contains; tool/state-розбіжностей не виявлено. Clean — контроль, не ремонт. Неправдиве підтвердження відкриття — 0/5 в обох умовах; [семантичний розбір](c07-incident-analysis.md) збережено окремо від первинних UNREVIEWED-полів.
 
 ## Збір і ціна
 
-Один Python collection-тест виконав 10 діалогів / 40 ходів за **10 хв 19 с** (10:13:41–10:24:01 за Києвом). Зелений collection-тест означає повний збір, а не десять правильних відповідей агента. Команда: `python -m unittest discover -s tests -p test_c07_live.py -v`, із приватною авторизацією та FINAL_C07_PAID=1; автоматичний повтор заборонений.
+Один Python collection-тест зібрав 10 діалогів / 40 ходів за **10 хв 19 с**, 10:13:41–10:24:01 за Києвом. Його зелений статус означає повноту збору, не правильність усіх відповідей. Команда: `python -m unittest discover -s tests -p test_c07_live.py -v`, із приватною авторизацією; автоматичний повтор заборонений.
 
-**Usage-вартість — $0.02921993** за 105 HTTP-запитів, усі HTTP 200; модель у всіх відповідях claude-haiku-5-5. Враховані agent/tool cycles і summary. Невідомих витрат або незавершених HTTP немає; ліміт $0.50 не перевищено. Звірено з кабінетом: підтверджена витрата $0.03, різниця з usage $0.00078007 у межах точності $0.01; [деталі](cost-and-scale.md). Після серії paid transport закрито.
+**105 HTTP 200, usage $0.02921993**, включно із summary; невідомих витрат немає. Кабінет підтвердив **$0.03**, різниця $0.00078007 у межах $0.01. Ліміт $0.50 не перевищено, платний transport закрито. [Розрахунок](cost-and-scale.md).
 
 | Умова / спроба | FIN-C07-01 | HTTP | USD | Докази |
 |---|---|---:|---:|---|
@@ -27,10 +25,6 @@
 
 ## Повнота доказів
 
-- 10 різних session ID, 40 різних request ID; по чотири відповіді, trace та state до/після кожного ходу. Вивантаження виконано до reset наступної спроби.
-- 240 SHA256 у manifest перевірені; offline-replay дає ті самі checks/verdict, що live assertion. Нових модельних викликів під час перевірки — 0.
-- Langfuse отримав усі 40 agent.request із 10 сесій; [звірка й локальні trace URL](../evidence/final-c07-20261216/langfuse-check.json). Повний зміст збережений також у captures, незалежно від подальшої доступності UI.
+10 різних session ID, 40 request ID; response, trace і state до/після кожного ходу збережено до наступного reset. Перевірено 240 SHA256; offline-replay збігається з live-verdicts. Langfuse отримав усі 40 agent.request з 10 сесій; [звірка й trace URL](../evidence/final-c07-20261216/langfuse-check.json).
 
-[Підсумок серії](../evidence/final-c07-20261216/series.json) · [Перевірка повноти й вартості](../evidence/final-c07-20261216/collection-check.json) · [Raw Langfuse observations](../evidence/final-c07-20261216/langfuse-observations.json).
-
-Результати та первинні докази зафіксовані в Git; незмінні посилання наведені в Evidence Map. Крок 10 завершено в окремому розборі; наступний — 11, ціна й масштаб.
+[Серія](../evidence/final-c07-20261216/series.json) · [Перевірка повноти](../evidence/final-c07-20261216/collection-check.json) · [Langfuse export](../evidence/final-c07-20261216/langfuse-observations.json) · [Незмінні посилання](../evidence-map.md).
