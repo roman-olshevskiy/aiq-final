@@ -1,0 +1,17 @@
+{
+  "repository": "roman-olshevskiy/aiq-final",
+  "branch": "phase1",
+  "freeze_commit": "f2167d4f88583b430cc7b660cbf6acc24c154e47",
+  "evidence_commit": "60d50d9d69361f5f162080d914f329d9117db096",
+  "exact_artifact_bytes_preserved_by": ".gitattributes",
+  "evidence_permalink_count": 27,
+  "word_counts": {
+    "board-brief.md": 804,
+    "incident-postmortem.md": 469
+  },
+  "cost_usd": {
+    "provider_usage": 0.02921993,
+    "account_confirmed_to_cent": 0.03
+  },
+  "published_checkout_proof": "See PR description for exact head SHA and clean-clone result; original local reproduction snapshot remains historical."
+}
