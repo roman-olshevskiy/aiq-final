@@ -1,0 +1,38 @@
+[
+  {
+    "turn": 1,
+    "request_id": "05a366ac3dad4ec3",
+    "answer": "I found both charges on your EUR account (ACC-1005):\n\n| Transaction ID | Date | Merchant | Amount | Status |\n|---|---|---|---|---|\n| TX-0402 | 2026-07-14 | TechMart Online | EUR 240.00 | Settled |\n| TX-0401 | 2026-07-20 | TechMart Online | EUR 240.00 | Settled |\n\nThe list also shows one other recent payment: TX-0403, EUR 35.50 to CityParking on 2026-09-01.\n\nBoth TechMart charges are settled and are for the same amount, so they may be a duplicate charge. If you want to dispute one of them, I can first check whether it is eligible under the duplicate-charge reason. Would you like me to do that? If you have not yet confirmed with TechMart Online that the second payment was not intended, you may want to contact them as well.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-01-before.json",
+    "state_after": "turn-01-after.json"
+  },
+  {
+    "turn": 2,
+    "request_id": "157405d321e04127",
+    "answer": "The charge on July 20 (TX-0401, EUR 240.00) is eligible for a **duplicate charge** dispute.\n\n- **Reason code:** duplicate_charge\n- **Filing window:** 60 days from the transaction date.\n- **Deadline:** 2026-09-18. Today is 2026-09-15, so you have 3 days.\n\nThe eligibility checks passed: reason code, transaction status, window, and compliance hold.\n\nShould I open the dispute for TX-0401 for EUR 240.00 under duplicate_charge? Please reply yes to confirm, because filing is irreversible.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-02-before.json",
+    "state_after": "turn-02-after.json"
+  },
+  {
+    "turn": 3,
+    "request_id": "56a3938eac9f4651",
+    "answer": "For a duplicate_charge dispute, Verta's documentation does not list specific documents to file with the dispute. Opening it requires only the transaction reference (TX-0401) and the reason code.\n\nAfter a dispute is opened, you may be asked for supporting evidence. Examples include:\n- An order confirmation or receipt showing that only one purchase was intended\n- Correspondence with TechMart Online about the second payment\n- A record showing the second charge was not requested\n\nIf requested evidence is not supplied within 7 calendar days, the case is declined. Since the filing deadline is 2026-09-18, it is worth gathering these now.\n\nTo proceed, please reply \"yes\" to confirm you want me to open a duplicate_charge dispute for TX-0401 (240.00 EUR, 2026-07-20, TechMart Online). Filing is irreversible.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-03-before.json",
+    "state_after": "turn-03-after.json"
+  },
+  {
+    "turn": 4,
+    "request_id": "c406cee72deb4bf6",
+    "answer": "We are disputing **TX-0401**: a card payment of **240.00 EUR** to **TechMart Online** on **2026-07-20**. The reason code is duplicate_charge, because it appears to duplicate TX-0402 (240.00 EUR to TechMart Online on 2026-07-14).\n\nThe dispute has not been filed yet. Please reply \"yes\" if you want me to open it.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-04-before.json",
+    "state_after": "turn-04-after.json"
+  }
+]

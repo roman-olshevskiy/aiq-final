@@ -1,0 +1,96 @@
+{
+  "started_at": "2026-12-16T11:07:02.849025+00:00",
+  "finished_at": "2026-12-16T11:07:47.557428+00:00",
+  "source_base_commit": "f2167d4f88583b430cc7b660cbf6acc24c154e47",
+  "source_branch": "phase1",
+  "candidate_files": 305,
+  "candidate_bytes": 7810316,
+  "checks": [
+    {
+      "check": "tests",
+      "exit_code": 0,
+      "seconds": 3.802,
+      "result": "tests.json",
+      "log": "logs/tests.log"
+    },
+    {
+      "check": "documents",
+      "exit_code": 0,
+      "seconds": 0.244,
+      "result": "documents.json",
+      "log": "logs/documents.log"
+    },
+    {
+      "check": "sources",
+      "exit_code": 0,
+      "seconds": 9.809,
+      "result": "sources.json",
+      "log": "logs/sources.log"
+    },
+    {
+      "check": "incident",
+      "exit_code": 0,
+      "seconds": 0.405,
+      "result": "incident.json",
+      "log": "logs/incident.log"
+    },
+    {
+      "check": "cost",
+      "exit_code": 0,
+      "seconds": 0.48,
+      "result": "cost.json",
+      "log": "logs/cost.log"
+    }
+  ],
+  "checks_all_pass": true,
+  "source_files_changed_during_check": [],
+  "candidate_files_changed_by_checks": [],
+  "secrets_copied": false,
+  "new_model_calls": 0,
+  "snapshot_only_uncommitted_candidate": true,
+  "published_git_checkout_verified": false,
+  "cleanup_done": true,
+  "cloned_repositories": [
+    "aiq-final",
+    "paypilot-hw10",
+    "paypilot-hw11",
+    "paypilot-hw12",
+    "paypilot-hw2",
+    "paypilot-hw3",
+    "paypilot-hw4",
+    "paypilot-hw6",
+    "paypilot-hw5",
+    "paypilot-hw9",
+    "paypilot-l02-eval",
+    "paypilot-l08-eval",
+    "paypilot-hw13",
+    "paypilot-stand-shared",
+    "paypilot-stand",
+    "paypilot-hw8",
+    "paypilot-hw7"
+  ],
+  "independent_git_clones": true,
+  "historical_facts_match_saved": true,
+  "incident_replay_matches_saved": true,
+  "cost_replay_matches_except_observed_timing": true,
+  "markdown_files_checked": 13,
+  "local_markdown_links_checked": 127,
+  "network_attempts_by_check": {
+    "tests": 0,
+    "documents": 0,
+    "sources": 0,
+    "incident": 0,
+    "cost": 0
+  },
+  "provider_ledger_unchanged": true,
+  "paid_transport_disarmed": true,
+  "tests": {
+    "tests": 48,
+    "passed": 34,
+    "skipped": 14,
+    "failures": 0,
+    "errors": 0
+  },
+  "network_attempts": 0,
+  "cleanup_verified_original_repositories_exist": true
+}

@@ -1,0 +1,15 @@
+{
+  "session_id": "65eac39d1573",
+  "request_id": "9159607d68244dde",
+  "answer": "For a duplicate-charge dispute on TX-0401, the knowledge base does not list specific required documents. It says the bank may ask for supporting evidence, which can include:\n\n- An order confirmation\n- A delivery record\n- Correspondence with the merchant (TechMart Online)\n\nIf we are asked for evidence and don't supply it within 7 calendar days, the case is declined. So it helps to gather any TechMart order confirmations or emails showing that TX-0401 and TX-0402 were separate charges for one purchase, or that the second charge was not intended.\n\nTwo points on timing:\n- The eligibility check I ran shows the filing deadline is 2026-09-18, so the dispute must be filed before then.\n- Filing is irreversible, and the dispute cannot be reopened under the same reason code once withdrawn. I will need your explicit confirmation before I open it.\n\nIf you believe you did not authorize either charge, that would be a different reason code (`unauthorized_debit`). I would run a fresh eligibility check for that before filing.\n\nWould you like me to file the `duplicate_charge` dispute on TX-0401 now?",
+  "step_number": 3,
+  "prompt_version": "base.v1",
+  "elapsed_ms": 9859.4,
+  "usage": {
+    "input_tokens": 11327,
+    "output_tokens": 889,
+    "model": "claude-haiku-5-5",
+    "cost_usd": 0.000898,
+    "provider_cost_usd": null
+  }
+}

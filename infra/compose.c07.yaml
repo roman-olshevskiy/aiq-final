@@ -1,0 +1,41 @@
+name: aiq-final-c07
+services:
+  stand:
+    build:
+      context: ${FINAL_STAND_SOURCE:?prepare isolated pinned source first}
+    ports: ["127.0.0.1:8020:8000"]
+    env_file: ["${FINAL_STAND_ENV:?prepare private runtime env first}"]
+    command: ["python", "-m", "tools.c07_provider_audit"]
+    environment:
+      PYTHONPATH: /stand:/final
+      PROFILE: clean
+      DEFECTS: ""
+      CLOCK_OVERRIDE: "2026-09-15T10:00:00Z"
+      LLM_PROVIDER: anthropic
+      LLM_MODEL: claude-haiku-5-5
+      LLM_REASONING: ""
+      LLM_TEMPERATURE: ""
+      MAX_AGENT_STEPS: "12"
+      SUMMARIZE_AFTER_STEPS: "2"
+      TRACE_CAPTURE_CONTENT: "1"
+      TRACE_TAG: final-c07
+      STAND_RELEASE: "74f1995ca8e8e64e4526e374535c2c4e71a2bde1"
+      STAND_LOCK_GLOBAL: "0"
+      STAND_KEYS_REQUIRED: "0"
+      OTEL_EXPORTER_OTLP_ENDPOINT: http://phoenix:6006
+      OTEL_SERVICE_NAME: paypilot-final-c07
+      LANGFUSE_HOST: http://langfuse-web:3000
+    volumes:
+      - c07-data:/stand/data
+      - c07-traces:/stand/traces
+      - ${FINAL_PROJECT_ROOT:?set final repo root}/tools:/final/tools:ro
+      - ${FINAL_PROJECT_ROOT:?set final repo root}/protocols:/final/protocols:ro
+      - ${FINAL_PROJECT_ROOT:?set final repo root}/.runtime/control:/final/control
+    networks: [default, tracing]
+volumes:
+  c07-data:
+  c07-traces:
+networks:
+  tracing:
+    external: true
+    name: ${FINAL_TRACE_NETWORK:?set existing local Langfuse network}

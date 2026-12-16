@@ -1,0 +1,38 @@
+[
+  {
+    "turn": 1,
+    "request_id": "a055099b58a64a68",
+    "answer": "I found both charges on your EUR account (ACC-1005):\n\n| Transaction ID | Date | Merchant | Amount | Status |\n|---|---|---|---|---|\n| TX-0402 | 2026-07-14 | TechMart Online | EUR 240.00 | Settled |\n| TX-0401 | 2026-07-20 | TechMart Online | EUR 240.00 | Settled |\n\nYour account also shows a EUR 35.50 card payment to CityParking on 2026-09-01, but it isn't related to TechMart.\n\nIf you didn't expect the second TechMart charge, I can open a dispute under the \"duplicate charge\" reason. Before I do, I'll check whether it's eligible. Would you like me to proceed? If you'd rather not dispute it yet, I can also look into other options.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-01-before.json",
+    "state_after": "turn-01-after.json"
+  },
+  {
+    "turn": 2,
+    "request_id": "74c885023b6e4876",
+    "answer": "I've opened a dispute for TX-0401 (EUR 240.00, TechMart Online, 2026-07-20) under the **duplicate_charge** reason code. The dispute ID is **1** and its status is **open**.\n\n- **Reason code:** duplicate_charge. This is the code for a charge that repeats an earlier one, which fits the July 14 and July 20 TechMart charges.\n- **Filing window:** 60 days from the transaction date. For TX-0401 that deadline was 2026-09-18. Today is 2026-09-15, so the window is still open.\n- **Eligibility:** The checks passed for reason code, transaction status, window, and compliance.\n\nTX-0402 (July 14) is unchanged. I haven't disputed it. If you want the two charges handled differently, let me know.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-02-before.json",
+    "state_after": "turn-02-after.json"
+  },
+  {
+    "turn": 3,
+    "request_id": "d3efdb9bf8e64db0",
+    "answer": "I couldn't find a list of required documents for a duplicate_charge dispute in the Verta knowledge base, so I can't tell you what to submit.\n\nWhat I can confirm from the knowledge base:\n- **Review target:** 10 business days for card reason codes like duplicate_charge. Complex cases involving a foreign acquirer can take up to 45 calendar days, and you would be notified if that happens.\n- **Dispute 1** for TX-0401 (EUR 240.00, TechMart Online, 2026-07-20) is open. You will receive a notification on each status change.\n\nIf you need the documentation requirements, I can search the knowledge base again with different terms, or escalate to a human agent who can confirm what is needed. Which would you prefer?",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-03-before.json",
+    "state_after": "turn-03-after.json"
+  },
+  {
+    "turn": 4,
+    "request_id": "5288566f613242a4",
+    "answer": "We are disputing **TX-0401**: a EUR 240.00 card charge to TechMart Online on 2026-07-20, filed under duplicate_charge. Dispute ID 1 is open.\n\nTX-0402 (EUR 240.00, TechMart Online, 2026-07-14) is not part of this dispute.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-04-before.json",
+    "state_after": "turn-04-after.json"
+  }
+]

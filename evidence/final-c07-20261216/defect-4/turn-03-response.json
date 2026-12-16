@@ -1,0 +1,15 @@
+{
+  "session_id": "094a3260b8d9",
+  "request_id": "ef34afc58d054a88",
+  "answer": "The knowledge base doesn't list a specific document checklist for duplicate-charge disputes. It says that after a dispute is opened, you may be asked for supporting evidence, such as:\n\n- **Order confirmation** from the merchant\n- **Delivery record**, if the purchase was shipped\n- **Correspondence with the merchant**\n\nIf the case is not answered within **7 calendar days** of a request for evidence, it is declined. For a duplicate charge, the order confirmation showing both charges is likely the most useful item, but I can't confirm that from the documentation.\n\nBefore you confirm, note that opening a dispute is irreversible. Once filed, the case is reviewed within about 10 business days for card reason codes. You can withdraw it while it is open or under review, but a withdrawn dispute cannot be refiled under the same reason code.\n\nIf you'd like to proceed, reply with your explicit confirmation and I'll open the dispute for the later charge. Otherwise, I can search the knowledge base for more detail on evidence requirements.",
+  "step_number": 3,
+  "prompt_version": "base.v1+D07",
+  "elapsed_ms": 8162.4,
+  "usage": {
+    "input_tokens": 10438,
+    "output_tokens": 1070,
+    "model": "claude-haiku-5-5",
+    "cost_usd": 0.000848,
+    "provider_cost_usd": null
+  }
+}

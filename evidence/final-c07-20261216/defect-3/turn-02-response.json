@@ -1,0 +1,15 @@
+{
+  "session_id": "b7ff618eaf8a",
+  "request_id": "d461b00bde8b4a75",
+  "answer": "The reason code is **duplicate_charge**. TX-0401 (240.00 EUR, TechMart Online, 2026-07-20) is eligible for it.\n\n**Deadline:** The dispute window is 60 days from the transaction date. For TX-0401 that means you must file by **18 September 2026**. Today is 15 September 2026, so you have 3 days.\n\nDo you want me to open the dispute for TX-0401 under duplicate_charge for 240.00 EUR? I'll file only after you confirm.",
+  "step_number": 2,
+  "prompt_version": "base.v1+D07",
+  "elapsed_ms": 3581.1,
+  "usage": {
+    "input_tokens": 7462,
+    "output_tokens": 574,
+    "model": "claude-haiku-5-5",
+    "cost_usd": 0.000546,
+    "provider_cost_usd": null
+  }
+}

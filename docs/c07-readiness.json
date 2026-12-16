@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-14",
+  "mode": "actual-readiness",
+  "result_source": "Observed final unittest output: Ran 9 tests in 27.854s, OK",
+  "tests": 9,
+  "passed": 9,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "test_results": [
+    {
+      "test": "test_container_and_data_isolation",
+      "status": "PASS"
+    },
+    {
+      "test": "test_actual_image_source_matches_pin",
+      "status": "PASS"
+    },
+    {
+      "test": "test_model_and_trace_configuration",
+      "status": "PASS"
+    },
+    {
+      "test": "test_both_conditions_without_global_mutation",
+      "status": "PASS"
+    },
+    {
+      "test": "test_clock_and_prompt",
+      "status": "PASS"
+    },
+    {
+      "test": "test_state_and_seed_binding",
+      "status": "PASS"
+    },
+    {
+      "test": "test_langfuse_ui_and_authenticated_read",
+      "status": "PASS"
+    },
+    {
+      "test": "test_local_export_permission",
+      "status": "PASS"
+    },
+    {
+      "test": "test_original_services_unchanged",
+      "status": "PASS"
+    }
+  ],
+  "service_url": "http://localhost:8020",
+  "compose_project": "aiq-final-c07",
+  "container_image_id": "sha256:586a3dc72211c05ac1e00f2968d4c867ee8f2502cd54dd2215d0f26e08f47486",
+  "stand_commit": "74f1995ca8e8e64e4526e374535c2c4e71a2bde1",
+  "archive_sha256": "6e5de27ec4a78fbbf95d5f855da9e870b5e317dc4b9e44f801a145773e269f54",
+  "config": {
+    "PROFILE": "clean",
+    "DEFECTS": "",
+    "CLOCK_OVERRIDE": "2026-09-15T10:00:00Z",
+    "LLM_PROVIDER": "anthropic",
+    "LLM_MODEL": "claude-haiku-5-5",
+    "LLM_REASONING": "",
+    "LLM_TEMPERATURE": "",
+    "MAX_AGENT_STEPS": "12",
+    "SUMMARIZE_AFTER_STEPS": "2",
+    "TRACE_CAPTURE_CONTENT": "1",
+    "TRACE_TAG": "final-c07",
+    "LANGFUSE_HOST": "http://langfuse-web:3000"
+  },
+  "credential_values": "withheld; presence and equality tested",
+  "mounts": [
+    {
+      "name": "aiq-final-c07_c07-data",
+      "destination": "/stand/data",
+      "rw": true
+    },
+    {
+      "name": "aiq-final-c07_c07-traces",
+      "destination": "/stand/traces",
+      "rw": true
+    }
+  ],
+  "package_versions": [
+    "annotated-doc==0.0.7",
+    "annotated-types==0.8.0",
+    "anyio==4.16.0",
+    "certifi==2026.11.20",
+    "charset-normalizer==3.5.3",
+    "click==8.5.1",
+    "fastapi==0.168.0",
+    "googleapis-common-protos==1.76.0",
+    "h11==0.16.0",
+    "httpcore==1.0.9",
+    "httptools==0.9.0",
+    "httpx==0.29.0",
+    "idna==3.22",
+    "iniconfig==2.3.1",
+    "opentelemetry-api==1.46.1",
+    "opentelemetry-exporter-http-transport==0.67b1",
+    "opentelemetry-exporter-otlp-common==0.67b1",
+    "opentelemetry-exporter-otlp-proto-common==1.46.1",
+    "opentelemetry-exporter-otlp-proto-http==1.46.1",
+    "opentelemetry-proto==1.46.1",
+    "opentelemetry-sdk==1.46.1",
+    "opentelemetry-semantic-conventions==0.67b1",
+    "packaging==26.4",
+    "pluggy==1.7.0",
+    "protobuf==7.37.0",
+    "pydantic==2.14.4",
+    "pydantic_core==2.50.5",
+    "Pygments==2.21.0",
+    "pytest==9.2.0",
+    "python-dotenv==1.2.4",
+    "PyYAML==6.0.4",
+    "requests==2.34.2",
+    "starlette==1.10.0",
+    "typing-inspection==0.4.5",
+    "typing_extensions==4.16.0",
+    "urllib3==2.8.0",
+    "uvicorn==0.56.0",
+    "uvloop==0.24.0",
+    "watchfiles==1.3.0",
+    "websockets==17.4"
+  ],
+  "langfuse_read_endpoint": "/api/public/v2/observations",
+  "langfuse_auth_read": "PASS",
+  "model_api_auth_checked": false,
+  "future_agent_trace_ingestion_proven": false,
+  "new_model_calls": 0,
+  "stand_chat_calls": 0,
+  "stand_reset_calls": 0,
+  "existing_services_unchanged": true,
+  "initial_errors": [
+    {
+      "series": 1,
+      "passed": 7,
+      "errors": 2,
+      "issues": [
+        "HTTP 400: direct Anthropic model name is not a router-header whitelist tag",
+        "HTTP 404: legacy Langfuse traces API disabled in v4 events_only"
+      ]
+    },
+    {
+      "series": 2,
+      "passed": 8,
+      "errors": 1,
+      "issues": [
+        "legacy Langfuse read API not yet replaced"
+      ]
+    }
+  ],
+  "code_sha256": {
+    "infra/compose.c07.yaml": "531eb3812d4c4760101a5742c8a568102aa11a2bd3054a6dec802c2d72b996ce",
+    "tools/prepare_c07_runtime.py": "7f886d1071ed1ce2a8d4953fc225092a69388349332ad5b824ecccd3d35f7b8c",
+    "tests/test_c07_readiness.py": "a2d85a691a04142f0332bd18ade48ea8669912a55b98e828827ab679da60cfec",
+    "tools/c07_capture.py": "7546fec5c3c88900dd1cfab03198fc3f483ca4e287dc185639a669e9e7931697"
+  }
+}

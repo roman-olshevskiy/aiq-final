@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-16",
+  "origin": "Author-provided revised conclusions, preferred second version",
+  "status": "proposed_not_implemented",
+  "review_date": "2026-12-23",
+  "rationale": "Existing proposed checkpoints: consent/case design on Dec21 and mandatory release checking on Dec22; not a measured repair duration",
+  "temporary_pilot_action": "Dispute opening through existing human support after case verification and explicit consent",
+  "requires_approval": [
+    "CTO",
+    "Compliance"
+  ],
+  "accepted_tradeoff": "Longer manual-support queue; cost not measured",
+  "release_conditions": [
+    "Ambiguous response does not create dispute",
+    "Explicit consent creates dispute for confirmed transaction and reason",
+    "Mandatory release check passes"
+  ],
+  "new_paid_calls": 0
+}

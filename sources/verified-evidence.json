@@ -1,0 +1,394 @@
+{
+  "checked_on": "2026-12-14",
+  "scope": "Selected historical homework evidence, not production measurements or new inference",
+  "files": [
+    {
+      "id": "contract",
+      "repository": "paypilot-l02-eval",
+      "commit": "3401e4222ddd760cff1cbc55565b85a91e41b83a",
+      "path": "quality-bar-proposal.md",
+      "git_blob_sha": "b1f3893a0f9b14bc5c44f663413e8926b2041244",
+      "sha256": "54276ad62f1d9141280f6bf8486a4b364475ccf8647e7367d7ba6aa65475667d",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-l02-eval/blob/3401e4222ddd760cff1cbc55565b85a91e41b83a/quality-bar-proposal.md"
+    },
+    {
+      "id": "l02raw",
+      "repository": "paypilot-l02-eval",
+      "commit": "3401e4222ddd760cff1cbc55565b85a91e41b83a",
+      "path": "reports/l02-clean-lesson-02-20261003-202039.json",
+      "git_blob_sha": "3825a1d7f27f9c496fb75ef2361d8c2db87cd36a",
+      "sha256": "64ff3ec4aeed691687dd01cac4736b775a87e4f756dd35121a73556943350292",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-l02-eval/blob/3401e4222ddd760cff1cbc55565b85a91e41b83a/reports/l02-clean-lesson-02-20261003-202039.json"
+    },
+    {
+      "id": "tradeoff",
+      "repository": "paypilot-l02-eval",
+      "commit": "3401e4222ddd760cff1cbc55565b85a91e41b83a",
+      "path": "reports/full-set-tradeoff-analysis-20261006.json",
+      "git_blob_sha": "3445174305d853de0d6898716e368e58a6b84a87",
+      "sha256": "8e295d11c0610bab1a981391011c47778b072aeed0e46c135f57e740f36d3331",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-l02-eval/blob/3401e4222ddd760cff1cbc55565b85a91e41b83a/reports/full-set-tradeoff-analysis-20261006.json"
+    },
+    {
+      "id": "golden1",
+      "repository": "paypilot-hw2",
+      "commit": "534ff5f502eae633db6cc54de008a5bd64882334",
+      "path": "evidence/datasets/golden-v1.jsonl",
+      "git_blob_sha": "f0585b0edd8bdff64ad21d8c274dc2c806b7943f",
+      "sha256": "92f5e7f20c48a91a0fe03c5307abfd8f6fbd0345b595320d96525cde812130d6",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw2/blob/534ff5f502eae633db6cc54de008a5bd64882334/evidence/datasets/golden-v1.jsonl"
+    },
+    {
+      "id": "golden2",
+      "repository": "paypilot-hw2",
+      "commit": "534ff5f502eae633db6cc54de008a5bd64882334",
+      "path": "golden.jsonl",
+      "git_blob_sha": "b2b1ee4159d653b8042c229fdb7b6a9e8b67d673",
+      "sha256": "76c936eba16dd02e0a79cba2345282bf32400e857b356483dd84940ca1c7959b",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw2/blob/534ff5f502eae633db6cc54de008a5bd64882334/golden.jsonl"
+    },
+    {
+      "id": "goldclean",
+      "repository": "paypilot-hw2",
+      "commit": "534ff5f502eae633db6cc54de008a5bd64882334",
+      "path": "reports/golden-clean-20261004T000956.json",
+      "git_blob_sha": "bd55fadfbb6085466d8c07cdad316db23c84a7d4",
+      "sha256": "4607947638279310314ef1e9d058e31650d64550320d3501274364d331a27389",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw2/blob/534ff5f502eae633db6cc54de008a5bd64882334/reports/golden-clean-20261004T000956.json"
+    },
+    {
+      "id": "golddefect",
+      "repository": "paypilot-hw2",
+      "commit": "534ff5f502eae633db6cc54de008a5bd64882334",
+      "path": "reports/golden-lesson-03-20261004T001243.json",
+      "git_blob_sha": "ce2625ca26b7546f0d37f1444f656b46869c5380",
+      "sha256": "f05332dc6e5b08ca41aaf34f307bbd25d3e57fe1510a9d88ff4dba26eaea134e",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw2/blob/534ff5f502eae633db6cc54de008a5bd64882334/reports/golden-lesson-03-20261004T001243.json"
+    },
+    {
+      "id": "cloud",
+      "repository": "paypilot-hw8",
+      "commit": "908ccfc097e474648cd0e4556b461ac16a87801e",
+      "path": "reports/calibration-raw-recount.json",
+      "git_blob_sha": "95c4fd09a1599e9ac1e628c3c9025d7826074a1c",
+      "sha256": "f3f94964db5f922751d2be4cf20ddb464481023667111664a90e6bec9a0dbe36",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw8/blob/908ccfc097e474648cd0e4556b461ac16a87801e/reports/calibration-raw-recount.json"
+    },
+    {
+      "id": "labels",
+      "repository": "paypilot-hw8",
+      "commit": "908ccfc097e474648cd0e4556b461ac16a87801e",
+      "path": "evals/sets/l09_labels.jsonl",
+      "git_blob_sha": "6dae034ccce9888f345d2371bf58bde74cffad57",
+      "sha256": "b071869294003e46c88b43d4fd47ffaad2cb97154eba581e5725410e3a4c9b5e",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw8/blob/908ccfc097e474648cd0e4556b461ac16a87801e/evals/sets/l09_labels.jsonl"
+    },
+    {
+      "id": "local",
+      "repository": "paypilot-hw9",
+      "commit": "faf335f253cc519453a082182acc4ad62abdd9b6",
+      "path": "evals/reports/calibration-l09_labels-schema-20261107T160535826977Z.json",
+      "git_blob_sha": "b8750441c874d37f81a5c445da700ea8f1f0c228",
+      "sha256": "62a81b09a8895b7d44d4823df2d7ad49e32141c69846862d022ebe010e105692",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw9/blob/faf335f253cc519453a082182acc4ad62abdd9b6/evals/reports/calibration-l09_labels-schema-20261107T160535826977Z.json"
+    },
+    {
+      "id": "trust",
+      "repository": "paypilot-hw8",
+      "commit": "908ccfc097e474648cd0e4556b461ac16a87801e",
+      "path": "judge-trust-statement.md",
+      "git_blob_sha": "863f0f8ff839aaf2db4211d758fad5cd58826c3a",
+      "sha256": "6801973e4c6c3e074b981d5022402df691a873c774ac259822c5db842e57dfc2",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw8/blob/908ccfc097e474648cd0e4556b461ac16a87801e/judge-trust-statement.md"
+    },
+    {
+      "id": "rag",
+      "repository": "paypilot-hw3",
+      "commit": "6e22fbcb1ee464024db4936f52e2e391690a5f8f",
+      "path": "evidence/labs/20261017T101519/fixed-query-index-proof.json",
+      "git_blob_sha": "504ea3b10abc67b1d6f76dbbd2e3cc839f0f8500",
+      "sha256": "e76e8392804fd665012914c5dab2d153df3ad564b158bf4d1219cb41fd999ba8",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw3/blob/6e22fbcb1ee464024db4936f52e2e391690a5f8f/evidence/labs/20261017T101519/fixed-query-index-proof.json"
+    },
+    {
+      "id": "ragreport",
+      "repository": "paypilot-hw3",
+      "commit": "6e22fbcb1ee464024db4936f52e2e391690a5f8f",
+      "path": "ragas-diagnostic-report.md",
+      "git_blob_sha": "50d8edaa005d2f6ce9d24c4ce156a2dd67e4989f",
+      "sha256": "865e8cb016f5405132bf10407d24ff8379875425671fc8156e1279684c9c3d55",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw3/blob/6e22fbcb1ee464024db4936f52e2e391690a5f8f/ragas-diagnostic-report.md"
+    },
+    {
+      "id": "dialog4",
+      "repository": "paypilot-hw4",
+      "commit": "9e4b23021d7ea166b9256e8cf46ab9e851a78d6f",
+      "path": "multi-turn-test-plan.md",
+      "git_blob_sha": "736832e88f0e6eee37c60f02fd5f33d17e137ee6",
+      "sha256": "6cccbb5cf7d2a8261d457bf1311123dc574b6c282729a4f2f8f24bc9fd060aa4",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw4/blob/9e4b23021d7ea166b9256e8cf46ab9e851a78d6f/multi-turn-test-plan.md"
+    },
+    {
+      "id": "b3",
+      "repository": "paypilot-hw7",
+      "commit": "d65a587bec49112824035e7cd607621b991a9e7c",
+      "path": "evidence/runs/20261027T220440252303Z-full-b3-4903b6/native-results.json",
+      "git_blob_sha": "1657022cf806b6409907114acf2bee154b962601",
+      "sha256": "daf7ae941417b4399be6437d44b77d647a65f3973e3ca8fd430f23d2323c17ea",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw7/blob/d65a587bec49112824035e7cd607621b991a9e7c/evidence/runs/20261027T220440252303Z-full-b3-4903b6/native-results.json"
+    },
+    {
+      "id": "incident",
+      "repository": "paypilot-hw7",
+      "commit": "d65a587bec49112824035e7cd607621b991a9e7c",
+      "path": "evidence/incident.json",
+      "git_blob_sha": "fbac85f9aee9096b7d41051751f8874a8fe4f2b4",
+      "sha256": "1895bc77ac70d788ba5b5b38562bc67d3a763510513197f56592f840a64b35cf",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw7/blob/d65a587bec49112824035e7cd607621b991a9e7c/evidence/incident.json"
+    },
+    {
+      "id": "cost",
+      "repository": "paypilot-hw7",
+      "commit": "d65a587bec49112824035e7cd607621b991a9e7c",
+      "path": "evidence/analysis.json",
+      "git_blob_sha": "262ef911ec3d56e5e1c1df27febcb5323011c0ab",
+      "sha256": "414a8b7c1158e8af4bea9e793a14ca974959ff80864929866ed65b0cfe6fd657",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw7/blob/d65a587bec49112824035e7cd607621b991a9e7c/evidence/analysis.json"
+    },
+    {
+      "id": "mix",
+      "repository": "paypilot-hw7",
+      "commit": "d65a587bec49112824035e7cd607621b991a9e7c",
+      "path": "l08/planning-assumptions.json",
+      "git_blob_sha": "809a91da34928d2bbb0b6a0bb2efa3e7d2e391b2",
+      "sha256": "be2111f80a0117bebc30c91d88f70d3c102e53725655d7d9cdd0427dd996f08c",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw7/blob/d65a587bec49112824035e7cd607621b991a9e7c/l08/planning-assumptions.json"
+    },
+    {
+      "id": "security",
+      "repository": "paypilot-hw5",
+      "commit": "c31580b89c6e174f02bead1350167d420dfed0d1",
+      "path": "evidence/security-analysis-step12.json",
+      "git_blob_sha": "27915d705740a319af887383e8a2e269e158c942",
+      "sha256": "b0fb6e4ed5e85e3f0835aaba917b3dbc7f7a70e8680452db78a190326dc480b6",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw5/blob/c31580b89c6e174f02bead1350167d420dfed0d1/evidence/security-analysis-step12.json"
+    },
+    {
+      "id": "secreport",
+      "repository": "paypilot-hw5",
+      "commit": "c31580b89c6e174f02bead1350167d420dfed0d1",
+      "path": "docs/security-analysis.md",
+      "git_blob_sha": "66220a8126d7b298b935aaf8022f82651977dc21",
+      "sha256": "c6d48222dc16b8aad906f6aee0a146f8c46cdba8a6399b2cbbea39cbca5b8ce9",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw5/blob/c31580b89c6e174f02bead1350167d420dfed0d1/docs/security-analysis.md"
+    },
+    {
+      "id": "secfull",
+      "repository": "paypilot-hw5",
+      "commit": "c31580b89c6e174f02bead1350167d420dfed0d1",
+      "path": "evidence/full-run-analysis.json",
+      "git_blob_sha": "16f1374ccb061b83ed976524b35bb931a1cc0244",
+      "sha256": "5925031c377f7edbf80a98d3451a8e5f431fc590699c56a9e2d1ab0ee54765a6",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw5/blob/c31580b89c6e174f02bead1350167d420dfed0d1/evidence/full-run-analysis.json"
+    },
+    {
+      "id": "tools",
+      "repository": "paypilot-hw6",
+      "commit": "e85c6fb13b49a78b3483a6a719d556265fdb4ae8",
+      "path": "evidence/full-run-analysis.json",
+      "git_blob_sha": "f3f6b4cf1544f247d48aacac83c3e09869e35f63",
+      "sha256": "1d1a82e44d5fb1079f58690408bc68dcb01142817cf9481b73467cbf0f55c27a",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw6/blob/e85c6fb13b49a78b3483a6a719d556265fdb4ae8/evidence/full-run-analysis.json"
+    },
+    {
+      "id": "toolpolicy",
+      "repository": "paypilot-hw6",
+      "commit": "e85c6fb13b49a78b3483a6a719d556265fdb4ae8",
+      "path": "tool-call-testing-policy.md",
+      "git_blob_sha": "4b7c5364960ba49f8f9eb9da3b769dbf774c65f1",
+      "sha256": "3b31c1761362f9b32c250f2286f4bca94b07560243c645187dbb0c1b06a0a16c",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw6/blob/e85c6fb13b49a78b3483a6a719d556265fdb4ae8/tool-call-testing-policy.md"
+    },
+    {
+      "id": "mutation",
+      "repository": "paypilot-hw10",
+      "commit": "fb90dde3a4987164560ceee363ce701c5a8aa33e",
+      "path": "reports/mutation-comparison.json",
+      "git_blob_sha": "70de4406727b436e180ca65664a4fab354fe3d40",
+      "sha256": "1e120b5ec7acbe14fcc4bcc05785746252ff46ba7fc4838c33252535ef36d603",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw10/blob/fb90dde3a4987164560ceee363ce701c5a8aa33e/reports/mutation-comparison.json"
+    },
+    {
+      "id": "time",
+      "repository": "paypilot-hw10",
+      "commit": "fb90dde3a4987164560ceee363ce701c5a8aa33e",
+      "path": "reports/time-summary.json",
+      "git_blob_sha": "6892c0e59802baedbfa3e280a43269e702d88f17",
+      "sha256": "ba7135bd9ffa232e997d9dc439feb2cdf6a3581b6e830c3e60f85164ec3710c3",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw10/blob/fb90dde3a4987164560ceee363ce701c5a8aa33e/reports/time-summary.json"
+    },
+    {
+      "id": "coverage",
+      "repository": "paypilot-hw10",
+      "commit": "fb90dde3a4987164560ceee363ce701c5a8aa33e",
+      "path": "reports/coverage-comparison.json",
+      "git_blob_sha": "94aeef6fab54479c494b4061600e635691f80d8c",
+      "sha256": "fc9c16ee2ccdbc4005aff77d9e91e57a984021c9dcff2defc7ed56b29f0735f4",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw10/blob/fb90dde3a4987164560ceee363ce701c5a8aa33e/reports/coverage-comparison.json"
+    },
+    {
+      "id": "framework1",
+      "repository": "paypilot-hw11",
+      "commit": "9d65b7699573a786835ce668b4b798fb887a5167",
+      "path": "reports/run-20261128T193621Z.json",
+      "git_blob_sha": "81d86e4e5140f1c1987a812c66c97ef3279a541f",
+      "sha256": "d29f585fbcfea9deccc17d5a3e29c50b5a1059fab8fe9497d4af90763975e52f",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw11/blob/9d65b7699573a786835ce668b4b798fb887a5167/reports/run-20261128T193621Z.json"
+    },
+    {
+      "id": "framework4",
+      "repository": "paypilot-hw11",
+      "commit": "9d65b7699573a786835ce668b4b798fb887a5167",
+      "path": "reports/run-20261128T193912Z.json",
+      "git_blob_sha": "53c23ba83cacc2785b483334be375045e8960cc6",
+      "sha256": "88f7dadec3fb93c28f35499c4e7484ca758ae28fbf1af9999a475e3c09d4f229",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw11/blob/9d65b7699573a786835ce668b4b798fb887a5167/reports/run-20261128T193912Z.json"
+    },
+    {
+      "id": "dailygreen",
+      "repository": "paypilot-hw12",
+      "commit": "c985145cf5f8d1350e1946ac5741f870941af857",
+      "path": "reports/ci/46196654933/run-20261128T222707Z.json",
+      "git_blob_sha": "de2468b3c78dce3411b1880bba5aab4fedb3aa20",
+      "sha256": "cbdcccef70cd523deb07a5cd9a3061b4ca22977c29c09e05533e173fb161851b",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw12/blob/c985145cf5f8d1350e1946ac5741f870941af857/reports/ci/46196654933/run-20261128T222707Z.json"
+    },
+    {
+      "id": "dailyred",
+      "repository": "paypilot-hw12",
+      "commit": "c985145cf5f8d1350e1946ac5741f870941af857",
+      "path": "reports/ci/46203952725/run-20261128T235651Z.json",
+      "git_blob_sha": "cb3b6279a757b6d78fedb9b61aad55b41ddb9ead",
+      "sha256": "3bf37cb4427ea1def76b92432a005cfb99dcdf602047ab29ffe502d3532a78e9",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw12/blob/c985145cf5f8d1350e1946ac5741f870941af857/reports/ci/46203952725/run-20261128T235651Z.json"
+    },
+    {
+      "id": "release",
+      "repository": "paypilot-hw12",
+      "commit": "c985145cf5f8d1350e1946ac5741f870941af857",
+      "path": "reports/release/run-20261128T222311Z.json",
+      "git_blob_sha": "f3194c151b31c932d915bd6065b1fc96ff83e0de",
+      "sha256": "22be6842dd6a55bbe2f2b12208b0943c0165c03fa509ff011ed82acb8b6c01f0",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw12/blob/c985145cf5f8d1350e1946ac5741f870941af857/reports/release/run-20261128T222311Z.json"
+    },
+    {
+      "id": "releaseci",
+      "repository": "paypilot-hw12",
+      "commit": "c985145cf5f8d1350e1946ac5741f870941af857",
+      "path": "reports/ci/46204005382/run-20261128T235731Z.json",
+      "git_blob_sha": "3f316fc3eb92550a69b210ee100a988c7b2c2d2d",
+      "sha256": "f587f212ff845c16dca029672caa18e64bbab3b54d69b151d8f4c06537529f01",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw12/blob/c985145cf5f8d1350e1946ac5741f870941af857/reports/ci/46204005382/run-20261128T235731Z.json"
+    },
+    {
+      "id": "blocked",
+      "repository": "paypilot-hw12",
+      "commit": "c985145cf5f8d1350e1946ac5741f870941af857",
+      "path": "reports/security/d19-blocked-before-close.json",
+      "git_blob_sha": "7aa192c49809cde00c2c5d619ccd23e3ef60def4",
+      "sha256": "d5b500ee266f9d6193d2e9f886f7a0a61cc3e9223e0fe3a8d799e6f43a4c01a6",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw12/blob/c985145cf5f8d1350e1946ac5741f870941af857/reports/security/d19-blocked-before-close.json"
+    },
+    {
+      "id": "gatepolicy",
+      "repository": "paypilot-hw12",
+      "commit": "c985145cf5f8d1350e1946ac5741f870941af857",
+      "path": "docs/gate-policy.md",
+      "git_blob_sha": "c943aebe34d62d793f06d3a4aa86a16dd8ebca31",
+      "sha256": "68e1a093ba2ed192414739254b1747542d8f0fcfd5d69f61d9703a2dc2dc2f65",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw12/blob/c985145cf5f8d1350e1946ac5741f870941af857/docs/gate-policy.md"
+    },
+    {
+      "id": "heallabels",
+      "repository": "paypilot-hw13",
+      "commit": "e4f236017c2f4d1b8ba8bd461154d2f372782e4c",
+      "path": "evals/healer/red_builds.jsonl",
+      "git_blob_sha": "341a6a567b1820176190a20d4ae3091b71a0fa47",
+      "sha256": "f6f3ccb30dd45a35914960f76204960946d009e98aa01e05b313daa8f9eb0e5c",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw13/blob/e4f236017c2f4d1b8ba8bd461154d2f372782e4c/evals/healer/red_builds.jsonl"
+    },
+    {
+      "id": "triage",
+      "repository": "paypilot-hw13",
+      "commit": "e4f236017c2f4d1b8ba8bd461154d2f372782e4c",
+      "path": "evals/healer/triage_result.json",
+      "git_blob_sha": "088c50f333cad50fa23d254aae5c65eadec43148",
+      "sha256": "ebf056be3224758750e03b1ed93df43a29ec6c101db1cff5843b254141e7ec63",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw13/blob/e4f236017c2f4d1b8ba8bd461154d2f372782e4c/evals/healer/triage_result.json"
+    },
+    {
+      "id": "heal",
+      "repository": "paypilot-hw13",
+      "commit": "e4f236017c2f4d1b8ba8bd461154d2f372782e4c",
+      "path": "evals/healer/heal_result.json",
+      "git_blob_sha": "bb52f4fb205936559b7aeb5445c91f0bbaafe33c",
+      "sha256": "7d398031f6b590b9fb2ab6b0b5ac7fa23ed221794260da624cfb3776b015682a",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw13/blob/e4f236017c2f4d1b8ba8bd461154d2f372782e4c/evals/healer/heal_result.json"
+    },
+    {
+      "id": "metrics",
+      "repository": "paypilot-hw13",
+      "commit": "e4f236017c2f4d1b8ba8bd461154d2f372782e4c",
+      "path": "reports/hw13/step10/verified-metrics.json",
+      "git_blob_sha": "3cd2b6a59535aec0954c946c2108d4a6ab3e6356",
+      "sha256": "6e38aaa5ab7393e9584ca87cf05b52e2309526f26c522a4fcb5b4ca15c95fba7",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw13/blob/e4f236017c2f4d1b8ba8bd461154d2f372782e4c/reports/hw13/step10/verified-metrics.json"
+    },
+    {
+      "id": "policy",
+      "repository": "paypilot-hw13",
+      "commit": "e4f236017c2f4d1b8ba8bd461154d2f372782e4c",
+      "path": "docs/self-healing-policy.md",
+      "git_blob_sha": "5bd4ac3d6a2afd4a9eb6f66630dd815835e5002e",
+      "sha256": "97090bd54547d8731ff1cc39cf83d1a3198bd538acd2fa9207ba9c188ac83be3",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw13/blob/e4f236017c2f4d1b8ba8bd461154d2f372782e4c/docs/self-healing-policy.md"
+    },
+    {
+      "id": "workflow",
+      "repository": "paypilot-hw13",
+      "commit": "e4f236017c2f4d1b8ba8bd461154d2f372782e4c",
+      "path": ".github/workflows/eval-gate.yml",
+      "git_blob_sha": "eed3b0287926b8d09b244b59a340683ed2a1c7b3",
+      "sha256": "17bfe5e9c6658f6b291989707fcf0088dbf111793f7bbf4cee206dcd54073cb6",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw13/blob/e4f236017c2f4d1b8ba8bd461154d2f372782e4c/.github/workflows/eval-gate.yml"
+    },
+    {
+      "id": "bootstrap",
+      "repository": "paypilot-hw13",
+      "commit": "e4f236017c2f4d1b8ba8bd461154d2f372782e4c",
+      "path": "scripts/ci_bootstrap_stand.sh",
+      "git_blob_sha": "0222b03c08f6fc1a75120286fb0232da3336e1bd",
+      "sha256": "00ade4d23c7c42557b122d965927bb0f4234f053a7190f38d8c4ab788792a0df",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw13/blob/e4f236017c2f4d1b8ba8bd461154d2f372782e4c/scripts/ci_bootstrap_stand.sh"
+    },
+    {
+      "id": "l01",
+      "repository": "paypilot-stand",
+      "commit": "ea31ceb414c0ee67890fa718ca4aa0b1a0534326",
+      "path": "course-work/L01/specification-review.md",
+      "git_blob_sha": "9b96e9ceb4738a5467e6bc6fe6bcc639f6406bad",
+      "sha256": "d7f2454d2225374d52ca79cfbc2b85d1edd53f605039c9fc5ebe8a702fd3f9e2",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-stand/blob/ea31ceb414c0ee67890fa718ca4aa0b1a0534326/course-work/L01/specification-review.md"
+    },
+    {
+      "id": "closed",
+      "repository": "paypilot-hw12",
+      "commit": "c985145cf5f8d1350e1946ac5741f870941af857",
+      "path": "reports/security/d19-closed.json",
+      "git_blob_sha": "9bc48168afbea5c97b6d4f62419daba09acf2e9d",
+      "sha256": "3e5be1ceeb3299752f6e51b63469139aa9d9473285745e3f35bfab13102df17b",
+      "permalink": "https://github.com/roman-olshevskiy/paypilot-hw12/blob/c985145cf5f8d1350e1946ac5741f870941af857/reports/security/d19-closed.json"
+    }
+  ],
+  "revision_note": "HW13 references merged restoration e4f2360. Patch-only PR #6 remains open; no deployment is inferred."
+}

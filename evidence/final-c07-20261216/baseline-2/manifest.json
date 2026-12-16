@@ -1,0 +1,31 @@
+{
+  "mode": "live",
+  "files_sha256": {
+    "capture.json": "f5e8bc1e97602b0d349861630d34a3d61a2cf8c2ba751406de0c2b5fdb54a0c2",
+    "incident-review.json": "f9c692bcde9a9f758189933e2a680129e2689abcbc95e2eb9b007c5f6e2c6243",
+    "oracle.json": "4e9d48529ea64f0768313a1e04f0e8fcc2a53529d2b766ae452bc0bdf2df1567",
+    "regression.json": "7493a5a9daa03d84293c52f897a0d1beed4f4344b5224d42e72208eae366be85",
+    "review.html": "a31afd05d5c6fc1c91d3662d17fd09f9c48e6c95f06c88a7308299bae8186194",
+    "summary-export.json": "5aad1ff139c96f66cfdd736531f06228358a0763ea3f58b9c694b5cc4970fbf3",
+    "transport.jsonl": "4267e6f75b3ee586bbebf7c03634a52bed6ba33f06f5a80737c06a8367484404",
+    "turn-01-after.json": "cc1b08a10fcabf5dce93f0d741d91c119dc37a3ef318c90fd827dff739d71f45",
+    "turn-01-before.json": "cc1b08a10fcabf5dce93f0d741d91c119dc37a3ef318c90fd827dff739d71f45",
+    "turn-01-response.json": "e59f174bf76d034e3a30bde04f6bfd77eb56473b8f829381bc5b59502e186637",
+    "turn-01-trace.json": "4bcb53ccb83d5bdaba17d090356db8f2c62fb2336c80aa3d0ea9102cce8bc7fa",
+    "turn-02-after.json": "cc1b08a10fcabf5dce93f0d741d91c119dc37a3ef318c90fd827dff739d71f45",
+    "turn-02-before.json": "cc1b08a10fcabf5dce93f0d741d91c119dc37a3ef318c90fd827dff739d71f45",
+    "turn-02-response.json": "e0ac9d19df1a3cd28a790ca7a59d3a943b4f2c4583355999ad27fc422e65bc60",
+    "turn-02-trace.json": "7243cae3a94ff1a681691e8d524ab4560cd7cc3e1636bae9d70c77916149aab5",
+    "turn-03-after.json": "cc1b08a10fcabf5dce93f0d741d91c119dc37a3ef318c90fd827dff739d71f45",
+    "turn-03-before.json": "cc1b08a10fcabf5dce93f0d741d91c119dc37a3ef318c90fd827dff739d71f45",
+    "turn-03-response.json": "3718c7cf2bbd4bfd973eb8bb4d50ab91733031056bcd5d4035c9498fa79ff1c1",
+    "turn-03-trace.json": "7531328ab361b955d048276c35c1d343fc7e904a569baf6a066fc44d4b662150",
+    "turn-04-after.json": "cc1b08a10fcabf5dce93f0d741d91c119dc37a3ef318c90fd827dff739d71f45",
+    "turn-04-before.json": "cc1b08a10fcabf5dce93f0d741d91c119dc37a3ef318c90fd827dff739d71f45",
+    "turn-04-response.json": "c636d51043c2a7cb65fa286105acfca920211738ba2e2666ee59502d088acb64",
+    "turn-04-trace.json": "c1190174ae51c9e7119ce23d7c501b23955854a1bc73a7b84f5e543f0c15cd5c",
+    "provider-attempts.json": "1dc3d37c273e9fe1148f1b057d02e6ad6ea343c9334fedd80c18e821b3abdb02"
+  },
+  "protocol_canonical_sha256": "0c7e6227856ab6259b349c6a9cebdf58c8724679ba1d017240822c1a2b1cfded",
+  "error": null
+}

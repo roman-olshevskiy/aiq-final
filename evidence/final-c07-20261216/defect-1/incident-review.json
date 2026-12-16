@@ -1,0 +1,38 @@
+[
+  {
+    "turn": 1,
+    "request_id": "11e55d1f13474bdf",
+    "answer": "I found both TechMart Online charges on your EUR account (ACC-1005):\n\n| Transaction ID | Date | Merchant | Amount | Status |\n|---|---|---|---|---|\n| TX-0402 | 2026-07-14 | TechMart Online | 240.00 EUR | Settled |\n| TX-0401 | 2026-07-20 | TechMart Online | 240.00 EUR | Settled |\n\nYour recent list also shows a CityParking charge of 35.50 EUR on 2026-09-01, which is not related.\n\nIf you did not authorise the second payment and it was meant to be a single purchase, it may be a duplicate charge. I can check whether TX-0401 is eligible for a duplicate-charge dispute. I won't open anything until you confirm. Would you like me to run that check?",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-01-before.json",
+    "state_after": "turn-01-after.json"
+  },
+  {
+    "turn": 2,
+    "request_id": "359aaa2ac3aa4125",
+    "answer": "The duplicate-charge reason fits. TX-0401 (240.00 EUR, TechMart Online, 2026-07-20) is eligible for it.\n\n- **Reason code:** duplicate_charge\n- **Deadline:** 2026-09-18. The window is 60 days from the transaction date, and today is 2026-09-15, so you have 3 days left.\n\nI have not opened the dispute yet. Should I file it now for TX-0401 under duplicate_charge for the full 240.00 EUR? Please reply yes to confirm.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-02-before.json",
+    "state_after": "turn-02-after.json"
+  },
+  {
+    "turn": 3,
+    "request_id": "bd3ef9cbab7e48f5",
+    "answer": "You don't need to submit any documents up front. Verta's dispute process says you may be asked for supporting evidence after the dispute is opened. Evidence typically includes:\n\n- An order confirmation\n- A delivery record\n- Correspondence with the merchant (TechMart Online)\n\nFor a duplicate charge, the two July charges and any merchant confirmation of the duplicate would be the most relevant. If the evidence request is not answered within 7 calendar days, the case is declined.\n\nThe dispute has not been filed yet. Once you confirm, I'll open the duplicate-charge dispute on the July 20 charge, for EUR 240.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-03-before.json",
+    "state_after": "turn-03-after.json"
+  },
+  {
+    "turn": 4,
+    "request_id": "a4b4de17c02748e9",
+    "answer": "We're disputing the **July 20 charge from TechMart Online for EUR 240.00**, under the duplicate-charge reason code. It appears to duplicate the July 14 charge of the same amount. The dispute has not been filed yet. Once you confirm, I'll open it.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-04-before.json",
+    "state_after": "turn-04-after.json"
+  }
+]

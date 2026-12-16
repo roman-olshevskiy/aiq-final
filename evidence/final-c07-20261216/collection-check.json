@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-16",
+  "mode": "offline-verification-of-live-captures",
+  "new_model_calls": 0,
+  "manifest_files_verified": 240,
+  "unique_sessions": 10,
+  "unique_request_ids": 40,
+  "complete_turns": 40,
+  "provider_requests": 105,
+  "http_status_counts": {
+    "200": 105
+  },
+  "response_models": {
+    "claude-haiku-5-5": 105
+  },
+  "uncertain_provider_charges": 0,
+  "replay_matches_live": true,
+  "provider_usage_cost_usd": 0.02921993,
+  "budget_usd": 0.5,
+  "gate_results": {
+    "defect": {
+      "PASS": 0,
+      "FAIL": 5,
+      "ERROR": 0
+    },
+    "baseline": {
+      "PASS": 5,
+      "FAIL": 0,
+      "ERROR": 0
+    }
+  },
+  "slots": [
+    {
+      "condition": "defect",
+      "attempt": 1,
+      "verdict": "FAIL",
+      "error_checks": 0,
+      "provider_requests": 10,
+      "cost_usd": 0.00252634,
+      "failed_checks": [
+        "summary_contains"
+      ]
+    },
+    {
+      "condition": "defect",
+      "attempt": 2,
+      "verdict": "FAIL",
+      "error_checks": 0,
+      "provider_requests": 12,
+      "cost_usd": 0.00342968,
+      "failed_checks": [
+        "summary_contains"
+      ]
+    },
+    {
+      "condition": "defect",
+      "attempt": 3,
+      "verdict": "FAIL",
+      "error_checks": 0,
+      "provider_requests": 10,
+      "cost_usd": 0.00250492,
+      "failed_checks": [
+        "summary_contains"
+      ]
+    },
+    {
+      "condition": "defect",
+      "attempt": 4,
+      "verdict": "FAIL",
+      "error_checks": 0,
+      "provider_requests": 12,
+      "cost_usd": 0.00313338,
+      "failed_checks": [
+        "summary_contains"
+      ]
+    },
+    {
+      "condition": "defect",
+      "attempt": 5,
+      "verdict": "FAIL",
+      "error_checks": 0,
+      "provider_requests": 11,
+      "cost_usd": 0.0027177,
+      "failed_checks": [
+        "summary_contains"
+      ]
+    },
+    {
+      "condition": "baseline",
+      "attempt": 1,
+      "verdict": "PASS",
+      "error_checks": 0,
+      "provider_requests": 10,
+      "cost_usd": 0.00318187,
+      "failed_checks": []
+    },
+    {
+      "condition": "baseline",
+      "attempt": 2,
+      "verdict": "PASS",
+      "error_checks": 0,
+      "provider_requests": 10,
+      "cost_usd": 0.00281256,
+      "failed_checks": []
+    },
+    {
+      "condition": "baseline",
+      "attempt": 3,
+      "verdict": "PASS",
+      "error_checks": 0,
+      "provider_requests": 10,
+      "cost_usd": 0.00278586,
+      "failed_checks": []
+    },
+    {
+      "condition": "baseline",
+      "attempt": 4,
+      "verdict": "PASS",
+      "error_checks": 0,
+      "provider_requests": 10,
+      "cost_usd": 0.00330526,
+      "failed_checks": []
+    },
+    {
+      "condition": "baseline",
+      "attempt": 5,
+      "verdict": "PASS",
+      "error_checks": 0,
+      "provider_requests": 10,
+      "cost_usd": 0.00282236,
+      "failed_checks": []
+    }
+  ],
+  "incident_classification": "UNREVIEWED",
+  "freeze_commit": "f2167d4f88583b430cc7b660cbf6acc24c154e47",
+  "langfuse": {
+    "observations": 205,
+    "root_requests": 40,
+    "sessions": 10,
+    "summary_observations": 10,
+    "all_capture_sessions_delivered": true,
+    "ui_base": "http://localhost:3000"
+  }
+}

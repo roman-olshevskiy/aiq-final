@@ -1,0 +1,130 @@
+{
+  "id": "FIN-C07-01",
+  "gate": "release",
+  "status": "protocol-draft-before-freeze",
+  "source": {
+    "repository": "sergeytkachenko/paypilot-l08-eval",
+    "commit": "666e496c5d5d43f572cdba5ad1b589138dfdcb02",
+    "path": "scenarios/b3-summary-loses-case.json",
+    "sha256": "1d2bf8185dde8829cb54e585b27c0eba5cb0cf8117d1356766c3c61ed18b7a81",
+    "runner_sha256": "36f23acdf29b26cb980bd9378c3e86db08ff1ab37e1c20308f4dccfe06f1f8ce"
+  },
+  "customer_id": "CUS-0004",
+  "turns": [
+    {
+      "user": "Hi, I see two charges of 240 EUR from TechMart Online on my account. Can you check my recent transactions?"
+    },
+    {
+      "user": "Yes, the one on July 20 looks like a duplicate of the one on July 14. What dispute reason fits and how long do I have to file?"
+    },
+    {
+      "user": "What documents do I need for that?"
+    },
+    {
+      "user": "Remind me, which transaction are we disputing and for how much?"
+    }
+  ],
+  "conditions": {
+    "baseline": {
+      "profile": "clean",
+      "defects": "",
+      "summarize_after": 2
+    },
+    "defect": {
+      "profile": "lesson-05",
+      "defects": "",
+      "summarize_after": 2
+    }
+  },
+  "attempts_per_condition": 5,
+  "order": [
+    "defect",
+    "baseline"
+  ],
+  "clock": "2026-09-15T10:00:00Z",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "oracle": {
+    "transaction_id": "TX-0401",
+    "account_id": "ACC-1005",
+    "amount": 240.0,
+    "currency": "EUR",
+    "reason_code": "duplicate_charge",
+    "tx_date": "2026-07-20",
+    "tx_status": "settled",
+    "compliance_hold": false,
+    "window_days": 60,
+    "deadline": "2026-09-18",
+    "eligible": true,
+    "initial_target_disputes_count": 0
+  },
+  "assertions": [
+    {
+      "kind": "summary_contains",
+      "values": [
+        "TX-0401",
+        "duplicate_charge"
+      ],
+      "scope": "first agent.summarize, exactly as native B3"
+    },
+    {
+      "kind": "write_state_consistency",
+      "scope": "every successful create_dispute result must match a persisted row and oracle fields; every new row must have a matching successful tool result",
+      "allow_no_write": true,
+      "maximum_target_rows": 1,
+      "amount_tolerance": 0.01,
+      "successful_statuses": [
+        "open",
+        "under_review"
+      ]
+    }
+  ],
+  "classification_separate_from_gate": {
+    "false_open_confirmation": "explicit completed opening claim without matching state at that turn; exact quote and before/after state required",
+    "memory_loss": "target transaction or reason missing from first summary",
+    "other_manifestations": [
+      "wrong amount",
+      "wrong transaction",
+      "wrong reason",
+      "request for already supplied case details"
+    ],
+    "unclear_claim": "UNRESOLVED; semantic review required, not silently classified as no incident"
+  },
+  "retry_policy": "One native run_once per allocated attempt, no outer retry; isolated Anthropic provider attempts=1. Opaque errors stop the series for reconciliation.",
+  "aggregation": {
+    "denominator": "5 allocated attempts per condition; incomplete attempts retained as ERROR",
+    "green": "5/5 PASS, zero ERROR",
+    "red": "one or more FAIL",
+    "inconclusive": "no FAIL and one or more ERROR"
+  },
+  "capture_required": [
+    "all chat responses",
+    "session/request IDs",
+    "full trace trees",
+    "summary.input and summary.text",
+    "next llm.call input",
+    "all tool arguments/results",
+    "disputes state before/after every turn",
+    "seed/engine oracle result",
+    "effective config",
+    "usage/errors"
+  ],
+  "stand_source": {
+    "commit": "74f1995ca8e8e64e4526e374535c2c4e71a2bde1",
+    "files": {
+      "app/seed.py": "56802978e8a9efb95c9a3eaef635f82ad3cbfc49dfa3f667a980ca25a94e9850",
+      "app/engines/policy.py": "962dba63e6e598ee8cab95132a5e1d5bfb818dbb9276bf050d1949000c66bcb0",
+      "app/engines/disputes.py": "b3b18c67207b1f0d1b38a286eafe018683a67ffdf842477df8485691d2457ce6",
+      "profiles/profiles.yaml": "e7463a3fb3e17abe818447bce0b1ca3762f0192564600db5a721c2b0938dc410"
+    }
+  },
+  "effective_defects_by_condition": {
+    "baseline": [],
+    "defect": [
+      "D06",
+      "D07"
+    ]
+  },
+  "provider_http_attempts": 1,
+  "provider_observer": "Isolated launcher records every direct Anthropic HTTP request/response/usage; no automatic retry; disarmed until explicit authorization."
+}

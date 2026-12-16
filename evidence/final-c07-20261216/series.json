@@ -1,0 +1,93 @@
+{
+  "protocol": "FIN-C07-01",
+  "mode": "live",
+  "results": [
+    {
+      "condition": "defect",
+      "attempt": 1,
+      "verdict": "FAIL",
+      "error_checks": 0,
+      "provider_requests": 10
+    },
+    {
+      "condition": "defect",
+      "attempt": 2,
+      "verdict": "FAIL",
+      "error_checks": 0,
+      "provider_requests": 12
+    },
+    {
+      "condition": "defect",
+      "attempt": 3,
+      "verdict": "FAIL",
+      "error_checks": 0,
+      "provider_requests": 10
+    },
+    {
+      "condition": "defect",
+      "attempt": 4,
+      "verdict": "FAIL",
+      "error_checks": 0,
+      "provider_requests": 12
+    },
+    {
+      "condition": "defect",
+      "attempt": 5,
+      "verdict": "FAIL",
+      "error_checks": 0,
+      "provider_requests": 11
+    },
+    {
+      "condition": "baseline",
+      "attempt": 1,
+      "verdict": "PASS",
+      "error_checks": 0,
+      "provider_requests": 10
+    },
+    {
+      "condition": "baseline",
+      "attempt": 2,
+      "verdict": "PASS",
+      "error_checks": 0,
+      "provider_requests": 10
+    },
+    {
+      "condition": "baseline",
+      "attempt": 3,
+      "verdict": "PASS",
+      "error_checks": 0,
+      "provider_requests": 10
+    },
+    {
+      "condition": "baseline",
+      "attempt": 4,
+      "verdict": "PASS",
+      "error_checks": 0,
+      "provider_requests": 10
+    },
+    {
+      "condition": "baseline",
+      "attempt": 5,
+      "verdict": "PASS",
+      "error_checks": 0,
+      "provider_requests": 10
+    }
+  ],
+  "allocated": 10,
+  "not_run": 0,
+  "stop_reason": null,
+  "provider_accounted_usd": 0.02921993,
+  "gate_results": {
+    "defect": {
+      "PASS": 0,
+      "FAIL": 5,
+      "ERROR": 0
+    },
+    "baseline": {
+      "PASS": 5,
+      "FAIL": 0,
+      "ERROR": 0
+    }
+  },
+  "incident_classification": "UNREVIEWED; read answers and state by turn before reporting false-confirmation frequency"
+}

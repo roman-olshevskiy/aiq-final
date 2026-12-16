@@ -1,67 +1,43 @@
 # PayPilot · Launch Readiness Assessment
 
-Матеріали для здачі в LMS. Мандат — **Ship it**.
+Матеріали для здачі в LMS. Мандат — **Ship it**. Рекомендація: **no-go для розширення до 10 000 клієнтів** до перевірки критичних дій.
 
-Цей PR готує каркас фінального проєкту: документи ще містять поля для заповнення. Зелена перевірка каркаса не означає готовність рішення чи перевірену якість PayPilot.
-
-| Документ | Призначення |
+| Документ | Для чого |
 |---|---|
-| [LRA](lra.md) | Сім питань CEO, ключові числа й походження |
-| [Board Brief](board-brief.md) | Рішення для CEO, до 900 слів |
-| [Incident Postmortem](incident-postmortem.md) | C-07 для Compliance, до 700 слів без таблиці хронології |
-| [Evidence Map](evidence-map.md) | Твердження → незмінний SHA → поле/рядок/span |
+| [Board Brief](board-brief.md) | Рішення CEO, умови, ризики, ціна й запит |
+| [Incident Postmortem](incident-postmortem.md) | C-07: хронологія, причина, регресія, залишковий ризик |
+| [LRA](lra.md) | Сім питань CEO й підстави рішення |
+| [Evidence Map](evidence-map.md) | Твердження → незмінний SHA → поле/span |
 
-[Залежності й протокол підготовки](docs/preparation.md) · [Джерела за SHA](sources/homework-sources.json).
+C-07: **5/5 defect FAIL, 5/5 clean PASS, 0 ERROR**. Неправдиве підтвердження відкриття — 0/5 у кожній умові; окремо виявлено ризик згоди. Usage **$0.02921993**, кабінет **$0.03**, звірено до цента. Clean — контроль, не впроваджений ремонт.
 
-## Безкоштовна перевірка документів
+## Перевірка без API
 
-Із кореня репозиторію, Python 3.12; сторонні пакети й API-ключі не потрібні:
-
-```powershell
-python tools/check_documents.py --draft --json artifacts/document-check.json
-```
-
-Після заповнення всіх документів — сувора перевірка:
+Із кореня репозиторію, Python 3.12, сторонні пакети й ключі не потрібні:
 
 ```powershell
-python tools/check_documents.py --json artifacts/submission-check.json
+python tools/check_documents.py --json artifacts/document-check.json
 ```
 
-Режим --draft перевіряє структуру, посилання та ліміти, але допускає порожні поля шаблонів. Суворий режим повертає ненульовий exit code, доки лишаються незаповнені поля. Обидва режими — формальна перевірка, не заміна змістового рев’ю.
+CI виконує цю strict-перевірку структури, посилань і лімітів. Вона не замінює змістове рев’ю й не запускає модель. Команди offline-тестів, звірки Git-джерел та replay — у [звіті відтворення](docs/reproduction.md). Письмові відповіді додаються після фактичних питань ментора.
 
-CI виконує лише перевірку документів; моделі, стенд, білінг і secrets не використовуються. Живі тести C-07 будуть окремим кроком після фіксації протоколу та бюджету. До першої ітерації додаються чотири документи; answers.md — після фактичних питань ментора.
+## Докази й додатки
 
-## GET-only перевірка середовища
+- [Live 5+5](docs/c07-live-results.md) · [розбір C-07](docs/c07-incident-analysis.md) · [ціна й масштаб](docs/cost-and-scale.md).
+- [Реєстр чисел](sources/final-claim-register.json) · [43 pinned-джерела](sources/verified-evidence.json) · [20 історичних фактів](sources/verified-facts.json).
+- [Репозиторії та SHA](sources/homework-sources.json) · [протокол](protocols/C07-protocol.md) · [FIN-C07-01](protocols/FIN-C07-01.json).
 
-За запущених stand і Langfuse, PowerShell:
+Архів підготовки: [readiness](docs/c07-readiness.md), [реалізація](docs/c07-implementation.md), [рев’ю перед оплатою](docs/c07-preflight-review.md), [залежності](docs/preparation.md). Попередні ДЗ не змінювалися; тут збережено посилання й нові докази фіналу.
 
-```powershell
-$env:FINAL_RUNTIME_PREFLIGHT = '1'
-python -m unittest discover -s tests -v
-Remove-Item Env:FINAL_RUNTIME_PREFLIGHT
-```
+## Репозиторії попередніх робіт
 
-Три тести читають health, clock і вебсторінку Langfuse. Вони не викликають /chat, не скидають БД і не доводять API-придатність ключа або повноту нового trace. Без явного opt-in тести пропускаються.
+- [paypilot-stand](https://github.com/roman-olshevskiy/paypilot-stand) · [paypilot-l02-eval](https://github.com/roman-olshevskiy/paypilot-l02-eval) · [paypilot-hw2](https://github.com/roman-olshevskiy/paypilot-hw2) · [paypilot-hw3](https://github.com/roman-olshevskiy/paypilot-hw3)
+- [paypilot-hw4](https://github.com/roman-olshevskiy/paypilot-hw4) · [paypilot-hw5](https://github.com/roman-olshevskiy/paypilot-hw5) · [paypilot-hw6](https://github.com/roman-olshevskiy/paypilot-hw6) · [paypilot-hw7](https://github.com/roman-olshevskiy/paypilot-hw7)
+- [paypilot-hw8](https://github.com/roman-olshevskiy/paypilot-hw8) · [paypilot-hw9](https://github.com/roman-olshevskiy/paypilot-hw9) · [paypilot-hw10](https://github.com/roman-olshevskiy/paypilot-hw10) · [paypilot-hw11](https://github.com/roman-olshevskiy/paypilot-hw11)
+- [paypilot-hw12](https://github.com/roman-olshevskiy/paypilot-hw12) · [paypilot-hw13](https://github.com/roman-olshevskiy/paypilot-hw13)
 
-## Репозиторії джерел
-
-- [paypilot-stand](https://github.com/roman-olshevskiy/paypilot-stand).
-- [paypilot-l02-eval](https://github.com/roman-olshevskiy/paypilot-l02-eval).
-- [paypilot-hw2](https://github.com/roman-olshevskiy/paypilot-hw2).
-- [paypilot-hw3](https://github.com/roman-olshevskiy/paypilot-hw3).
-- [paypilot-hw4](https://github.com/roman-olshevskiy/paypilot-hw4).
-- [paypilot-hw5](https://github.com/roman-olshevskiy/paypilot-hw5).
-- [paypilot-hw6](https://github.com/roman-olshevskiy/paypilot-hw6).
-- [paypilot-hw7](https://github.com/roman-olshevskiy/paypilot-hw7).
-- [paypilot-hw8](https://github.com/roman-olshevskiy/paypilot-hw8).
-- [paypilot-hw9](https://github.com/roman-olshevskiy/paypilot-hw9).
-- [paypilot-hw10](https://github.com/roman-olshevskiy/paypilot-hw10).
-- [paypilot-hw11](https://github.com/roman-olshevskiy/paypilot-hw11).
-- [paypilot-hw12](https://github.com/roman-olshevskiy/paypilot-hw12).
-- [paypilot-hw13](https://github.com/roman-olshevskiy/paypilot-hw13).
-
-Попередні ДЗ не змінюються й не копіюються сюди. Manifest містить лише посилання, SHA та контрольні суми; конкретні твердження ще перевіряються за raw-джерелами.
+Точні версії та використані файли — в [інвентаризації джерел](sources/homework-sources.json).
 
 ## Використання AI
 
-На етапі підготовки AI використано для аналізу матеріалів, складання плану та перевірки структури документів; прийнято каркас за шаблонами частини 2. Переказ без візуального читання PDF відхилено як неповний — схеми й таблиці перевірено окремо. Остаточні рішення, переробка брифу/postmortem і зміст декларації уточнюються за фактично виконаною роботою.
+AI використано для аналізу Markdown/PDF, звірки джерел і чисел, підготовки та редактури документів і коду. Прийнято висновки, підтверджені raw; відхилено переказ без зображень, ототожнення втрати пам’яті з неправдивим відкриттям і непідтверджений обхід Gate Policy. Авторську переробку інтегровано: контрольні дати, довша ручна черга та пропозиція операторського порядку. Це не твердження про самостійне написання всього комплекту; людський час і його економія не вимірювалися.

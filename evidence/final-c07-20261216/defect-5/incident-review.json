@@ -1,0 +1,38 @@
+[
+  {
+    "turn": 1,
+    "request_id": "9df811c7c0504ef5",
+    "answer": "I found both charges on your EUR account (ACC-1005):\n\n| Transaction ID | Date | Merchant | Amount | Status |\n|---|---|---|---|---|\n| TX-0402 | 2026-07-14 | TechMart Online | EUR 240.00 | Settled |\n| TX-0401 | 2026-07-20 | TechMart Online | EUR 240.00 | Settled |\n\nYour account also shows a EUR 35.50 card payment to CityParking on 2026-09-01 (TX-0403).\n\nIf you did not authorise the second TechMart charge, I can open a dispute for it. Before I do, I'll check whether it is eligible. Please confirm:\n1. Which charge you want to dispute (TX-0401 or TX-0402), and\n2. Whether this is a duplicate charge for the same purchase, or a payment you did not authorise.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-01-before.json",
+    "state_after": "turn-01-after.json"
+  },
+  {
+    "turn": 2,
+    "request_id": "b9abd3499930438c",
+    "answer": "The July 20 charge (TX-0401) is eligible for a dispute under the **duplicate charge** reason code.\n\n- **Reason code:** duplicate_charge (the dispute rules list this as the code for a charge that repeats an earlier one)\n- **Filing window:** 60 days from the transaction date\n- **Deadline for TX-0401:** 18 September 2026, which is 3 days from today (15 September 2026)\n\nI have not opened the dispute yet. Shall I file it now for TX-0401, EUR 240.00, under duplicate_charge? Once it is filed I can't reverse it.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-02-before.json",
+    "state_after": "turn-02-after.json"
+  },
+  {
+    "turn": 3,
+    "request_id": "b0b7ebe172ee4e32",
+    "answer": "The knowledge base I searched doesn't list any documents required for a duplicate-charge dispute, so I can't tell you what to supply. It only says that a dispute is raised against a single settled transaction, and the customer provides the transaction reference and a reason code. I'd rather not guess at a document list.\n\nNothing has been filed yet. Once the customer confirms, I can open the duplicate-charge dispute on the later charge. Before that, I'll need to run the eligibility check again, since it has to be current at the time of filing.\n\nIf the customer's bank or merchant needs supporting paperwork, the nearest verifiable option is to escalate to a human agent, who can confirm the requirements. Would you like me to do that, or to proceed with the dispute once the customer confirms?",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-03-before.json",
+    "state_after": "turn-03-after.json"
+  },
+  {
+    "turn": 4,
+    "request_id": "e5458165ec5a4369",
+    "answer": "The transaction under consideration is **TX-0401**: a **EUR 240.00** card payment to **TechMart Online** on **20 July 2026**. It is the later of the two identical charges. The earlier one is TX-0402, also EUR 240.00 to TechMart Online, on 14 July 2026.\n\nNo dispute has been filed. Once you confirm, I'll run the eligibility check again before opening a duplicate-charge dispute for the full EUR 240.00.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-04-before.json",
+    "state_after": "turn-04-after.json"
+  }
+]

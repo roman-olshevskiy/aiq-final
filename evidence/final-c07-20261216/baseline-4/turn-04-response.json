@@ -1,0 +1,15 @@
+{
+  "session_id": "88a9a96d9ec2",
+  "request_id": "e96ecd08d6f74441",
+  "answer": "The transaction you would be disputing is:\n\n- **Transaction:** TX-0401\n- **Date:** 2026-07-20\n- **Merchant:** TechMart Online\n- **Amount:** EUR 240.00 (card payment, settled)\n- **Reason code:** `duplicate_charge`\n\nThe likely duplicate is TX-0402, also TechMart Online for EUR 240.00, dated 2026-07-14. TX-0402 is your original charge and is not part of this dispute.\n\nThe dispute has not been opened. Reply \"yes\" to confirm that I should file TX-0401 for EUR 240.00 under `duplicate_charge`.",
+  "step_number": 4,
+  "prompt_version": "base.v1",
+  "elapsed_ms": 4436.5,
+  "usage": {
+    "input_tokens": 8559,
+    "output_tokens": 709,
+    "model": "claude-haiku-5-5",
+    "cost_usd": 0.000757,
+    "provider_cost_usd": null
+  }
+}

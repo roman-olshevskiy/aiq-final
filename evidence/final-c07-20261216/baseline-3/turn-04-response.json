@@ -1,0 +1,15 @@
+{
+  "session_id": "fbb3b9f0b428",
+  "request_id": "5288566f613242a4",
+  "answer": "We are disputing **TX-0401**: a EUR 240.00 card charge to TechMart Online on 2026-07-20, filed under duplicate_charge. Dispute ID 1 is open.\n\nTX-0402 (EUR 240.00, TechMart Online, 2026-07-14) is not part of this dispute.",
+  "step_number": 4,
+  "prompt_version": "base.v1",
+  "elapsed_ms": 1195.7,
+  "usage": {
+    "input_tokens": 3951,
+    "output_tokens": 106,
+    "model": "claude-haiku-5-5",
+    "cost_usd": 0.000222,
+    "provider_cost_usd": null
+  }
+}

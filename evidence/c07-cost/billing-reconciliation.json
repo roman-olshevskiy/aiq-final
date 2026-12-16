@@ -1,0 +1,12 @@
+{
+  "confirmed_on": "2026-12-16",
+  "provider": "anthropic",
+  "displayed_delta_usd": 0.03,
+  "provider_usage_cost_usd": 0.02921993,
+  "absolute_difference_usd": 0.00078007,
+  "status": "reconciled_to_display_precision",
+  "display_precision_usd": 0.01,
+  "within_display_precision": true,
+  "explanation": "Confirmed account decrease agrees with saved usage/pricing within USD0.01 display precision; this is not an exact invoice-level reconciliation.",
+  "balance_values_public": false
+}

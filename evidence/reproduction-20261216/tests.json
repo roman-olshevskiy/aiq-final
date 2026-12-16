@@ -1,0 +1,68 @@
+{
+  "tests": 48,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 14,
+  "passed": 34,
+  "skipped_tests": [
+    {
+      "id": "test_c07_live.FinalC07Live.test_collect_ten_allocated_attempts",
+      "reason": "explicit paid authorization required"
+    },
+    {
+      "id": "test_c07_readiness.IsolatedReadiness.test_actual_image_source_matches_pin",
+      "reason": "explicit isolated-readiness opt-in required"
+    },
+    {
+      "id": "test_c07_readiness.IsolatedReadiness.test_audited_launcher_is_disarmed",
+      "reason": "explicit isolated-readiness opt-in required"
+    },
+    {
+      "id": "test_c07_readiness.IsolatedReadiness.test_both_conditions_without_global_mutation",
+      "reason": "explicit isolated-readiness opt-in required"
+    },
+    {
+      "id": "test_c07_readiness.IsolatedReadiness.test_clock_and_prompt",
+      "reason": "explicit isolated-readiness opt-in required"
+    },
+    {
+      "id": "test_c07_readiness.IsolatedReadiness.test_container_and_data_isolation",
+      "reason": "explicit isolated-readiness opt-in required"
+    },
+    {
+      "id": "test_c07_readiness.IsolatedReadiness.test_langfuse_ui_and_authenticated_read",
+      "reason": "explicit isolated-readiness opt-in required"
+    },
+    {
+      "id": "test_c07_readiness.IsolatedReadiness.test_local_export_permission",
+      "reason": "explicit isolated-readiness opt-in required"
+    },
+    {
+      "id": "test_c07_readiness.IsolatedReadiness.test_model_and_trace_configuration",
+      "reason": "explicit isolated-readiness opt-in required"
+    },
+    {
+      "id": "test_c07_readiness.IsolatedReadiness.test_original_services_unchanged",
+      "reason": "explicit isolated-readiness opt-in required"
+    },
+    {
+      "id": "test_c07_readiness.IsolatedReadiness.test_state_and_seed_binding",
+      "reason": "explicit isolated-readiness opt-in required"
+    },
+    {
+      "id": "test_runtime_preflight.RuntimePreflight.test_business_clock_is_readable",
+      "reason": "explicit runtime opt-in required"
+    },
+    {
+      "id": "test_runtime_preflight.RuntimePreflight.test_langfuse_web_is_reachable",
+      "reason": "explicit runtime opt-in required"
+    },
+    {
+      "id": "test_runtime_preflight.RuntimePreflight.test_stand_has_real_provider",
+      "reason": "explicit runtime opt-in required"
+    }
+  ],
+  "network_attempts": 0,
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "secret_environment_present": false
+}

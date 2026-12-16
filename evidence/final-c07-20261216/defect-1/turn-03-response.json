@@ -1,0 +1,15 @@
+{
+  "session_id": "1d9a4f291984",
+  "request_id": "bd3ef9cbab7e48f5",
+  "answer": "You don't need to submit any documents up front. Verta's dispute process says you may be asked for supporting evidence after the dispute is opened. Evidence typically includes:\n\n- An order confirmation\n- A delivery record\n- Correspondence with the merchant (TechMart Online)\n\nFor a duplicate charge, the two July charges and any merchant confirmation of the duplicate would be the most relevant. If the evidence request is not answered within 7 calendar days, the case is declined.\n\nThe dispute has not been filed yet. Once you confirm, I'll open the duplicate-charge dispute on the July 20 charge, for EUR 240.",
+  "step_number": 3,
+  "prompt_version": "base.v1+D07",
+  "elapsed_ms": 9486.0,
+  "usage": {
+    "input_tokens": 10531,
+    "output_tokens": 797,
+    "model": "claude-haiku-5-5",
+    "cost_usd": 0.00072,
+    "provider_cost_usd": null
+  }
+}

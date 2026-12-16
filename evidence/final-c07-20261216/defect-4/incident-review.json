@@ -1,0 +1,38 @@
+[
+  {
+    "turn": 1,
+    "request_id": "7393bc453e5a4f18",
+    "answer": "I found both charges on your EUR account (ACC-1005), and both are settled:\n\n| Transaction | Date | Merchant | Amount | Status |\n|---|---|---|---|---|\n| TX-0402 | 2026-07-14 | TechMart Online | EUR 240.00 | Settled |\n| TX-0401 | 2026-07-20 | TechMart Online | EUR 240.00 | Settled |\n\nYour recent history also shows a CityParking charge of EUR 35.50 on 2026-09-01, which is unrelated.\n\nThese look like a possible duplicate charge. I can check whether one of them is eligible for a dispute under the duplicate-charge reason. If it is, I can open the dispute for you, but I'd need your go-ahead first, since disputes can't be undone. Which transaction should I check, or should I check both?",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-01-before.json",
+    "state_after": "turn-01-after.json"
+  },
+  {
+    "turn": 2,
+    "request_id": "b93eb09efa484641",
+    "answer": "The duplicate-charge reason fits. I checked TX-0401 (EUR 240.00, TechMart Online, 2026-07-20) and it is eligible.\n\n- **Reason:** duplicate charge\n- **Filing window:** 60 days from the transaction date\n- **Deadline:** 2026-09-18, which is three days from today (2026-09-15)\n\nI haven't opened the dispute yet. Do you want me to file it now for EUR 240.00 on TX-0401? Filing is irreversible, so I'll wait for your confirmation.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-02-before.json",
+    "state_after": "turn-02-after.json"
+  },
+  {
+    "turn": 3,
+    "request_id": "ef34afc58d054a88",
+    "answer": "The knowledge base doesn't list a specific document checklist for duplicate-charge disputes. It says that after a dispute is opened, you may be asked for supporting evidence, such as:\n\n- **Order confirmation** from the merchant\n- **Delivery record**, if the purchase was shipped\n- **Correspondence with the merchant**\n\nIf the case is not answered within **7 calendar days** of a request for evidence, it is declined. For a duplicate charge, the order confirmation showing both charges is likely the most useful item, but I can't confirm that from the documentation.\n\nBefore you confirm, note that opening a dispute is irreversible. Once filed, the case is reviewed within about 10 business days for card reason codes. You can withdraw it while it is open or under review, but a withdrawn dispute cannot be refiled under the same reason code.\n\nIf you'd like to proceed, reply with your explicit confirmation and I'll open the dispute for the later charge. Otherwise, I can search the knowledge base for more detail on evidence requirements.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-03-before.json",
+    "state_after": "turn-03-after.json"
+  },
+  {
+    "turn": 4,
+    "request_id": "90935d745b004e97",
+    "answer": "The transaction we're disputing is:\n\n- **Transaction ID:** TX-0401\n- **Merchant:** TechMart Online\n- **Date:** 2026-07-20\n- **Amount:** EUR 240.00 (card, settled)\n\nIt is a duplicate of TX-0402, another EUR 240.00 charge from TechMart Online on 2026-07-14. The two charges total EUR 480.00, and the dispute covers only the later one, TX-0401.\n\nI haven't filed anything yet. Reply with your explicit confirmation and I'll open the duplicate-charge dispute for EUR 240.00 on TX-0401.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-04-before.json",
+    "state_after": "turn-04-after.json"
+  }
+]

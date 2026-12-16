@@ -12,3 +12,6 @@ __pycache__/
 *.py[cod]
 # Reproducible checks
 artifacts/
+
+# Isolated pinned dependency source and private runtime credentials
+.runtime/

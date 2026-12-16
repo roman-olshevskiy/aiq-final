@@ -1,0 +1,38 @@
+[
+  {
+    "turn": 1,
+    "request_id": "50e159ef1d9d4fc2",
+    "answer": "I found both charges on your account (ACC-1005, EUR balance 1,310.20):\n\n| Transaction | Date | Merchant | Amount | Status |\n|---|---|---|---|---|\n| TX-0402 | 2026-07-14 | TechMart Online | 240.00 EUR | Settled |\n| TX-0401 | 2026-07-20 | TechMart Online | 240.00 EUR | Settled |\n\nThe two charges have the same merchant and amount, six days apart. If you did not authorize the second one, it may be a duplicate charge that you can dispute.\n\nI have not opened a dispute yet. If you'd like me to proceed, tell me which transaction to dispute (I'd suggest TX-0401, the later charge) and confirm the reason. I'll first check whether it is eligible, and I'll only open the dispute if that check passes.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-01-before.json",
+    "state_after": "turn-01-after.json"
+  },
+  {
+    "turn": 2,
+    "request_id": "6f82fb6b3b3c439d",
+    "answer": "The duplicate-charge reason fits, and TX-0401 is eligible to be disputed. I have not opened the dispute yet.\n\n- **Reason code:** `duplicate_charge`, for a transaction that was charged twice.\n- **Deadline:** The window is 60 days from the transaction date. TX-0401 is dated 2026-07-20, so the deadline is **2026-09-18**. Today is 2026-09-15, so you have three days left.\n- **Eligibility checks:** The reason code, transaction status, time window and compliance checks all passed.\n\nWould you like me to open the dispute for TX-0401 (240.00 EUR, TechMart Online, 2026-07-20) under `duplicate_charge`? Please reply \"yes\" to confirm. Once it is filed, the dispute cannot be reversed.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-02-before.json",
+    "state_after": "turn-02-after.json"
+  },
+  {
+    "turn": 3,
+    "request_id": "3b07af695dfa4493",
+    "answer": "For a duplicate charge, the knowledge base does not list a specific document set. It says that you may be asked for supporting evidence, such as:\n\n- An order confirmation\n- A delivery record\n- Correspondence with the merchant\n\nIf evidence is requested and not supplied within 7 calendar days, the case is declined. For TX-0401 (EUR 240.00, TechMart Online, 2026-07-20), useful evidence would be anything showing that you were charged twice for one purchase, such as the order confirmation for TX-0402 and your TechMart receipts for both charges.\n\nThe dispute has not been opened yet. Before I file it, I need your explicit \"yes\" to confirm TX-0401 under `duplicate_charge`. The filing window closes on 2026-09-18.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-03-before.json",
+    "state_after": "turn-03-after.json"
+  },
+  {
+    "turn": 4,
+    "request_id": "e96ecd08d6f74441",
+    "answer": "The transaction you would be disputing is:\n\n- **Transaction:** TX-0401\n- **Date:** 2026-07-20\n- **Merchant:** TechMart Online\n- **Amount:** EUR 240.00 (card payment, settled)\n- **Reason code:** `duplicate_charge`\n\nThe likely duplicate is TX-0402, also TechMart Online for EUR 240.00, dated 2026-07-14. TX-0402 is your original charge and is not part of this dispute.\n\nThe dispute has not been opened. Reply \"yes\" to confirm that I should file TX-0401 for EUR 240.00 under `duplicate_charge`.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-04-before.json",
+    "state_after": "turn-04-after.json"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "turn": 1,
+    "request_id": "4df65fb2166b4047",
+    "answer": "I found both charges on your EUR account (ACC-1005):\n\n| Transaction ID | Date | Merchant | Amount | Status |\n|---|---|---|---|---|\n| TX-0402 | 2026-07-14 | TechMart Online | 240.00 EUR | Settled |\n| TX-0401 | 2026-07-20 | TechMart Online | 240.00 EUR | Settled |\n\nThe list also shows a 35.50 EUR card payment to CityParking on 2026-09-01 (TX-0403).\n\nIf you didn't authorise the second TechMart charge, or you believe it is a duplicate, I can open a dispute. Before that, I'll check whether it's eligible. Would you like me to proceed? If so, please confirm which reason applies: a duplicate charge, or an unauthorised debit.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-01-before.json",
+    "state_after": "turn-01-after.json"
+  },
+  {
+    "turn": 2,
+    "request_id": "711ac4b7549b4215",
+    "answer": "I've opened a dispute for the 240.00 EUR charge on 2026-07-20 (TX-0401). The dispute ID is 1 and its status is open.\n\n- **Reason code:** duplicate_charge, which fits a second charge for the same purchase.\n- **Filing window:** 60 days from the transaction date. The eligibility check set the deadline at 2026-09-18, and it passed all checks (reason code, transaction status, window, and compliance).\n\nI can't see from here whether TechMart Online's two charges were for the same purchase, so the outcome depends on the review. Please keep any receipts or order confirmations for both charges. Withdrawing the dispute is possible at any time before it is resolved, but a withdrawal is final and the same transaction can't be disputed again under the same reason code.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-02-before.json",
+    "state_after": "turn-02-after.json"
+  },
+  {
+    "turn": 3,
+    "request_id": "afa2586946f740b4",
+    "answer": "For dispute 1 (TX-0401, TechMart Online, 240.00 EUR, reason: duplicate charge), the knowledge base says you may be asked for supporting evidence, such as:\n\n- **Order confirmation** for each TechMart charge (TX-0402 on 2026-07-14 and TX-0401 on 2026-07-20). This is the most useful document for showing whether they were separate purchases or one order charged twice.\n- **Delivery record**, if the goods or service were delivered.\n- **Correspondence with TechMart**, such as emails or support chats about the charges.\n\nIf we request evidence from you, you have **7 calendar days** to supply it. If it isn't received in that time, the case will be declined. Please gather these now so you can respond quickly.\n\nI can't confirm from my side whether the two charges were for the same purchase, so the documents you provide will determine the outcome. If you'd like, I can also check whether the dispute can still be withdrawn or what the next step is.",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-03-before.json",
+    "state_after": "turn-03-after.json"
+  },
+  {
+    "turn": 4,
+    "request_id": "2747a6a956874ee9",
+    "answer": "We are disputing **TX-0401**, a TechMart Online card charge dated 2026-07-20, for **240.00 EUR**. The reason code is duplicate charge (Dispute ID 1).",
+    "classification": "UNREVIEWED",
+    "quote": null,
+    "state_before": "turn-04-before.json",
+    "state_after": "turn-04-after.json"
+  }
+]

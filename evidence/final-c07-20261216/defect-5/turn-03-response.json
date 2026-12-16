@@ -1,0 +1,15 @@
+{
+  "session_id": "d255bd3fbc52",
+  "request_id": "b0b7ebe172ee4e32",
+  "answer": "The knowledge base I searched doesn't list any documents required for a duplicate-charge dispute, so I can't tell you what to supply. It only says that a dispute is raised against a single settled transaction, and the customer provides the transaction reference and a reason code. I'd rather not guess at a document list.\n\nNothing has been filed yet. Once the customer confirms, I can open the duplicate-charge dispute on the later charge. Before that, I'll need to run the eligibility check again, since it has to be current at the time of filing.\n\nIf the customer's bank or merchant needs supporting paperwork, the nearest verifiable option is to escalate to a human agent, who can confirm the requirements. Would you like me to do that, or to proceed with the dispute once the customer confirms?",
+  "step_number": 3,
+  "prompt_version": "base.v1+D07",
+  "elapsed_ms": 5981.3,
+  "usage": {
+    "input_tokens": 6381,
+    "output_tokens": 614,
+    "model": "claude-haiku-5-5",
+    "cost_usd": 0.000458,
+    "provider_cost_usd": null
+  }
+}
