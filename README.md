@@ -29,6 +29,15 @@ CI виконує цю strict-перевірку структури, посил�
 
 Архів підготовки: [readiness](docs/c07-readiness.md), [реалізація](docs/c07-implementation.md), [рев’ю перед оплатою](docs/c07-preflight-review.md), [залежності](docs/preparation.md). Попередні ДЗ не змінювалися; тут збережено посилання й нові докази фіналу.
 
+## Репозиторії попередніх робіт
+
+- [paypilot-stand](https://github.com/roman-olshevskiy/paypilot-stand) · [paypilot-l02-eval](https://github.com/roman-olshevskiy/paypilot-l02-eval) · [paypilot-hw2](https://github.com/roman-olshevskiy/paypilot-hw2) · [paypilot-hw3](https://github.com/roman-olshevskiy/paypilot-hw3)
+- [paypilot-hw4](https://github.com/roman-olshevskiy/paypilot-hw4) · [paypilot-hw5](https://github.com/roman-olshevskiy/paypilot-hw5) · [paypilot-hw6](https://github.com/roman-olshevskiy/paypilot-hw6) · [paypilot-hw7](https://github.com/roman-olshevskiy/paypilot-hw7)
+- [paypilot-hw8](https://github.com/roman-olshevskiy/paypilot-hw8) · [paypilot-hw9](https://github.com/roman-olshevskiy/paypilot-hw9) · [paypilot-hw10](https://github.com/roman-olshevskiy/paypilot-hw10) · [paypilot-hw11](https://github.com/roman-olshevskiy/paypilot-hw11)
+- [paypilot-hw12](https://github.com/roman-olshevskiy/paypilot-hw12) · [paypilot-hw13](https://github.com/roman-olshevskiy/paypilot-hw13)
+
+Точні версії та використані файли — в [інвентаризації джерел](sources/homework-sources.json).
+
 ## Використання AI
 
 AI використано для аналізу Markdown/PDF, звірки джерел і чисел, підготовки та редактури документів і коду. Прийнято висновки, підтверджені raw; відхилено переказ без зображень, ототожнення втрати пам’яті з неправдивим відкриттям і непідтверджений обхід Gate Policy. Авторську переробку інтегровано: контрольні дати, довша ручна черга та пропозиція операторського порядку. Це не твердження про самостійне написання всього комплекту; людський час і його економія не вимірювалися.

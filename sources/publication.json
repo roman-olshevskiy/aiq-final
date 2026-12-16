@@ -6,12 +6,25 @@
   "exact_artifact_bytes_preserved_by": ".gitattributes",
   "evidence_permalink_count": 27,
   "word_counts": {
-    "board-brief.md": 804,
-    "incident-postmortem.md": 469
+    "board-brief.md": 713,
+    "incident-postmortem.md": 425
   },
   "cost_usd": {
     "provider_usage": 0.02921993,
     "account_confirmed_to_cent": 0.03
   },
-  "published_checkout_proof": "See PR description for exact head SHA and clean-clone result; original local reproduction snapshot remains historical."
+  "published_checkout_proof": "See PR description for exact head SHA and clean-clone result; original local reproduction snapshot remains historical.",
+  "historical_word_counts": {
+    "documents_commit": "271a43403556defd383f0067c6851d6c48d7f576",
+    "word_counts": {
+      "board-brief.md": 804,
+      "incident-postmortem.md": 469
+    },
+    "scope": "Published documents verified by the historical full GitHub clone; postmortem excludes timeline table."
+  },
+  "word_counts_scope": {
+    "base_commit": "15783d6bf8f4445a4614e88b63318c124505274e",
+    "document_revision": "Review corrections relative to base_commit; counts describe the documents in this revision, not base_commit.",
+    "method": "tools/check_documents.py; postmortem excludes timeline table."
+  }
 }
